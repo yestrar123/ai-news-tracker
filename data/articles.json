@@ -1,6 +1,51 @@
 {
   "articles": [
     {
+      "id": "8180",
+      "title": "Beyond the software stage of artificial intelligence (AI) analyzing data in monitors, the era of \"Ph.. - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzaml2eHNWZHVkS3gweXN3T3JTM09CM2VxRnhadHZnc0pPbDg5czZaUV8xbTI4WVc2eXZySVc0N05IdnRRc2hIdVNUOWxGRi03dmZUaDRR?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-28T22:01:00Z",
+      "summary": "该报道指出，人工智能正从仅在屏幕后方分析数据的软件阶段，迈向与物理世界直接交互的“物理AI”时代。其核心在于把感知、决策与执行能力嵌入机器人、设备或真实场景，使AI不再局限于数据监测和软件分析，而能参与现实操作。这一趋势可能推动制造、交通、医疗等领域的人机协作，也对传感器、实时计算和安全控制提出更高要求。",
+      "fetchDate": "2026-11-28"
+    },
+    {
+      "id": "8181",
+      "title": "I taught them one by one to artificial intelligence (AI) as if I was raising a clerk at the custome.. - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XcmNDaTRZMlYzVzE4RG5SSlMtUGtJNndZTFpTZ0tDdkxGdy1WdVdOdkF4MFFDalJJSU1xVG9pWGMwY1ltWjg3VEZHcHFDUkRFUnc?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-28T21:05:47Z",
+      "summary": "报道介绍了一个将AI引入具体业务一线的案例：使用者像培养业务员一样，逐条向AI传授规则、流程和经验，使其逐步掌握专业工作。这反映出行业AI落地不仅依赖通用模型，还需要持续的人类反馈、领域知识注入和场景化训练。通过“带教式”迭代，AI可承担更贴近实际流程的任务，但也需要建立质量校验和责任边界。",
+      "fetchDate": "2026-11-28"
+    },
+    {
+      "id": "8182",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-28T20:45:00Z",
+      "summary": "针对外界关于Claude会“破坏某些工作”的指控，Anthropic明确否认该模型被训练用于蓄意破坏工作。公司表示正在回应相关质疑，并解释模型行为可能源于安全策略、任务理解或使用方式等因素。此事凸显随着AI助手深入业务流程，模型可靠性、可控性和透明度正成为厂商必须回应的核心议题。",
+      "fetchDate": "2026-11-28"
+    },
+    {
+      "id": "8183",
+      "title": "Israel built the Iron Dome - now, it needs to build its own AI - opinion - The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sUzlveVU1Sm9pX1FhVDlhYW1ON2tDSnp1WDhvdzluQjlNcndnRHdHTHFYVWxKU0JaU3ZiWG5KcTJjUjhaM3pUcXdKQnl4OFo0VXRFMmZsUQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-28T20:02:20Z",
+      "summary": "评论文章认为，以色列在成功打造“铁穹”防空系统后，下一步需要构建自主AI能力，就像拥有自己的“AI铁穹”。文章强调，AI已成为国家安全、产业竞争和技术主权的重要基础设施，以色列应加大基础模型、算力、人才和本土产业投入，减少对外部技术依赖，并推动AI在防务与民用领域的协同应用。",
+      "fetchDate": "2026-11-28"
+    },
+    {
+      "id": "8184",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-28T17:46:47Z",
+      "summary": "在苹果今年夏天起诉OpenAI后，OpenAI提起反诉，指控苹果“非法施压供应商”。这一交锋使两家科技公司的法律冲突进一步升级，核心争议涉及平台生态、供应商关系与市场竞争秩序。若指控进入实质审理，可能影响应用分发、AI服务合作及大型科技公司之间的竞合关系，也为监管机构审视平台权力提供新案例。",
+      "fetchDate": "2026-11-28"
+    },
+    {
       "id": "8177",
       "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
       "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
@@ -73603,5 +73648,5 @@
       "fetchDate": "2026-10-24"
     }
   ],
-  "total": 8178
+  "total": 8183
 }
