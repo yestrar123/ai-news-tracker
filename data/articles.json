@@ -1,6 +1,231 @@
 {
   "articles": [
     {
+      "id": "8225",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-30T17:00:00Z",
+      "summary": "谷歌与Molecule.one利用AI发现了一条具有商业价值的化学反应路径，展示了自动化实验室在药物研发和材料科学等领域的变革潜力。该成果被视为迈向“异星科学”的重要信号，即AI不仅能优化已知实验，还可能提出人类难以直觉想到的新化学方案，从而加速从基础研究到产业应用的转化。",
+      "fetchDate": "2026-11-30"
+    },
+    {
+      "id": "8226",
+      "title": "Google backtracks on controversial AI training policy",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-30T16:44:41Z",
+      "summary": "谷歌撤销了一项引发争议的AI训练政策，此前消费者权益组织提出批评，且有律师事务所对其AI训练做法展开调查。此次反转表明，随着生成式AI数据使用问题升温，科技公司在模型训练透明度、版权合规和用户权益保护方面正面临更大监管与舆论压力。",
+      "fetchDate": "2026-11-30"
+    },
+    {
+      "id": "8227",
+      "title": "Inside Scottish delegation as UK’s first citizens' assembly on AI calls for new laws - The National Scot",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY2psZW5JbldhVzdFRE9ZTXlXN3FSVTE4dWY0alZBS2FpdlZTcElRamFtai1OeDZVTW5Hbmx0aVZvSnBYRXlWLTd4R2ZGMjNIeVpuNk1wa0xSS2hkTzZBWFBLc1MtNlNqUXJpWHNTWW4tcXBtYjhMSThhaTdfdUtpQTM0N00tS1JMMFc3YkZMRkFhZkRjS3BTcUQ3OUVDTmFSYkFz?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-30T16:33:39Z",
+      "summary": "英国首个关于人工智能的公民议会呼吁制定新的AI法律。报道聚焦参与该进程的苏格兰代表团，显示普通公众正被纳入AI治理讨论，并就透明度、问责和权利保护等议题提出立法诉求。这一机制或为英国后续AI监管提供来自民间的意见基础。",
+      "fetchDate": "2026-11-30"
+    },
+    {
+      "id": "8228",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-30T16:15:45Z",
+      "summary": "英伟达加强芯片管控，采取新增岗位和追踪要求等措施，以防范AI芯片走私与流向违规。公司表示期待与美国国会和政府部门合作打击走私和转移行为。此举反映在出口管制趋严背景下，芯片企业正强化供应链可视性与合规审查。",
+      "fetchDate": "2026-11-30"
+    },
+    {
+      "id": "8229",
+      "title": "In the News: Melinda Mattox on Technology Outages and Artificial Intelligence - Newsroom | University of St. Thomas",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSkNZZFBZb09SMkdLQzJoMklOTFB2NkljSFZ4U2tDa0Q3YWpFbnpYaU9Ta3FTTXV5ekxKNEU5aUhpSDZFM1NyeG9mM3lLc1gxbndVRmh5SDJ1c0FyS3J3VHhQREIyeHp3SU5ZX080dkdXc1RZRWg0Z00xbm5KeXBQd0hGVHhfRlNkX2NTMC02TDdVOTQxT295djkwODdaaXc3ZkFUMlVB?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-30T16:06:00Z",
+      "summary": "圣托马斯大学新闻栏目刊文介绍Melinda Mattox就技术宕机与人工智能的看法。相关内容围绕AI系统在关键基础设施中的角色、技术故障带来的连带风险，以及组织如何提升系统韧性与应急能力展开，提醒在拥抱AI的同时重视可靠性和风险管理。",
+      "fetchDate": "2026-11-30"
+    },
+    {
+      "id": "8230",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-30T15:59:45Z",
+      "summary": "Anthropic推迟下一代模型预训练约六周，同时其CEO Amodei呼吁通过立法放缓前沿AI发展。但批评者认为，公司游说活动和泄露的草案法案显示其实际立场与公开表态并不一致。事件凸显前沿模型安全、竞争节奏与政策监管之间的紧张关系。",
+      "fetchDate": "2026-11-30"
+    },
+    {
+      "id": "8231",
+      "title": "DWP hack was enabled by AI, Andy Burnham tells MPs - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYVI3NUQxck0wdlJoZ3ZRR29rR01yQlJJVWZGTmZxUi1ubFN3N0RiRjlTYlBfR0JWR1FvNlF0WkZDQlJtT3l5b0hNejZIbzY4T0lZaUowelpyb19pLWtrekcwdGdPMGY1c3lRSW00UkFUNkxtb0ZmVTVnM3M1Tk5CZg?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-30T15:58:00Z",
+      "summary": "英国议员获悉，就业与养老金部（DWP）遭遇的黑客攻击被指有AI因素助推。Andy Burnham向议会表示，AI可能降低了攻击门槛或增强了攻击能力，引发对公共部门网络安全的担忧。该事件也促使英国审视AI在网络攻防中的作用及关键政府系统的防护能力。",
+      "fetchDate": "2026-11-30"
+    },
+    {
+      "id": "8232",
+      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-30T15:45:19Z",
+      "summary": "针对据称在中国出现的英伟达AI服务器，台湾技嘉表示，相关设备最初是发货给马来西亚客户。此番说明旨在回应外界对芯片及服务器可能经第三地转运、规避出口管制的质疑，也凸显AI算力硬件供应链追踪与合规审查的复杂性。",
+      "fetchDate": "2026-11-30"
+    },
+    {
+      "id": "8233",
+      "title": "AMD vs. Nvidia: Which Artificial Intelligence (AI) Chip Stock Is a Better Buy Through 2030? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSjZBVE44djFDekNmS19oWHBBRjAtUGsxWXMxQmwzT0swZlRPSDV2N3VFR3lvdGFuT0Nka3FEci1jM25ESEhzRUZGblJqa3BQLWJBYk9VUy1sUDQxcm9tbWRQLXhaVzNPazFNUThCMEZQSjA4MjlnbnFCQmdjOXZDMDRCUC1nbXp2MWFHTVZLY2JqRjk5N1YyX0NWc2xKYTk1MXowMDl0WEY3N01sdm0zVTNFaUtISHA5MEw5NW9YN2FVeDFvZU0wSg?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-30T15:38:02Z",
+      "summary": "《Motley Fool》文章比较AMD与英伟达的AI芯片股票，讨论到2030年前哪家更值得投资。比较维度可能包括AI加速器市场地位、产品路线图、客户生态、营收增长与估值风险。文章为投资者梳理两家公司在AI算力竞赛中的机会与挑战，而非简单给出短期股价判断。",
+      "fetchDate": "2026-11-30"
+    },
+    {
+      "id": "8234",
+      "title": "Google admits viral account ban was a mistake, expands SMS recovery - BetaNews",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zeXQzbDZlQjNVT2VILWZpTnk3Tk92eDREMkh2TWdJRlJQaVdteFF1eWdHbms5andKeTZKMF8zUm4zM1VVUlNUUU1pbm9QNURtRGxPWE5qU2tDcy1ESTVRNlpwY3FWYUhwaDhPWVQ5NV8?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-30T15:28:21Z",
+      "summary": "谷歌承认此前一起引发广泛传播的账号封禁事件属于误判，并宣布扩大短信恢复功能，以帮助用户找回账号。此事反映大型平台自动化风控可能误伤正常用户，也显示在舆论压力下，谷歌正改进账号申诉与身份验证机制，提升恢复流程的可达性。",
+      "fetchDate": "2026-11-30"
+    },
+    {
+      "id": "8235",
+      "title": "The AI Effect: Will Artificial Intelligence take your job? - WFAA",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbXVKRTR1OUZITkVXclBLRnpsN3RWNWFIc19BV3lDZWQ4YTdxQjcxdUtyejVtVXNqRnpkaXJUcWowaWtNdDNSdEhMRVBMNVFQM2ptanhKQ1ZLcWF4RkFLa3hpRnBrVEYwQTREX3dxVV9HcTZOM0luaDc1X1BlcEh5eU9fclFhekxzejVkY1dJYjNmc0NLV0pCb1FQaEZ5RmMwalFPNEZrTU1wQmhwcnctTWdQTFdUazJuNjdsQjNoc0dqNHp0cjVn?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-30T15:21:28Z",
+      "summary": "WFAA 的报道聚焦“AI效应”，探讨人工智能是否会取代人类工作。内容可能从就业市场变化、岗位风险与技能转型等角度展开，分析AI对普通劳动者的实际影响，并讨论哪些职业更易受冲击、哪些能力更难被替代，以及个人和企业应如何适应这一趋势。",
+      "fetchDate": "2026-11-30"
+    },
+    {
+      "id": "8236",
+      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-30T15:05:53Z",
+      "summary": "苹果与多家主流媒体及地方新闻出版商达成合作，以提升Siri AI的新闻服务能力。在其他AI公司因使用新闻内容而面临诉讼的背景下，苹果选择与出版方建立授权合作，既希望让Siri提供更及时、可靠的新闻信息，也试图降低版权争议风险。",
+      "fetchDate": "2026-11-30"
+    },
+    {
+      "id": "8237",
+      "title": "Synthetic data lowers the barrier for AI—but don’t forget competition law - World IP Review",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa0lWU19fTmhNOTNIWmYzNkFLZ2NvemJmcEVkb0lCMDVwUlN1RFdILTVhZjRRVGRxS2RiQUliSVYyOGZOOG5tdWZiUWhKUTlqQXl4REdxREdiUXlxRjNJbUE0RUs5SGFBTXdMaVl4SmtXZXdpR21XYkxERjNRLW5ER3NlbEVEdTJZNzlRQUxncG5wdmpHMDIzX0VBczdvM0xNUXRWekR0eXZZWUpuNFNPdGxad2NDX0stNnNtdUt0NGdhcmkw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-30T14:49:38Z",
+      "summary": "文章指出，合成数据能够降低AI开发门槛，缓解真实数据稀缺、隐私和成本等问题，但企业不能忽视竞争法风险。合成数据的生成、共享及平台间互操作，可能涉及市场封锁、合谋或滥用支配地位等议题，相关企业需在创新与合规之间取得平衡。",
+      "fetchDate": "2026-11-30"
+    },
+    {
+      "id": "8238",
+      "title": "Ontario unveils AI strategy, new rules for data centres as province targets 115,000 jobs - CityNews Toronto",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb1VTYkNCNkJ5SGtUTGYzSTVGajh3SGZvb3dNX21GeHg1VXp6UVhjZUFFa3k4YWRGMHZYNnlsa3V5OVpGd3RNMmNvdHZzSVFENFlHSmoyQ09hWG4tUlVQVFVjdUNsZmhodkdmTFpSYXFJaEY1OEpDaXZUWXU0dkg5Z05Sc2tpeWNudzNDUFZvX3dIQQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-30T14:36:00Z",
+      "summary": "加拿大安大略省公布人工智能发展战略，并针对数据中心提出新监管规则，目标是创造约11.5万个就业岗位。该战略预计将产业投资、算力基础设施、人才培养与规范管理结合起来，在推动AI产业发展的同时，关注数据中心带来的能源、选址和运营问题。",
+      "fetchDate": "2026-11-30"
+    },
+    {
+      "id": "8239",
+      "title": "Ontario’s AI industrial strategy - ontario.ca",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZMXZtR1NacHJPY3ZEaWFfeXNqbVdaV2NpNE5kaXQwbWdLak5yNDV0b2dZc3hBUGxtdEpwV0V0YWlnSUhkb3FnUkdrQXI0VDRJRnM5VlBpYnlwcHM0cWxVRFRWdEYzbVhRSXBJ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-30T14:34:26Z",
+      "summary": "安大略省政府官网发布AI工业战略，概述该省发展人工智能产业的总体部署。战略可能围绕企业扶持、人才培养、科研转化、算力与数据中心建设以及招商引资展开，旨在提升本地AI产业竞争力，并带动就业和经济增长。",
+      "fetchDate": "2026-11-30"
+    },
+    {
+      "id": "8240",
+      "title": "This startup uses AI to predict building and bridge collapses from space",
+      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-30T14:23:06Z",
+      "summary": "初创公司Caelus Space利用AI分析卫星图像，探测建筑和桥梁的微小结构位移，以提前预测坍塌风险。该方案通过太空遥感实现大范围、非接触式基础设施监测，有望用于巡检维护和灾害预警，帮助降低事故风险并提升公共安全水平。",
+      "fetchDate": "2026-11-30"
+    },
+    {
+      "id": "8241",
+      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-30T14:11:43Z",
+      "summary": "成立仅八个月的下一代CPU初创公司Nuvacore完成2亿美元A轮融资，由Coatue领投，估值达到22亿美元。资金可能用于推进处理器架构研发和团队扩张。此轮融资反映出，在AI算力需求持续增长的背景下，资本市场对新型CPU创新保持高度关注。",
+      "fetchDate": "2026-11-30"
+    },
+    {
+      "id": "8242",
+      "title": "COMMENTARY: Is the AI bubble deflating, or bursting? - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeXlfX0VjaHdsLXZYdWViYjhJNXNWSjNPeGxKZFMyR1VrLTh4bzVDNmluS2ctVXFjLVl2anpycXI4U2RoUTRuWkk5ZlM3UkpYN3hlaTZtT01oRTlPU2VRRnd5aURjYVNWM2dZOGcxWDUzVm9OTHpHVk8xNHluc1gtUncxVjZGaml4anEyRjZLVXByQmpOeUZob00wZGp1eEJpMjlUaTVB?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-30T14:02:53Z",
+      "summary": "路透社评论文章讨论AI泡沫究竟是在缓慢“泄气”还是即将“破裂”，分析AI投资热潮、估值水平与商业化回报之间的张力，并探讨若市场预期回调，可能对科技股、融资环境和产业整合产生的影响。",
+      "fetchDate": "2026-11-30"
+    },
+    {
+      "id": "8243",
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-30T13:47:50Z",
+      "summary": "AWS发布AI原生的Quick Docs、Quick Sheets和Quick Slides，并升级智能体AI工作空间AWS Quick，直接挑战微软和谷歌的生产力套件。新产品强调以AI为核心重构文档、表格和演示体验，可能推动办公软件进入智能体协作竞争的新阶段。",
+      "fetchDate": "2026-11-30"
+    },
+    {
+      "id": "8244",
+      "title": "College Board probes suspected AI cyberattack that exposed some user data - 13WHAM-TV",
+      "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQbUdvZ1M2SmM0RURPNlc2QnFKSE9MaFpFRTV6dEtRNlVsb0RPUm1Pei01bnNTV1hQSGdLQ0h3QXpQNFluUDg3cDF1VzZjX1hpWnVDTUpHblh5Q1NCd0pJRjV4OEFNSnUwems0RXlHWW1zbDhSLWx6QUxGUC1SeTFXWFhXRzdfc3J4clg5UVVXdk8xZWI4a3FGRktMNEJXSlBHbzBfdGVIeEdybkpSMEZzVUtfdXhCN1RwVjlvRHE5OXdBNW1UbWNTSU5JcjNPLWo4T0VoaE5JNFA2YVp4SkIwbkI5MnJHeEhoWWp2NzN4Sk42cDMtTkVRejZPQUxma28wcFY3MjdJV213ZjhvWkpoSUttdnVTYU5RaDdFTjNkSTNZTUZDSFo0LXc0bXJ6NlUtU19PenNRUGszWFFYdnZQckJMa3hZcU1QUFEtTWVFN1VrV1Z6X1JLbGNFR1IwUXFFV0tzV3BpM0trckNmRHlyTzlJZnVCVkxMTmFr?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-30T13:36:18Z",
+      "summary": "美国大学理事会正调查一起疑似由AI发起的网络攻击，事件导致部分用户数据泄露。机构已启动排查与应对，重点评估受影响范围和数据敏感性。该事件也引发外界对AI被用于自动化网络攻击，以及教育机构数据安全防护能力的关注。",
+      "fetchDate": "2026-11-30"
+    },
+    {
+      "id": "8245",
+      "title": "Chip startup Nuvacore raises more than $200 million at $2.2 billion valuation to build new CPU - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSFJHc292a0ExNlJpUTBINW8wZW5lTXF4SXZiLVN4TDU2Qk1XTld3LVJKeVBEeXA1SmFsQWU2aG0xOC1lcTVrOFRDM2NkMzJpY3ZIczZadVhVZmh0cHgxM2phNVotbWlhdFk1Q0ViMmJEOUFXNEM1OGhhTjdyVDlhXzFwQlN5QVdsN1BZclZQTmpCblZIQXphUEROT2xlY294Z3loNUxFWWxxRlBYbDNzUDBoR3VrU2FQdUFyblc2clM5SGliXzdwMVJlSzlHZw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-30T13:03:43Z",
+      "summary": "据路透社报道，芯片初创公司Nuvacore完成逾2亿美元融资，估值达22亿美元，资金将用于研发新型CPU。当前AI算力需求高涨，通用CPU与加速器之间的协同成为数据中心架构的关键环节，新入局者试图在由英特尔、AMD和Arm阵营主导的处理器市场中寻找差异化空间。此轮高额融资反映资本市场对底层算力硬件的持续看好，但该公司尚未披露具体微架构路线、制程节点与量产时间表，其能否在生态与软件兼容性上取得突破仍有待观察。",
+      "fetchDate": "2026-11-30"
+    },
+    {
+      "id": "8246",
+      "title": "Trump takes new steps to control language, suggests AI rebranding will be ‘mandatory’ - MS NOW",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZlBQU01tZFJUY3E0WHdibTdJcnk1Wm85Yk4wZk85c28tem1XVm9NYUdTSWNpNHhSTXZxSUFGNHQ3VjhMRXcxdEpkVzk0cHl0WjhHY2NCSDV4WUs3Qy1ReGZyVndvWHVIWEVURDMyUmdJMTh2dGt0R2U2RVVyaXRSYThQY0haUnAxbjNOVVFvRnZyMUhLTXl6UkJMMV9tU09oeWZvVGZzRzVKZjA?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-30T13:00:30Z",
+      "summary": "据MS NOW报道，特朗普政府采取新举措干预语言表述，并提出对人工智能进行“重新命名”的设想，暗示相关调整可能带有强制性色彩。报道未披露具体政策文本与执行机制，但从措辞看，此举延续了其对官方用语和技术叙事的直接介入倾向。若改名要求落地，可能影响联邦机构的文件表述、采购规范与对外沟通口径，并引发关于政府是否应干预技术术语的争论。该消息目前仍停留在表态层面，实际影响范围与法律依据尚不明确。",
+      "fetchDate": "2026-11-30"
+    },
+    {
+      "id": "8247",
+      "title": "Opinion | What’s in a name? Trump wants everyone to stop calling AI artificial intelligence - Poynter",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQkR0dmw3WjJjb19GeEVwc3dISWN3RjI1QnYyY2w5M2x5aFF1OVJhdVZhWHMtb3VVVmh2cnZLMHJOU1ZqUDNCWDNNblRjdnQ2b042VTRqalJsVElYTTc4RlZvY19kNl9NdXVOS25DOENpMndCLXV2a2F4eVJVR0tET19WODhQbjlvTUY0UkRveFhWd29I?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-30T12:30:15Z",
+      "summary": "Poynter刊发评论文章，讨论特朗普希望公众不再使用“artificial intelligence（人工智能）”这一称谓的主张。文章从命名与话语权角度切入，指出术语选择并非中立，改名可能改变公众对技术的认知框架与政策讨论的基调。评论认为，围绕AI名称的争论本质上涉及由谁定义技术、如何界定其风险与责任。文章对以行政偏好推动术语替换的做法持审视态度，强调语言习惯由学界、产业与社会共同塑造，单方面“正名”难以真正改变技术现实。",
+      "fetchDate": "2026-11-30"
+    },
+    {
+      "id": "8248",
+      "title": "Scottish law firm launches specialist service to tackle AI translation risks - The Herald",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU0h0b2RsMmN1V3M3eVdLMVFnVXg4Z1JuRHBWNjB1aS14WGxFMVBoVkI0MDU4MHJ1UURoZERQMUJMdHI3N0gzaHQwY1BNbDlTcl9Ld3BpV09OSF9LWTlBcTJ2Z2tTTlRnRVVhbXN0dDQyOWVPV1gtY0I3N0J2MlR4ajdocmVZMUZyblBfYVoxSEF3REhpbmR3NUM1QU0wWlBKRlduYg?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-30T12:04:53Z",
+      "summary": "据《先驱报》报道，苏格兰一家律师事务所推出专门服务，用于应对AI翻译带来的法律风险。机器翻译在法律、合同与移民等场景中日益普及，但术语误译、语义偏差、责任归属不明以及数据保密等问题可能引发争议甚至诉讼。该服务据称涵盖译文质量评估、风险审查与合规建议，帮助客户在使用AI翻译工具时控制责任敞口。这反映出专业服务机构正将生成式AI的落地风险转化为新的业务增长点，也说明法律行业对机器输出可靠性的审慎态度。",
+      "fetchDate": "2026-11-30"
+    },
+    {
+      "id": "8249",
+      "title": "As ARTEX fuels machine-speed attacks, Microsoft unveils AI agents for defense - CSO Online",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbnN3dzVXS3hyUzFIVi1rb21BclFPRUtpZDVFbGZjcUNiaUJkbTB3YnRqVFotTXBsTERqdkdkNFkxNVRobTBTXzVuTzV6cnh6bDlETDF0ZjZsdC1uV1hlNGxFVzdETlVZUGkya3FsV2lzaXlRRTBtN1JfSlBINVItVFRvUDdxcjlEY1k5elA4QVN1cjBnbUljRnBmZVNZX1ZHNEVHeVJSc0QwU2pGM0syUnVBQWNRMFBfVDdkN2FnU3E?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-30T11:45:11Z",
+      "summary": "据CSO Online报道，随着名为ARTEX的攻击手段推动攻击速度向机器级自动化演进，微软推出面向防御场景的AI智能体（AI agents），以应对高频、大规模的网络威胁。报道显示，攻击方正利用自动化工具压缩侦察、投递与横向移动的时间窗口，使传统人工响应难以跟上节奏。微软的防御型智能体意在实现威胁检测、研判与处置的自动闭环，提升安全运营中心的响应效率。这也引出智能体权限边界、误判风险与人机协同分工等仍需解决的问题。",
+      "fetchDate": "2026-11-30"
+    },
+    {
       "id": "8214",
       "title": "Google DeepMind Engineers Are Quitting Over Pentagon Contracts. This Drone CEO Says Military AI Is Unstoppable. - Military.com",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZnN1ejNtN0RseHl5RE1aeDN5UXhQdnM2SHNZY3JuTVFwbU44M1hfek1jRXRzQU90c242TDBoX0JkYXhNZV9JSUR2RWlaVDFzM2h2WG5OeVB5QUsxa0tldjdmY0FXRkV0RGFOVW1UdjA3eUd4OHl4clpNSUIzX21TNW4zV09fMld4TndCQlAyczJJZ1VyUWxXM09jcUI1YnM?oc=5",
@@ -74008,5 +74233,5 @@
       "fetchDate": "2026-10-24"
     }
   ],
-  "total": 8223
+  "total": 8248
 }
