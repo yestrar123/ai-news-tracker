@@ -1,6 +1,186 @@
 {
   "articles": [
     {
+      "id": "8259",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-01T17:45:00Z",
+      "summary": "亚马逊发布首个开放权重模型Ergo，由AWS内部研发，定位为美国模型。其核心目标是保护企业“模型废气”，即企业输入提示词和业务数据，避免其流向专有模型厂商，从而增强企业在使用生成式AI时的数据主权与安全性。",
+      "fetchDate": "2026-12-01"
+    },
+    {
+      "id": "8260",
+      "title": "Sandisk vs. Micron: Which Artificial Intelligence (AI) Memory Stock Would I Buy for 2027? - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN3hheU93NXhBMlhzaU85WmdlaFRabnZCWUVkeUcwLXhrM25BNXJwaFBYZE1BWHg0RFdYNkYxLWFlUWExSnNJN1FKdkVGbVdUX2R1QnU3Y2Nad0tKVDFVSG9Yck54VXRTb250cVVnTjJvNGlMRjg0ZGJEb1ZxWXdsc2lHZXA5R3BUZVRWbXVBN2ZvM0V3RzE2emF4cmlWcnhHSi1fWlg5UkQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-01T17:28:02Z",
+      "summary": "雅虎财经比较Sandisk与Micron两只AI存储概念股，讨论2027年更值得买入的标的。文章围绕AI带来的存储需求增长，分析两家公司在NAND、DRAM等领域的业务前景与投资价值，为长期投资者提供参考。",
+      "fetchDate": "2026-12-01"
+    },
+    {
+      "id": "8261",
+      "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+      "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-01T17:15:52Z",
+      "summary": "美国一名法官批评律师在庭审中“几乎完全依赖”实时AI工具，甚至在被当庭指出后仍继续用AI回答剩余问题。该事件凸显司法场景对AI可靠性、透明度和律师职业责任的担忧，也引发对法院使用AI规范的讨论。",
+      "fetchDate": "2026-12-01"
+    },
+    {
+      "id": "8262",
+      "title": "Sandisk vs. Micron: Which Artificial Intelligence (AI) Memory Stock Would I Buy for 2027? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc1R2VE5sZGQ2ZzJod1R5ZnJvcXc1TENSRFlDZ0txb1lpTi13VkZSdWFPMktuMVZwXzNmYUdQaVpSYzFaaHR0OXVXMVl4X1FWUVhjZ21FWGljX2NIaU0yVnpRVmtMa1FCalVKbkhadU9ZLUVJOF82dHBpUVEzV2ZkdjhHSWZZUzlQNUJUS3E2RlNSS1ZxYkx0SUtfazB1UTBUaUdZNzFYcWtvQXBQZmNoZHBWQ0NEOWhvMDB6dGNtbjFkYjExNEE?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-01T17:08:02Z",
+      "summary": "《Motley Fool》文章比较Sandisk与Micron，探讨哪只AI存储股票更适合2027年买入。分析聚焦AI服务器与数据中心对存储芯片的需求，评估两家公司在产品组合、周期弹性与估值方面的差异。",
+      "fetchDate": "2026-12-01"
+    },
+    {
+      "id": "8263",
+      "title": "Airwallex creates chief AI post - Payments Dive",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzTkpXd1FrQ0RBZFFKLUZzZkNIQ002RGVEY3N5clI2NmVDUXlUUFE4QXl5dV9qX05KaGg1a2V5XzFzcEhwdm50RU1PbV9vUWU4MFBQZmpJVEtnUmRJaWxjS3pGVHNWV2RZVE1UMEl1UDF4bm5ET1RJblhkT0dzdw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-01T16:41:41Z",
+      "summary": "支付公司Airwallex设立首席AI官一职，显示其正将人工智能提升至公司战略层面。该任命有望统筹AI产品、风控与运营效率，推动AI能力在跨境支付和金融业务中的落地，也反映支付行业对AI治理与商业化竞争日益重视。",
+      "fetchDate": "2026-12-01"
+    },
+    {
+      "id": "8264",
+      "title": "Artificial Intelligence Toy Study Bill Awaits Senate Floor - Legis1",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DZDFiSDlUcmRCYTdva0IwVzNkSmlHZVExclp2cW5DencwYzl2TGRQbmluTW9xQkV1TkRBS3BNbGJ0UWQwQ2JhNzUzLTdSVEZRNEtSMlRNRmJMT0pqQmdaVWJaNGlJdnJTbHFhWm1zaFZ1ckd3NDAyeG5ZUkY?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-01T16:39:48Z",
+      "summary": "一项关于人工智能玩具研究的法案正在等待参议院全体审议。该法案预计要求对AI玩具的安全性、儿童数据保护和交互影响开展研究，为后续监管提供依据，反映立法者对AI进入儿童产品领域的关注。",
+      "fetchDate": "2026-12-01"
+    },
+    {
+      "id": "8265",
+      "title": "Claude models find theoretical attack on lattice encryption - BetaNews",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fNDJzQTE5UXdKNFhZTk5IMjRPc1N4b2E1R3ZxYjFISWl5RzVoYkZrSGltcEd2eVVKWXFtVkY0WjFBR04xczVHN0hLMGRGTW9Qc0E0NVNEWUpvZlVVU2JkRmNEN3BRNjFqWlFMLXEtNUJLbzVBRWM2UjRhcW1rdHc?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-01T16:37:04Z",
+      "summary": "据报道，Claude模型发现了针对格密码的理论攻击。格密码被视为后量子密码的重要候选方案，此次发现虽属理论层面，但仍可能影响对其安全裕度的评估，并推动密码学界加强后量子加密算法的分析与验证。",
+      "fetchDate": "2026-12-01"
+    },
+    {
+      "id": "8266",
+      "title": "AI in Digital Business: Opportunities, Risks, and What Comes Next - TechBullion",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR1FDbTlna2RBUFg2cXFqbDhESF9ONnpPYkQyZ3Z3bkUtVmtJN3Y0b09tVzJBQnlnQm90VU9wLTV5RWJTaWFzVGFaQzZMZ05sZmo3ckpqZE9xdDg5Q2NXeDdJWi14ekZ1VUFUVmpqaHZIc0g2cl9DbmRPckZTb2lWbnJCNllQb3JfMGcxTjdrODY?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-01T16:21:26Z",
+      "summary": "TechBullion文章讨论AI在数字业务中的机遇、风险与下一步趋势。内容涵盖AI提升效率与客户体验的潜力，也涉及数据安全、合规、伦理和治理挑战，并展望企业如何构建负责任的AI应用策略。",
+      "fetchDate": "2026-12-01"
+    },
+    {
+      "id": "8267",
+      "title": "Google expands its tools for publishers as search traffic dries up",
+      "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-01T16:01:24Z",
+      "summary": "随着搜索流量下滑，Google扩展面向出版商的工具：升级“收藏”功能和发布者资料页，并推出更细粒度的AI搜索流量分析。此举旨在帮助出版商了解AI搜索带来的流量变化，维护与内容生态的关系。",
+      "fetchDate": "2026-12-01"
+    },
+    {
+      "id": "8268",
+      "title": "Cboe Canada Composite Index Small Cap Growth: Light AI (CBOE CA:ALGO) Grabs Attention as Artificial Intelligence Catalyst Puts Stock in Focus - kalkine.ca",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNSDhFMmJCR1FqWGdBQ281b2NmSDRJSERGeVJXaEd0VGNPQ0FqWEVwYk50Z1BrcTFCb21LLV9Ndy1Mb1N5a3U2WkFaMlFhM1V5TndzRjBzaW5uUVZaV1JHREFOWGU4ZHk1WmoxZjJZMWg2cUxLbGJYbU9jT0NmSW1CMl91ZUdxWlpZdXNhWDJ0M3diMXRqb0RMc05WdUJUdGVSbkxBSTMzVmtwMmFUZEREYTFvbjFndGRFRDg1QnprMG1GS2d0b1BrNTVzV0pacmxHNEl0T3lCc2pqVWZuR0Jsb1FZeWZtMFdJQ2tkc3Y3LTZBUWdldkJXemxLMmhaMDhFQjJyUkJxcjlWVm5Rb1V2Tmk2cw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-01T15:41:00Z",
+      "summary": "Light AI（CBOE CA:ALGO）因人工智能催化剂受到市场关注，并在Cboe加拿大综合指数小盘成长板块相关报道中被提及。文章关注其AI业务潜力及股价表现，但具体催化剂和财务细节有限，投资者仍需谨慎评估。",
+      "fetchDate": "2026-12-01"
+    },
+    {
+      "id": "8269",
+      "title": "OceanBase’s $560M Round Shows Where AI Infrastructure Money Is Moving Next - TechBullion",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSHFnSTEwZ2s5Q240OXlrckNiQWlBUXo1UWZiQUZNRHVVV2ZCZ21qZ2M4Q0pMN2hoXzNWc3RXSW4yVHRjc0xHMzhjcXJEVllBdEtCc2lIVjBSRGNqSnQ1RF94VzJuM1h0eTdBUlNodTlqYlVIalQ0NXBsWEs3MHhvQ2ZXZThaY0ZjN0p3UHRMNGNyT2JNb1ctdGRFQzJCUQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-01T15:33:01Z",
+      "summary": "OceanBase完成5.6亿美元融资，规模显示资本正加码AI基础设施，尤其是支撑大模型训练与推理的数据层。该交易被视为AI投资从算力硬件向数据库、数据管理与云基础设施延伸的信号，后续资金用途、产品研发和全球化布局值得关注。",
+      "fetchDate": "2026-12-01"
+    },
+    {
+      "id": "8270",
+      "title": "Huang defends China chip strategy, denies national security violations",
+      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-01T15:10:22Z",
+      "summary": "英伟达CEO黄仁勋在国会作证，为向中国销售AI芯片的立场辩护，否认违反出口管制，并回应其与一名疑似中国情报人员关系的质疑。此举发生在美方对华芯片出口与国家安全审查趋严背景下，凸显AI算力贸易的地缘政治敏感性及企业合规难题。",
+      "fetchDate": "2026-12-01"
+    },
+    {
+      "id": "8271",
+      "title": "Lilly strikes up to $1B AI partnership with Biolojic to find new multi-specifics - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTDJmdjRMQ1FWdmRYNV9YQVZIOUVXZmRQRWgxUV9VMkYyeU90UVNEMUY3bWdBQ3htWDljMjBMcC1Id2JINHJUVXdlc0RObVJQbGM5Q0VsendwTmx6ZHgzNzcyVjRjLV81b0Q5NFFjWmgyUUlpcXVmQ1FsUHYySFl5VFVRb2lfZkRGWHhOR3h6NXp2SVhUVHdaMXZxbVEwdWlRRzRTWThyX3pBb3oyOEhBbU56UQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-01T15:10:08Z",
+      "summary": "礼来与Biolojic达成最高10亿美元的AI药物研发合作，聚焦发现新型多特异性分子。合作将利用AI平台设计可同时作用于多个靶点的生物药，以拓展难治疾病治疗选择。大额里程碑付款体现制药巨头对AI驱动精准分子设计的持续押注。",
+      "fetchDate": "2026-12-01"
+    },
+    {
+      "id": "8272",
+      "title": "NCCN Adds Artificial Intelligence (AI) Searching to Online Cancer Care Guidance - PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQLWlSNk9qTWtqLWF5S1Ytd21BUnQ3ZFlRc3I0UkJKNWRLdUU4UERSN2k1UHZhVnotMzhxeEN6c0Z6ZU5XSmFaVkJ0RHdBZ29ZMkxNbGRhbUZnczFNeTNCY3pDel82eFlMNU1ET3hnTzBYVDN4VEUxZEw2Q3BRQ2ZteHhVWG96RWtjb2hZbnV6eHNmR0VSYk1aTUdfa2tpb3NxRWdmMy1YTzJUeHB6Zl9aMHhEcXRjSzBxWTZFRlQzeFNVYW5pTHpRNWc3cmVSVk1BQ0JJbA?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-01T14:48:34Z",
+      "summary": "美国国家综合癌症网络（NCCN）在其在线癌症诊疗指南中新增AI搜索功能，帮助临床医生更快速检索循证建议。该功能旨在提升指南可及性与使用效率，但临床决策支持仍需确保结果准确、来源可追溯，反映AI正嵌入肿瘤规范化诊疗工作流。",
+      "fetchDate": "2026-12-01"
+    },
+    {
+      "id": "8273",
+      "title": "When AI vendors change course, CIOs face the fallout - TechTarget",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbDlUSEtPTmtPMTVGdkdHaFlfQmtHblVvVjZoamoxRDdxQXFITU9IZ3k2TDVDMWVTZFJFazBNNkZldmhOckdtOVhzMlV3Rk9zTUVyZHJQVUxjN3lCWW9FVUZQbmxrNlVYZzNTdjQ5UkJsSmFYY0tTWHBSVGc3ZWNCRmprLTIxTFRGR20yVkxvOTRnVlFVWnc?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-01T14:18:18Z",
+      "summary": "文章讨论AI供应商战略转向给企业CIO带来的连锁影响：产品路线调整、定价变化或服务终止可能打乱已部署的AI项目。CIO需在选型时加强合同条款、可移植性与退出机制评估，避免被单一供应商锁定，并建立模型和数据的可控迁移方案以降低风险。",
+      "fetchDate": "2026-12-01"
+    },
+    {
+      "id": "8274",
+      "title": "NYU Launches Faculty-led Artificial Intelligence Institute to Accelerate Research and Lead in Development of AI - New York University",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1A5ZmtUNkdiTlNEVEZtUmNGb29EMDU1S1oyN29hSjV0OGhyZl9HUk9USjVOeElJaUg2aWxLd1NxeTlpV0NlQy1HQnc1TlVOQ05UOGdLZ1dXa3RXMnVveDJXb1Ixa2YydGNDV0tOeGlEd25sbFd1dGpwUmNFNjRVdEstWTEwUTdOaG42bGloRzU2ZWJEaDdLYkZKYnk3ZEtocmpsOGFaZWdiaTVya0dqdGFrOTFsSk9hQzQxQmVpeTM2bVFnOUZ5MUNLOWc?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-01T14:02:15Z",
+      "summary": "纽约大学成立由教师主导的AI研究所，旨在加速跨学科AI研究并提升其在AI发展中的引领地位。研究所将汇聚校内科研力量，推动基础研究、应用落地与人才培养，并促进AI与医学、工程、社会科学等领域协作，体现高校通过有组织科研参与AI竞争。",
+      "fetchDate": "2026-12-01"
+    },
+    {
+      "id": "8275",
+      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-01T14:00:00Z",
+      "summary": "FoodMarble获890万美元融资，利用呼气检测设备与AI解析肠道微生物组。其家用联网呼气测试仪和App可帮助用户了解进食后肠道反应，另有供美国医疗专业人员使用的临床设备。资金将支持把呼气生物标志物转化为可操作的肠道健康洞察。",
+      "fetchDate": "2026-12-01"
+    },
+    {
+      "id": "8276",
+      "title": "Analysis of the Artificial Intelligence (AI)-Generated - openPR.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUw5RWFLem51V05YMlFGU1RTdE5hMjlhWkhuekltbDNCVnJLZjAxd290a3BKcVg4Yy1kN2tmY2pTcjFCS0lDZkhaV0tZM0syVG55SFh5bWc5R0ttdVRYVEVBRGZTOGFyeVZUMHlTSVRSMzE5M0NhbXlKRGNJQk1VM2VKX2xzTGJiVTNGTWM3Z0NMQQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-01T13:21:01Z",
+      "summary": "该报道聚焦对AI生成内容的分析，涉及AI生成文本或图像的质量、检测与治理等议题。随着生成式AI普及，内容真实性、版权归属与滥用风险上升，建立识别机制、标注规范与评估标准成为关键，为平台、监管机构和企业采用AI生成内容提供参考。",
+      "fetchDate": "2026-12-01"
+    },
+    {
+      "id": "8277",
+      "title": "Overview of the Artificial Intelligence (AI) Market - openPR.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUTNOSXpfNHNmUkdPdXJLSnA5MVJBa1dqSThRSFJfMWVfRGdadkN4VnZXcHhTNUNrSGUzbWlnUVpRMVgxRnhfbEV5MEJWczVqYnJsRDI0enJyR09BMjNzVTdiaEIwdGtpVlBPZ1NRS010X3FaOW1iS0IxdzRkTGFWenRaWDVQYVM2bEFVM29B?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-01T13:16:27Z",
+      "summary": "该报道概述全球AI市场现状与趋势，涵盖生成式AI、行业应用、基础设施与竞争格局。随着企业从试点转向规模化部署，算力、数据治理、模型安全与投资回报成为关注重点。报告类内容通常用于帮助读者把握市场规模、增长动力及主要参与者动向。",
+      "fetchDate": "2026-12-01"
+    },
+    {
+      "id": "8278",
+      "title": "Globee® Awards Invite Artificial Intelligence Professionals, AI Founders, Entrepreneurs, and Industry Experts Worldwide to Apply as Volunteer Judges - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObHpweENXVzBwTmZZNC1CTlBMdXpLNUdoVFd6U1dmWEZqMUsxdzJrcTZERFhZaUhyT3F6MWZScllYR2plWG5CRU9aeldna0NmYkJ2UERUU1kwYThrVE5oSHpTSm9vQTVwZDE1WURWNndxSWpUeEJIRzJSMHpEZm9Hb25rWTJsR1dxbkpCZ2VITXVPMDFLYnB4X1N6RXJJR1JjMmdOenRaeTdlclJD?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-01T13:15:00Z",
+      "summary": "Globee Awards面向全球AI专业人士、创始人、企业家和行业专家招募志愿评委，参与AI相关奖项评审。该邀请旨在扩充评审阵容，提升评选的专业性与行业代表性，也为AI从业者提供交流与品牌曝光机会，反映AI行业奖项生态持续扩张。",
+      "fetchDate": "2026-12-01"
+    },
+    {
       "id": "8250",
       "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
       "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
@@ -74314,5 +74494,5 @@
       "fetchDate": "2026-10-24"
     }
   ],
-  "total": 8257
+  "total": 8277
 }
