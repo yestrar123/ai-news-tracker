@@ -1,13 +1,713 @@
 {
-  "updatedAt": "2026-12-04 09:21:22 UTC",
-  "totalArticles": 1,
+  "updatedAt": "2026-12-04 20:03:02 UTC",
+  "totalArticles": 101,
   "articles": [
     {
-      "title": "What will determine who captures AI value in Africa? - Business News Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUjc0NERHQlFwMzMxSUJFUDJQbjN6OVJJQnNiQm9NWmQ5LW00RzVMWEM1LTFPeGhuX1RqVXFiMWZyUGFZNHNxRGszbHNjLTdJVzZtMjZxTFBBeHhpTEE2Z0RqZGM2a0l6TGNMOE1kZkdLX2g4cjg1WWxTcjJtaWFWQjlUZlQtRXk2dEstNDBZR1BzNkVtY2c?oc=5",
+      "title": "‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriously - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ2sxckRTVXJ5ZGU0ZHdZai1mR0FjamppSTBqQ3pyTW9EbzNqelhuRkFPSWdwOGFhWkNnT05nbUNmM0c0YTI2ZC1LRURKcmt1NGNpSkFQSWdGV0R6YUNBS3lkRE0xVEtYenpiaGlxU2M3a2IwaTNZVHUzc0tyZUhUeWFRdlFVTkw0OWlHc1hCZDBkRl91WUJqYnBzOUI0eVA2RTNiZnpLbVQ0VHhPRkE?oc=5",
       "source": "Google News AI",
-      "publishedAt": "2026-12-04T07:30:00Z",
-      "summary": "尼日利亚商业新闻网站刊文，探讨非洲AI价值分配的决定性因素，即非洲能否把人工智能转化为本土经济收益。文章认为，关键条件包括算力与数字基础设施、数据治理与本地语言语料、数字人才培养、监管政策以及投融资环境等。报道强调，如果缺少本土数据、技能和基础设施支撑，非洲恐难分享AI红利，价值可能继续流向少数技术强国和跨国平台，因此本地企业与政策制定者需协同布局，提升自主能力。"
+      "publishedAt": "2026-12-04T19:14:00Z",
+      "summary": "英国《卫报》报道，议员卡尼什卡·纳拉扬凭借其对夸夸其谈的敏锐辨别力，成功推动英国首相认真对待人工智能议题。报道称他在政策沟通中注重事实与可行性，避免空泛的技术炒作，促使首相府将AI纳入更实质的政策议程。这一过程反映出AI治理在英国政治层面正从概念讨论转向具体决策，也凸显了个人推动者在技术政策形成中的作用。"
+    },
+    {
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-04T18:52:15Z",
+      "summary": "英伟达CEO黄仁勋就芯片走私传闻赴美国国会作证，但TechCrunch指出，其证词非但未能平息争议，反而让英伟达的处境更加复杂。报道认为作证适得其反，围绕高端AI芯片流向的质疑进一步发酵，使公司在监管与舆论层面承受更大压力。事件凸显AI算力芯片出口管制与供应链透明度问题，正成为英伟达面临的重要合规与声誉风险。"
+    },
+    {
+      "title": "Will humanity surrender to AI?: Rome conference tackles modern tech challenges - EWTN News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT3g3T0FCalA0WkRtc1dfX2J3VXhrVjJmcmh5SkNBTlFuWHhDZ2ZJVEp1VGpXOHZZb0N6WXdFTnhheFBhOV9FVmdjQ1daaFRPQXBiRW1tVGsza3g4bWpMRk1UNWRxelJXRDFUZG92c0dWSWx1QnJ2S1RtMjJSZHVvTzlYRG80LWxZbURWbnBZWkE0cTZfWXBsZWlKY3BOLVRCbDBWTlRUdWxDVTBRcEE?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-04T18:52:00Z",
+      "summary": "罗马一场会议聚焦人工智能带来的现代技术挑战，核心议题是“人类是否会向AI让渡主导权”。与会者从伦理、社会与人文角度审视AI快速发展的影响，讨论如何在享受技术红利的同时维护人的主体地位。报道反映出欧洲宗教与公共舆论界对AI治理的关注，强调技术发展应以人的尊严与价值为约束，避免人类判断力被算法取代。"
+    },
+    {
+      "title": "Tech giants agree to 10 rules for AI development after meeting with the King - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2cWVNQ3dKRmxHeUMyTWdkNjdlWnhUV2hEZ3NLNlEzZUNSUE9yNk54bU1XYXRFbGV4LS13UHlKMEZ5UGJfRTdIdGl4N1h6clBDaTRrWUpsZnQ3LTQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-04T18:26:00Z",
+      "summary": "英国广播公司报道，多家科技巨头在与英国国王会面后，就人工智能开发达成十项原则。这些原则围绕负责任、以人为本的AI研发提出共同承诺，涉及安全、透明与伦理等方向。此举被视为产业界主动回应监管与公众关切的自律性举措，也为英国在AI治理领域塑造国际话语权提供助力。不过，此类原则的实际约束力与落地效果仍有待观察。"
+    },
+    {
+      "title": "From global regulation to ‘kill switch’: five ways the world could rein in AI - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSXRuTjZ3WXdKMGs5YlZVQkFZQnA3RExQRjFvT0FOSEFrT3V6dFE0MVJkT1VpQkpoWkFWOUNXMEt5RWZyMlpieDdBWFFVbF9haFp1SDJ0TUdRZV9QdmY4WDdHRk1HeFdDeW9yNi1CQy16UTZZcXlfVmtGclVVY0pDU05pcEN1c2hGaGY3R3ZqU081WHpodWxJ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-04T18:02:00Z",
+      "summary": "《卫报》梳理了世界可能约束人工智能的五种路径，涵盖全球性监管框架、国家立法、行业自律，以及极端情况下的“终止开关”机制等。文章指出，面对AI能力快速提升与风险外溢，单一手段难以奏效，需要多层次治理工具组合。讨论涉及如何平衡创新激励与安全底线，并强调国际协调在跨境AI治理中的必要性，为政策制定者提供了思路对照。"
+    },
+    {
+      "title": "AI and the power to transform society - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOVg0WUJNaHc2RzFFekxLOV81VHlfdERlRUpSREI1WXltQ0MzdXAwUlV2ME5sQ3FMMV9jZmNWU3h4SXR3ZU44RTl5NHcxTGM4MVFSMVlXOVd1aU9nMEE3Z1dhY3ZZNWdKRDEyMzRkMjZoTTZ0SGdoNnFsNDBmVURzdFpuXzBlbENkaS1veV82aW1vUQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-04T17:41:00Z",
+      "summary": "《卫报》刊文探讨人工智能对社会变革的深远影响，指出AI正逐步渗透到经济、公共服务与日常生活，具备重塑社会结构与工作方式的能力。文章在肯定效率提升与创新机遇的同时，也提示需关注就业冲击、信息真实性与权力集中等风险。整体立场强调，技术本身并非目的，社会应通过制度设计与公共讨论引导AI发展方向，使其服务于更广泛的公共利益。"
+    },
+    {
+      "title": "Chinese AI firms halt IPO plans after Shanghai party chief's downfall - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNmNWSGhZOG9GaGRQQkJmQnV4aWJZODNKWXhaN2RxNmVuWlJKZ003UTQyRXJvWkM1cjI3a29xcnFGM05uN19tUHdaYjhNRmFKNzBaUndKZW9iZi1uUE1RZkt3d1dPM0RBZWtXYnA2U0M1MkFKU1FkQ0ZZRXhDV0xIOE9FSlNtY2w2MENhRV9ya1Z1T1J5bDBjdTd0bl9odHJWT3BPWFQxUnpmQnZWTjNlT2ZiYzZUNlk1V1E4LWpybktXV0YwUGxTazBYbTM5Nm92aS0yQlRTSUVxbzByXzh5NG53SW5EVUZJUjF2cUVPQdIB9AFBVV95cUxONjBzYlVtZ1BjUjJra1l5NzZrRU92cF8wbHJqMHVKV0Zwb3BaSFdDa1JzaGxfNXJmTVQyZTZwc0t4bmZFWGtJZTZWV0RESDhfYnAza2xWLWxHNXltbko2QW9uam4xQTZQVzJNVTVLZlZJNTdrTl9YeW85aHJPZ2lyT0JIdGt2N1VIcEpBR3RyY09uVXRNMm9Hb3hkYjloa3dyTy1hMGVpdUlfZHZ1N1pSQW1QWDF5MTNzZTRpN2QzSUdhMDVid1JHZjB1THMtcnpleVZLd04wal9VTWk5UlhUbm5NWkdRVmJQWGdjMTBBbTcxUGZD?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-04T17:32:56Z",
+      "summary": "据Business Standard报道，在上海市委主要负责人落马后，部分中国人工智能企业暂停了首次公开募股计划。报道将企业上市节奏的变化与地方政治变动联系起来，反映出AI企业在融资与资本市场运作中对政策与治理环境高度敏感。该消息凸显中国AI产业在快速发展的同时，其资本化进程仍受监管与政治因素的显著影响，后续进展存在不确定性。"
+    },
+    {
+      "title": "King Charles and tech giants set out principles for human-centred AI - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaTNNdHEzT240NVlOcENFVTBCdzljdVBzbGh6SU1nVVpXQ19nVS1UX0dNSldvTW9qUEJlTjVjZXgyaF9qOHhJcENGYVJzTFg3MVZscFNFR2p4TXVyZ19WaVJHSmxLQXFvSWREdTBZUnp2RWJyc3NIbDBoYV9CZ1A1UFV4bmRfN1hnZlZkWWdXd25pR3NJNF80eTJla3poSlNpRXZNT2JOS3ZaejU0UnB3LXZVbw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-04T17:23:16Z",
+      "summary": "路透社报道，英国国王查尔斯与多家科技巨头共同提出以人为中心的人工智能原则，强调AI发展应服务于人类福祉并保障人的尊严。相关原则涉及安全、责任与伦理等层面，体现英国王室与产业界在AI治理上的合作姿态。此举意在为AI研发设定价值导向，并提升英国在全球AI规则讨论中的影响力，但原则的具体执行机制尚待明确。"
+    },
+    {
+      "title": "2 Artificial Intelligence (AI) Chip Stocks to Buy Hand Over Fist Before 2027 - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeEJpelc3UkNOSDZVLUdIXzZHNkMtMjdkSWxpQ1h2X1JOUDFiLXI5LUtlU3pjbFYwVzlhUXJ1SnZXV2pzZDlVU2N0dnM3RTJPYkVLWnVOcHNHd2dmYmdQRzNWOUIzc3BZbmVGejV2YllBV0R6THZnbW4yVkUyWDJtT1hEN2pOTi1tZkJGamxpOFNPUHNEY055UGRLYUw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-04T16:20:00Z",
+      "summary": "纳斯达克刊发投资分析文章，推荐两只AI芯片股票，认为投资者应在2027年前积极买入。文章基于AI算力需求持续扩张的判断，看好相关芯片企业在数据中心与加速计算领域的增长前景。此类观点反映出市场对AI基础设施投资周期的乐观预期，但报道未充分展开风险提示，投资者仍需关注估值、竞争格局与出口管制等不确定因素。"
+    },
+    {
+      "title": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall - Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdGk4bW1rZlZFcFJ0MmZsc2N0QnRxeS12RVFuTk45NEpOcW5wak1DckNPcExmLXRXX0ZRc1p6b2V6RnhOV2FLWF9Pd0lmZUVvVGd0UW1Sc2JvWk5nNnE3TGN3b2hpRS04UXlLRHdITklsMERJMk00TnFLaWdqMW1TVUloZGpFRXd0aWl2MU5JZUZicmE1UEdGQXJn?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-04T15:19:00Z",
+      "summary": "Investor's Business Daily报道，OpenAI最新营收报告再度引发市场对人工智能的担忧，AI相关股票随之走低。报道显示，投资者开始重新审视AI企业的收入兑现能力与商业化节奏，对高投入、盈利路径不明的疑虑升温。这一反应表明AI板块情绪对业绩信号高度敏感，市场正从概念追捧转向对实际营收与可持续增长的审视，短期波动可能加剧。"
+    },
+    {
+      "title": "32-year-old 1994 Jeep Cherokee transformed into an AI-controlled car with Claude-designed central computer — ChatGPT or any AI can be used to operate wipers and lights, monitor fuel, and more - Tom's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQd05jRkFwMFVLRGxzN2sxb0ZWRnNmTGt6eWM4OUplVG9kNHZSemFycE1qZkZaR3VMdC1mVWl6c0NEM096dVdPd3NLUDNkX1QxemFaVS1mLVJFeVd0RFJlYjVHRnMtTWpXR2o5cDQ3MnZWdEJXaWtZUlh6Mkk0ZlQ0c0diSkRRQ21fd09NaEcwQW1nZWNDTzFLTVFFeU5Rc0hnWlQ3WEFaVU5SYmI5RDRrY01FWkp1c2VBOVJWZENkSDgwWHdkNmFsd1JrelV3dGlDSUNwM2R0ZW9ZRjBickt0U0tCM292RWhBMC1FZ25lQThpQlB2aGt2VHR4bEZfSDRSV1pOZDJQX05BWlRHdU5GeE5JdWZXVjdlZk9iX2FST3JiMl9PMFNYSkJ5bk00WTgwODhKM0VjNGNCeWs2cWhkSw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-04T12:10:12Z",
+      "summary": "一辆车龄32年的1994款Jeep Cherokee被改装为AI控制汽车，其核心计算平台由Claude参与设计。系统允许ChatGPT或其他AI模型接管雨刷、灯光等控制，并监测燃油等车辆状态，展示了老旧车型通过大模型和中央计算实现智能化改造的可行性。"
+    },
+    {
+      "title": "AI Artificial Intelligence Ventures Inc Shares Face Selling Pressure as Fundamental Outlook Draws Focus - kalkine.ca",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVC1ZZ0cyS05lUUZmYVU1NWRBbUJfMXAtOU5hLXgyU3JtVUFaaHdfT3dHU3RHQVFXWTVrUnNGcGRydHpVcXlSWnEzbm5Yb3RDNHREbmJ0dnM0SC1VdGttclI0MDRGM0kxYWROVnlEMDB5Tm83UHo1UGJXd20zMk1QVGpEdFI5UWVyb3V3Q29jaWUxak5rMGdKUHEzUU11RW4tc2JwUXA0RHAyYzR1QmNsZk5ud2w3ZVRxaDJrblZzZ3h6SE1VdjJGMHdBRE1Ud3llTE1lNXh3MktyY2lFakhLWHVLR2htdw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-04T11:40:00Z",
+      "summary": "AI Artificial Intelligence Ventures Inc股价面临抛售压力，市场关注点转向公司基本面。报道显示，投资者正在重新评估其业务前景、估值合理性与盈利路径，短期资金流出反映市场对AI概念股的态度趋于谨慎，后续表现取决于基本面能否改善。"
+    },
+    {
+      "title": "When AI Gets It Wrong - Irish Medical Times",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9SNl9DcS1vU19HOThTd0RfRjdfTmhHVnZqS1FvMmRtXzdRTWxzVDRBU2dCYjFDTkQ3UEJZQnpZOVBQUVdxMTJEM2N2eUcxdTEwMWY0Z0dRQzFNXzVXb3F0ZWgxWVhMc2c3ajNwbUpueWxGeVJLMm5NUg?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-04T10:48:12Z",
+      "summary": "《当AI出错时》聚焦医疗场景中人工智能判断失误带来的风险，讨论算法偏差、数据质量问题及临床责任归属。文章强调AI辅助诊疗仍需医生监督，并呼吁建立更完善的验证、透明度和纠错机制，以避免错误输出影响患者安全。"
+    },
+    {
+      "title": "President Trump's Investment Team Buys 2 Ultra-Popular Artificial Intelligence (AI) Stocks - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd0RvUjNPZmlKM0hsR0J0WTlGM3hDcGFZNnJnZVduaTZOOXF0ZmVmZHNyenBXNS1IUDlrMXlUUzVMUWxNSTJ6Ml92VTE0c0Q2THdiamxRWUFYc2NvVEoxX0hTSXFuWmlpSHlUcTF3TjhaOU5jNVRGQ3E0bUNyaF9qdkVIWnRnNmdDLW9INTYzQ2YzZXdIUng2ZmdCU0pMeGNDQ2V6UDc3NXNiTWhtVm9HQ0tOdk03U205YVM4?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-04T10:17:00Z",
+      "summary": "报道称，特朗普的投资团队买入两只广受关注的人工智能股票，显示其资产配置对AI赛道保持兴趣。消息可能被市场解读为对相关公司增长前景的认可，但具体标的、交易规模和投资逻辑仍有限，投资者不宜仅凭持仓变动决策。"
+    },
+    {
+      "title": "Bitcoin hits two-year low over AI encryption fears - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11cHUyTVNrUjJLQ1N2c241LXZIZmFMSDBnR0NQd1lhc2s0UXZkanJ5Y0gzR1BDNHYteGdxVl9SMEtpemN1MFY2UkFybVotbUdsS2dNY1h1Z2l0aXc?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-04T10:09:32Z",
+      "summary": "比特币价格跌至两年低点，市场担忧AI能力提升可能威胁现有加密体系。投资者担心，随着AI加速密码分析和攻击方式演进，区块链与数字资产安全面临新挑战，风险偏好因此下降。报道反映AI安全议题正外溢至加密货币市场。"
+    },
+    {
+      "title": "US administration officials met with signers of AI accord on Thursday - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQmlCZHBmU05kcnBVeU9TNXhCem93Si1feHRMN1FtN2JIRlVjbW1vTVROTzQ0MkVtVjhFMkl3S1Y5ZG1oX1RWZTN6aWR6bmZCNVFLbWNmODRzdHR4dXUybzUxR3YyYVRVSnFYZWFKQndEb2tiME1WQ1ZXTVZ1RV91LXNLbUNiM0FYZVpTQ09JWkZoMktQZHI3TDhHYkRxUW1BeHFsTFNDSmg?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-04T03:05:15Z",
+      "summary": "美国行政官员周四与AI协议签署方会面，讨论协议落实与后续协作。此举显示政府希望加强与产业界沟通，在AI安全、治理和合规方面形成共识，并推动承诺转化为可执行措施。具体会议成果和下一步安排仍有待披露。"
+    },
+    {
+      "title": "Microsoft, Google, Apple And OpenAI Urge Urgent Encryption Upgrade Amid AI Security Fears - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS0lZY3UwZk0tM1IxZVBMUDBzaHcyU0txdmJHY2FqZzJvQnlFcDVoMERVYjMzTk9laVY4ZU1wTVlGZVpLMFcwX19fSEFCZUtXTDlCLW1sNnJya3NLMC0yVHY3M0hjRXdNejlWTUZmWDAzMHV6d1VMZWhHQ1RwU29UMDNZbTZtWi1mWU1wMExTRTFCRFZJbmZ3bWVrbG5jRThEZThqTms4YzY1UkJMTk9NUllBRS1JMUhtd29XVWt0LXg2V0w4NXVkekhiRFdUWkIxOEctLVBjR23SAeABQVVfeXFMTmxaUkFRdVhULTkyX1VHTnZkYlRFVV9CTnE4Y3lOX1dtRkh5YTdUZWF3QXR5TWhNdWNSelRjVGZzSFpTMmtFZFdKUlNiVW9ISG9lSlY0TVZ1VEJWcjFBQ3NWVHI0SlE0NmFiRndNaW84dVJINjhONGxFclh3VWNHMkxkR3ZONEVFYlR6STRHcC11ZXNRa3c1NTdEZjNLX2ZXRVlzSkJQMkZMb2NiZHRaSmE4MDdVdDZOamxmaGNRcEFQUThPVWN1LVRfQ1NsdFJ6R3BzUW9HR3ZCekZSQU1ibEU?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-04T02:39:04Z",
+      "summary": "微软、谷歌、苹果和OpenAI等科技巨头呼吁尽快升级加密技术，以应对AI带来的安全威胁。报道显示，各方担心AI提升攻击能力后，现有加密标准可能加速失效，因此敦促采用更强加密方案并推进迁移，保障用户数据和基础设施安全。"
+    },
+    {
+      "title": "Florida court seeks investigation into prison AI use over inmate's filings - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZkhySEVkM3JDdjQtOHp6Z1k3bTJQUUhPYkh4cnhfM2hQUGgtT1dVaXd1dmR3VVhSNUY3Zk4yU0RaRkJId0hZc1BjZ3p1Q0RQQ0lGM1RzLVg3V3cxUFBrV01HbC1sanN2Z0NsdDZ6X1NxeHo0WV83V3RCRUdRTC1hQXROSjd4S0Q0c3BWOHY1ZVpVX0pKbFFLNEhB?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-03T23:16:18Z",
+      "summary": "佛罗里达法院要求调查监狱中AI工具的使用情况，起因是一名囚犯提交的法律文件疑似由AI生成。法院关注囚犯是否借助AI起草诉讼材料，以及监狱管理、设备访问和文件审核是否存在漏洞，事件引发对司法系统中AI使用边界的讨论。"
+    },
+    {
+      "title": "How AI Became the Newest Wedge Between Us - Chatelaine",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5uMGNCbnRULWNVYzhQOGotRll1SWgyXzY5U2RSSy05bXlQUnYzMEdWOG5Ldzk0WkhFLXpBdnpvWnRCSDVBdzVMRE8tLWV1N18xclBjNjFtNDhyX2FvZTY1WERvZ1pLLU9JWUNzMUlxekdfU3puamIyYkxPWQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-03T22:27:34Z",
+      "summary": "《AI如何成为我们之间新的隔阂》探讨人工智能在亲密关系和日常交往中引发的分歧。不同人对AI工具的使用方式、依赖程度和伦理看法不同，可能造成信任、沟通与价值观冲突。文章提醒，在AI普及过程中需加强对话，避免技术选择演变为关系裂痕。"
+    },
+    {
+      "title": "AI startup Cognition valued at $78 billion in $3 billion funding round - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZkdHY2pvbi1kVVQtMVp2NWN4VDEtSFV4OHhiX2NqS1hLcHdIaTJUd1QtbVpNRFZYazFKcjhfS3I3bzc3YzllYlRlYnRPWWd5cWUzRElFYTNOWGxERmRQOGlYdElpNWZaWWVDSEdrTk1QUTQxR3phMkEyZnJ1VVo2aWRBZGRPSXNjWGNSSlVpa3pna1p0TnprZVMtdUhNemQwWU9QcjBLUmtQS2c?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-03T20:13:43Z",
+      "summary": "AI初创公司Cognition在最新一轮融资中筹集30亿美元，估值达到780亿美元。报道显示，资本市场对其AI产品和增长潜力给予高估值，大额融资将可能用于技术研发、人才招募和商业化扩张，也反映头部AI初创企业竞争正持续升温。"
+    },
+    {
+      "title": "OpenEvidence makes enterprise AI free to integrate for health systems, practices - Fierce Healthcare",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVm1KYlR2TUFrdjFDVWUwOW1qZ3RYeXY3WFRfZU5zZk9hRFJ4QjYwN0pBMzJGSnU1b1hEYTNCbnVXNWpCdmpRNTY0UFFZdzZUS1lqdl9BVTVLTThrQVFzRi1kMS1zUU5QUGRWYjgzdGxDYkpTYkdDeDJmLV9QcGxxYi1JVm5ieXBsVzg0enRfNkNaUm9TV3FxNHREMWsweG9xV3lfWkxMbC1FM3d0MFo2YXI2VjZrci1wZnBJY2tsZkR3M3ZvM3FwdA?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-03T20:05:00Z",
+      "summary": "OpenEvidence宣布面向医疗系统和诊所免费开放企业级AI集成，降低医疗机构采用AI的门槛。该举措旨在让医院和诊所无需高额前期费用即可将AI嵌入工作流程，提升临床信息获取、决策支持与运营效率，并推动AI在大型卫生系统和基层医疗中的普及。"
+    },
+    {
+      "title": "Are universities ready for the age of artificial intelligence? - UNESCO",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTXk2Z0tTdmVqYkplSEN2emVsS2xiWEJheWhiWGNvV19yMHJWa0JsQ256bnpJcU84alZOdjVQWExDYjdXYXZQQWctcHpJcThkSnFKZm9RcjBlM1J6TjQ3S0hQWUN4Q2swaFZIRTFOTzJ3bVdKTHBOWncwdlptZjhBNVhFZndERThFZHhwU2J4RUJKa3lJMVJCU0RvSXRSLUVYYlFsRjNsNGtsVkxYZ2VFbUhLeTd5R2d5QThFYzh0RVZxN3hJaDFObmhoaG1qLUU?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-03T19:12:45Z",
+      "summary": "联合国教科文组织发文探讨高校是否已准备好迎接人工智能时代，重点涉及AI对教学、科研、学术诚信和大学治理的影响。文章呼吁高校制定清晰的AI使用政策，加强师生AI素养与伦理教育，并善用AI改进学习体验，而非被动应对技术冲击。"
+    },
+    {
+      "title": "Has AI cracked encryption? - The Latest - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdnZDZTc1clNkM3BOSXdLT2RPeEJJYmZYRHloLUQxMmNWOGhMM1h1bFh1ek1kSkdyaTFkVmVqRVlzanBzczBoVXllUkZzUlNJSFpVS1VCZVlDUmZQZDNiMFpBNUJwZTJFVGxYSnQ0UGpfcGotYXk3MHBJQXNyRzM5WW1TRlAteUsxcm9lWXBNek0?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-03T18:33:00Z",
+      "summary": "《卫报》节目探讨AI是否已经破解加密，分析AI在密码分析中的能力边界及其对网络安全的潜在影响。目前尚无证据表明主流加密体系已被AI攻破，但AI可能加速漏洞发现、降低攻击门槛，促使加密标准和防御技术加快升级。"
+    },
+    {
+      "title": "Tech companies back US call to upgrade digital security systems as AI fears mount - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcjdOTUpyMmFnMFhCYVBoeTR4QW5jTmdOY2FhUXJHQlNPTWRaekdTclZfcnQxdE1VRzZzX2VIYkJNTjV6YjU0VnAweTNRSndSM3daMWRzUTg4dDVzVlFmOUt4dTF1T2JSSGRVWG5kYWFUMmFPelcxMmcwaUc1cGdXTjVrX01KQ2VySU1QX2V5akRkRHdLNkFLeTZsaV9TREdRS2tKdUppTjdjUQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-03T17:27:00Z",
+      "summary": "多家科技公司公开支持美国政府关于升级数字安全系统的呼吁，背景是业界对AI加剧网络攻击风险的担忧上升。企业主张更新安全标准、加大防御投入并加强公私合作，以应对AI可能带来的漏洞挖掘、自动化攻击和关键基础设施威胁。"
+    },
+    {
+      "title": "Let me be clear: AI is a national emergency | Bernie Sanders - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOTQ5aUNQVWc3SEpwSGNqbGVOWk5FaXlLVFR2aTBZbTIzbWdTS3JsdDUxYkFhOG03SDJHc0hVdm90ZzczRmtQRmtPTWEwUloxWFA0NUJteDdsWU01ZFhSLWpVeHprLTg5WS1RdThVN2M2LVVDd05ad1g3Q2FVdVdPN05kM0VPUmM5TGN0SWQ5SXBSSlpsTWdaRkhOcHI?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-03T17:04:00Z",
+      "summary": "美国参议员伯尼·桑德斯称AI已成为“国家紧急事件”，呼吁政府和社会严肃应对。他关注AI对就业、经济权力集中、虚假信息和公共安全的冲击，主张加强监管、保护劳动者、推进公共投资与民主监督，避免技术利益凌驾于公共利益之上。"
+    },
+    {
+      "title": "Chinese AI models help find encryption flaws as global security fears mount - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORjc0MmRaTGdnTW1LTDVHWWxvQUdxcml5Q1lUV25RV19PMnF4aHdxZ1dpbXFpQTNvMGYxOHhBeFAyYjlfU3d0ZnZIY1poR0JDSmE3dFV3b1BMY1g4ZzdET1VGMGVURzE2XzdMN21ENDJJbkhQV3I1b2NhcWk4SnY3V053RW1HRURVNDhuTElRVUk0b0Z1Wms3Tzh5Q3RqZXdnN244T1I0OVRoeHBJUjN2MFhNVGFzRFFnLTFZOFdSYlFQLXc?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-03T17:02:00Z",
+      "summary": "路透社报道，中国AI模型正被用于发现加密缺陷，随着全球对AI安全风险的担忧升温，这一进展引发关注。AI可加速密码分析和漏洞挖掘，既可能提升防御能力，也可能被滥用；各国需重新评估AI对现有加密体系的冲击并加强安全治理。"
+    },
+    {
+      "title": "Here's Every Artificial Intelligence (AI) Stock and Private Investment Owned by Leopold Aschenbrenner's Situational Awareness - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeV9qeVNsdU5aRHgwVmFpZThuTG4wT2pDd0Z1UVRiUXdtWDlYUkpjWElUb3V5ZkkzZGxvdFNXRVR3R1lucjZvcVZWVE80ejR2MmZnbU42aFd4eXFIWlB3TUlSRWlxY29YTE94OUhkMlJFYUlGYmNGYzJpTEZkd1JzZjR0Q2MtdXVkVjhQOWdfQnlTdzRScmc1SEU4VGYtWklNTE5xcUNibklEZHhHNnlmNE00QVVCNXZkcnpPdWxYNXZTeVNqVjNNTDJqelFvaE1XQWpSZ3hvaEE5Nk5v?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-03T16:15:01Z",
+      "summary": "《Motley Fool》盘点Leopold Aschenbrenner旗下Situational Awareness持有的全部AI股票与私募投资，展示其围绕AI基础设施、模型层和应用层的投资布局。文章为投资者观察知名AI投资人的配置方向提供参考，同时提示持仓披露滞后、集中度较高等风险。"
+    },
+    {
+      "title": "Do AI Androids Dream of Electric Layoffs? - In These Times",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQTJSUElObmVZLW5IVWpqYnc4UWNvb2JsY0U2R1JDZ09yckMzTmplbXJnYWdRamREVnN4cldxMzZxakg5ZjVhYWxCZWtoaUczb3JpNDQzMzVubm1jOUVVc3ZOVzNYejlzckZselVWUWFpRFQ2c2ZldWZEUzQ2bkptdFNjSWhuX3lHR0tiQm13?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-03T15:00:00Z",
+      "summary": "《In These Times》以“AI机器人会梦见电子裁员吗”为题，讨论AI自动化对就业和裁员的影响。文章可能关注企业借AI重组劳动力、工人议价能力下降及政策应对，强调AI不仅是技术议题，也关乎劳动权益、收入分配和社会监管。"
+    },
+    {
+      "title": "Tech companies issue urgent call for advanced security over AI threat - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14LURyVGRyUHdHNlEtM3BzNlVCVjFLMDd2YWN0emxVcUFGSy00Skp3b2FqcFh1Y3N4c2EwYlpod1dfZFdPaGpPODZOTGVuVG9WQ3EtUHJIZmNTcDA?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-03T14:55:41Z",
+      "summary": "多家科技公司紧急呼吁采用更先进的安全措施应对AI威胁，担忧AI被用于增强网络攻击、模型滥用和关键基础设施攻击。行业敦促政府与企业加强合作、升级数字安全标准并加大防御投资，以降低AI快速发展带来的系统性风险。"
+    },
+    {
+      "title": "21.2% of Cathie Wood’s Portfolio Is Invested in These 3 Artificial Intelligence (AI) Stocks - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMjgzTHJEcHR6aERiS2RFazF2Q2hEWEl6Y3kta1VKc3BUa25WVVJqaTVFMG9sSU9KMC1pWnZTUHhsdllkRGtFaGxvbXZBa29tQWRjYm8wSFZVUmlOc3hrbTZoZ1hSUzVqQVRDUk1WdXVhaEUzZ2R6OFJoa2wyalpvek5kY05Sc2JCM3RsQnIwVlVJcUFjbkJaMF9uVFFvZnozS29qTG9UbDFpQm1wSUxSdnJQTzNua19GYXJLVHExTnFkZno4TXRiTnNaWQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-03T14:30:02Z",
+      "summary": "《Motley Fool》指出，凯西·伍德投资组合中约21.2%的仓位集中于三只AI股票，体现其对AI主题的高度看好和集中押注。文章分析相关持仓的增长逻辑与潜在波动，提醒投资者关注估值风险、集中度以及AI行业竞争格局变化。"
+    },
+    {
+      "title": "Big Tech sounds encryption alarm as AI fuels cryptosecurity fears - The Standard (HK)",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcjI5NklEb3hhSzNYRmIzQnRaNGhPZVd5SlhpdlctaHpfYl82NWZDajEyX01zTmRXRkxkUGNTZFNmbHp2NWs2bDV5UFZRbzVWSWVNUExQaWFQcWVpWnRQQVp5VFFXWHBaQmZCSFFhVS1oQ1piTzJUU05uV3JwaklxbGNpRDZZMGJ0ZTNLSmdqd19BdTRxTVdyX20zQndXZm10ZFR1OEZpcElYS3duYmJha2I3QUUxMmd4Qmln?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-03T13:34:35Z",
+      "summary": "据The Standard（香港）报道，大型科技公司就人工智能加剧密码安全风险发出加密警报。报道指出，随着AI模型能力提升，传统加密体系面临被加速破解的风险，业界担忧现有安全标准难以应对AI驱动的攻击。大型科技企业因此呼吁加快采用抗量子、强加密等更先进的加密方案，并推动行业与监管机构协同升级安全基线。这一动向反映出AI能力扩张正从技术层面外溢至网络安全与数据保护领域，加密基础设施的更新已从长期议题变为紧迫任务。"
+    },
+    {
+      "title": "AI's impact on junior roles: Why not to cut entry-level jobs - World Economic Forum",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUHExajQ1MjdjREhIZnp6NlBpVlZTelY3R1M4eGpOelJnVU5XSVVIZEdsMzlFaEtJd1l6dUhVY21Ld00ySnFiNDduRWhvckg4Mm9DR0ROaEZuTE9RcWY1ZklkRnBQdHpXQVJ3ZVM2Wlpha2JrbTUtNTRsRFk4akpCamFkUTF2bDhaa0hzSlFIRWV0OTVlLWZVbms2cEZzbGREY3AxYTQ4Xy1EcnN4Y1ZBaXVrQVdWTV9yS0dkbw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-03T11:46:45Z",
+      "summary": "世界经济论坛发文讨论AI对初级岗位的影响，主张不应简单削减入门级职位。文章认为，入门岗位既是企业培养未来人才的通道，也是年轻从业者积累判断力、协作能力与行业理解的起点；若因AI替代部分基础任务而大幅裁撤，可能造成人才断层并削弱组织长期竞争力。更合理的做法是重构初级岗位职责，让新人借助AI承担更高层次的分析与协调工作，同时配套培训与导师机制，实现人机协作下的人才梯队升级。"
+    },
+    {
+      "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S. - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LQllLSk90SnJxYzQ1akQ2NDBEaExrX1daRHA1VmlLVlo5c29telgyd2NHVFdoOFg5RWZheEktMDlZMU56UDBYNjdKd0FGa0pUTDlMWlNVZFRwcERJVnBPamRubXBRNWRmemU2bkU1ZFpkUmlxd29YWkdlUQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-03T11:00:01Z",
+      "summary": "CNBC报道披露一起引发关注的安全事件：英伟达芯片曾被用于训练一颗中国卫星搭载的AI系统，随后相关能力被伊朗方面用于对美国发动攻击。报道将焦点放在先进算力与AI模型的双用途属性上，指出商用GPU和卫星智能处理能力的扩散，可能使原本用于民用遥感、通信的技术被转用于军事或网络攻击目的。该事件凸显AI供应链与出口管制的现实难题：硬件一旦交付便难以追踪最终用途，算力治理与卫星数据安全亟需更严格的审查机制。"
+    },
+    {
+      "title": "Pensions Ombudsman plans process changes to tackle rise of AI complaints - Pensions Expert",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQODFVQ1N6bGJVMFdQSi10ck41ZDlwdnRmYzhneEN0S1dFWFZ3bkV4NEsxa1hieVI0eXBiR0otTFF3SFNrU0s5Y3VsUG4zdk1xUXJrN092bW1Cd3REWmtlUXZKdk50cHo4RC0zNnUzdThaVHQ3VUVYWWx6TEk4OEdVRW1QNmFwRkE4YURLSlVqaUtKVFo4Y1h1cWR5di10aHMxZkk2Q3RjdGFzTDhQOENpSl9YNF9tV1h1LTBoVDY0UGhfRXE3UGphQw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-03T10:53:17Z",
+      "summary": "据Pensions Expert报道，英国养老金监察专员署计划调整投诉处理流程，以应对与AI相关的投诉数量上升。随着养老金机构在客服、福利计算与投资决策中引入自动化系统，涉及算法错误、信息不透明及不当建议的争议明显增多。该机构拟通过优化案件分类、加快早期调解和提升技术审查能力来提高处理效率，并更清晰地界定AI使用中的责任归属。此举反映出AI应用正深入金融民生领域，监管与争议解决机制需同步适配。"
+    },
+    {
+      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption - The Verge",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdzRrc0pISTZyMm5NZVRPbmxPZnRkQk81NVNWcExtakdVazV4Y01qMERqZGtZQU51eElYNzJULXVNUms3RXEzb0pFcFcwSWtpMUpZUHBpQTMybWd0dzUwRHFfZVd4OGR3aDVJSmV4UVF1MGU0TU5CR3J0bzNocU1MTUhNMGg4YmVVU3NHYVJWWU0tOVVEOTlIRU9tR2ltWjdFdnc0aWx4Nko1WTR1cktfVjJTenk?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-03T10:28:30Z",
+      "summary": "The Verge报道，Anthropic、OpenAI等多家AI公司联合呼吁紧急升级先进加密技术。业界担忧，AI强大的算力与代码生成能力会大幅降低破解传统加密的门槛，同时“先收集、后解密”的威胁使当前传输数据未来可能被攻破。相关企业主张加快部署抗量子加密与更强的端到端保护标准，并推动政策与产业协同落地。这标志着AI厂商正从模型能力竞争转向主动参与安全基础设施建设，加密升级被视为保障AI信任的关键前提。"
+    },
+    {
+      "title": "Character.ai to sell app and ongoing business for $24.7 million cash - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN1V1aWlOSWE3SjMzbXJsRUotZElKaVo3QjdRMlNJN1RCcjdCaXN3Zm11ZVlDLVVkLVVfRkVpcFBQemdmWU1QNzBNdVdna1VPTU1BanlBMl9jUjJENERYVS1adFBObXlSRUtZRUs5YXNPZHFoMGtha0hYbzlXVmo1eHo1QmZYM001ejVDWmhfVGRMTDRRZmI4RGt5XzZRUWZRMkg2Q21oUU02ZV9xdkY4?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-02T22:25:43Z",
+      "summary": "路透社报道，AI角色聊天平台Character.ai将以2470万美元现金出售其应用及持续运营业务。交易价格相对其此前估值明显偏低，反映出AI陪伴类产品在用户增长、内容合规与商业化之间的压力。此类平台以个性化角色对话为核心，但面临未成年人保护、有害内容治理及版权争议等监管风险，运营成本高而变现路径有限。此次出售也显示，AI应用层竞争正从概念热度转向可持续经营能力的检验。"
+    },
+    {
+      "title": "Business Insider to cut around 25% of staff as AI upends web traffic - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSll6a2dtQW1HTEExUHFyUUZVMkExM3U5ZFhaSzhOQ050NVdLUmdTM0RLLUlUWWZBeEFEaWV2VmNOLWJSS1FsUkR4OWMycnlmVWxIUHptdldFR3B1TlQ1bEN6dTZubkN4MTduMzd4WWtlR19nbE9MbWJMWVpvbVhHa0hfMXBHZU1kZDVLZm5KeXphX0RubEI0bGxiSFJ4Q2FvcGdsY2xxcGk0VmNaSkE3MXNR?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-02T21:36:52Z",
+      "summary": "路透社报道，Business Insider计划裁减约25%的员工，原因是AI正在重塑网络流量格局。生成式AI摘要与聊天式搜索减少了用户点击进入新闻网站的行为，导致依赖搜索与社交导流的媒体访问量下滑、广告收入承压。此次裁员是AI冲击数字媒体商业模式的又一案例，也凸显内容生产方与AI平台之间在流量、版权与收益分配上的紧张关系。媒体机构正被迫重构内容策略与收入来源以应对结构性变化。"
+    },
+    {
+      "title": "Artificial intelligence and the future of public opinion research - Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZQ1phckluV04zTmtTV2NXQThGQXcxanp1RkxWMVlEWG03SFJlbUZNSkc1eWVQMTM3RGxjUG1ZVzl5LUtpUTRvNFZjbVpLM2Z3Rm9NTVFHeG1WSEU2UEJN?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-02T20:03:11Z",
+      "summary": "《自然》刊文探讨人工智能与民意研究未来的关系。文章认为，大语言模型可用于辅助问卷设计、开放题编码、样本模拟与舆情分析，提升研究效率并降低成本；但同时带来代表性偏差、模型幻觉、训练数据污染及受访者隐私等风险。文章强调，AI不能替代严谨的抽样与因果推断，研究者需建立透明度、可复现性与伦理审查标准，明确人机分工，从而在保证科学可信度的前提下发挥AI的方法论价值。"
+    },
+    {
+      "title": "Ex-Google chief scientist Jeff Dean's AI startup Discovery Loop raises $1.2 billion in seed round - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc2ZGZ3B2LWY0M3RSVTU2aUVzVmV0OE9wMXV2dnpnMkRKMXpSal9vLUxLMVBvSHJQQVJPNnJfYWJSY05LY0JtOHB1NGxwUVlFd1dzZjE3Q1Ytcmx1cnlXaW9ST0h3N1BvaklJUEFjS2pQRTZXVHZiQXplMU9ieG5HR01MNUhvVWlFNGtHZUhwQzVhZnA3d0E3YW9zMHlrT2tGWTdZODRLUHdSTkM4TFhZNDVIa0lrcHJDcE1FMGdUQkY2X3c3X3c?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-02T18:19:41Z",
+      "summary": "路透社报道，前谷歌首席科学家Jeff Dean创办的AI初创公司Discovery Loop在种子轮融资中筹集12亿美元，规模罕见。如此高额的首轮融资凸显顶级AI研究人才与创始团队的资本吸引力，也反映投资界对新型模型架构、科学发现自动化等方向的强烈押注。资金预计将用于算力采购、人才招募与基础研究。该消息说明AI投资热度仍集中在对前沿技术路线具有决定性影响的核心团队上，行业竞争正向研究源头前移。"
+    },
+    {
+      "title": "Scary pace of AI needs more intelligent oversight, less self-policing, says Kraft Heinz CEO - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZFdGYnhWM2JrZ2twM1hYZmhPN1F1M0EycFV5RWx6X0d4Q0tZWlczRENNTFg0SWh0b195Ny1ab2M0Nzg1UmFnTDJ3QVNVNHJ6X1FnN3hjTGg5YnhmdlBvREZhMXZ1SzUzem5IRVBUcE5YMUVyOWhFbjdveEtPeDJTeU5RVV9GaGJDTURhdVIzOWFPOTE3LXloTUMzSjJxZWptSzN1Z09ja3pPQTNCZUtiN0d0Mm9ZNTVHNm9Yc3BVQzhTbzA0RjZMNg?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-02T17:57:51Z",
+      "summary": "路透社报道，卡夫亨氏首席执行官表示，AI发展速度令人不安，需要更明智的外部监管而非企业自我约束。他指出，AI在供应链预测、营销与研发中带来效率，但风险外溢速度快于企业内部治理能力的更新，单靠自律难以建立公众信任。其主张监管机构应制定清晰规则与责任框架，同时保持技术中立，避免过度束缚创新。这一表态反映传统行业高管对AI治理的普遍关切：既要用好技术红利，也需制度性护栏。"
+    },
+    {
+      "title": "AI companies will likely come under EU financial supervision, regulators say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOelp3SUFfSGY3ekJjcDZUNkF2WS1nZ3g3ZzhxN2plbWdOX0V3NDUxVi1UWUFSMmpkVFdxeWJ5a3RndEJxaTVqNVM2cGpmQm45a3RVT1FLd0U5Zk0xSHhsanNuQzR3TnlSNXU4Wk9NRnFRNFliZkk2Q1BBbnF1YmVkZ3hoSUg0eFlrZGJIUXhQdGlKR3VqYjJqOGl4V3JPbnhzMFVjbTlaZFVxT2UyTGpVZFVuOWRmZGg3dFFsVkVUUTB5QVBTM0NF?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-02T17:24:29Z",
+      "summary": "据路透社报道，欧盟监管机构表示，AI企业很可能被纳入欧盟金融监管框架。这意味着提供金融相关AI服务的公司或将适用现有金融监管规则，在模型风险、算法治理、外包与第三方依赖、数据安全等方面接受审查。此举反映出监管层对AI在金融领域可能引发系统性风险的担忧，也预示AI合规成本与准入门槛将上升。"
+    },
+    {
+      "title": "Did Anthropic just break encryption? - video - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQkt2WEotcFB2VzNjdkN2S2VGSHpfTE9wdy1FeG9FOWMwXzlISFFUd1hSSnV0TFB1b2otTU05X0NXcElxbFl4NXhMcVBqMHNzM09RX0FMVGVnLWl2MVBmUEdXRTFiV0NiZVN1RE5ibjRTWTNhWW80UE9VZ2NWYzE5aVE4WXpGLXNYaWFPTWktQjMtZEhlRmVPZnRRdw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-02T16:31:00Z",
+      "summary": "《卫报》视频节目讨论“Anthropic是否刚刚攻破了加密技术”这一话题。所谓“攻破加密”多指大模型在密码分析、漏洞挖掘或协议实现层面展现出超预期能力，而非真正破解成熟密码算法。该讨论折射出业界对前沿模型被滥用于网络攻防的警惕，也提示需区分演示性成果与真实世界中的密码安全威胁。"
+    },
+    {
+      "title": "Where the name artificial intelligence came from and why super intelligence is something else altogether - The Conversation",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSGF0dllqc1JoZTRQTE1xeFItSzdJVkFjbG1oOWhxRU1ucTVINWs1Vl9nM2lGNVN4YjNMY0xfaTlkN0czQlNwdXBNa2lNNTN4MVdpcmpLcmxPZDdWTmNrQnk1OHU0MkdtWjlqYjNzY3VHX2Ftb2lON2ZtZTZJMnBXekgxS0lsdWI4TGVxdDVwR2tZQWkzcng5eFUwR2dXMDJaclJMZmhsMnNZMmdjbUlCVGEwOFh0WkQ1ZTRIanV4S2ZSZVBuNzc1RXY2cjc1OVJaclN1ZHl3?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-02T13:35:53Z",
+      "summary": "《对话》网站文章追溯“人工智能”这一术语的来源，指出其诞生于1956年达特茅斯会议，由约翰·麦卡锡等人确立，最初指向让机器模拟人类智能行为的研究方向。文章同时强调，“超级智能”与“人工智能”并非程度差异的同一概念，前者指在几乎所有领域全面超越人类的假想系统，二者常被公众混淆，厘清概念有助于理性讨论AI风险与治理。"
+    },
+    {
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes - The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GY1ZiNjNweWI0QnBjUWdoWmFHQ2EzZHkxVUJOV0dKWmJiSF8xcFh0ZlhIM1hNbTE3NzJ3Y19uX0lJYXhkZ21CMXdjemF1WnNnWlR0cGN1Ykl5UDR1RFNVYmV4NnVUYTd1MFBvcmNjZXBYU3Z5eFJTOFp2bjA?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-02T06:22:00Z",
+      "summary": "微软披露一起由AI辅助的ISP攻击案例：攻击者在13分钟内攻陷三台对等服务器。事件显示，AI可加速侦察、漏洞利用与横向移动等环节，显著压缩攻击窗口，降低攻击者的技术门槛。微软据此呼吁网络服务商加强边界防护、缩短补丁响应时间，并利用AI能力提升检测与自动化防御水平，以应对攻击节奏加快的新态势。"
+    },
+    {
+      "title": "South Korea to introduce public AI service on December 15, minister says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRzlGVW5uVGxsTDB5ZzlMaFpSOWFGRElXOXRYSmxGZTYzb3lfQ2owS2t1OG4wR0ZnZDVwTHprc3gzUlZkQVVIaFhtT2FTSF9MVWg1TDBUN0xLcFRKQVl5dzFYRUZpU0p3V2RhcUV0WTdQNm1XWkRyTWxSd2FIOFBDNlN4UDJQTVZKb0hxZHVHd1YwOHRIcVpfalNfWGRPU3BfdVhQdDV5VkxaNERpV1h4anlFajJDLUt5Sl8zTg?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-02T02:49:37Z",
+      "summary": "据路透社报道，韩国部长表示将于12月15日推出公共AI服务。该服务面向公众提供由政府主导的AI能力，意在提升公共服务效率与可及性，并减少对海外模型的依赖，推动本土AI生态发展。此举也是韩国国家AI战略的落地举措之一，后续在数据安全、服务质量与可持续运营方面仍面临考验。"
+    },
+    {
+      "title": "Artificial intelligence is coming for cryptography - The Economist",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMUVjYzBKZWR5S3JIeFFIb2kyRzBaMF9XR25LRG9YU3ZXNEVmM0paT2M5dHZGMWlCWk5uRnBEaENnTy1LcnNWYUdsTWFBSHdPY3BZUElQZlVGbkNZVTBjb09pREM1T01Cc1FBSFdvTGpGS2pWcE5mQTl2a29mazFaSnA2SzdZZjRMS1B0dHhTNjNQQzBFNmhMM2p5aUczNHF4dF9NWnp5Ykw2Slllb1RJ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-01T19:24:38Z",
+      "summary": "《经济学人》文章指出，人工智能正对密码学构成冲击。一方面，AI可辅助发现协议实现缺陷、加速漏洞挖掘与口令猜测；另一方面，AI算力与模型的进步也加剧了对现有加密体系长期安全性的审视。文章提示，密码学界需在算法设计、实现审计与后量子迁移等层面提前布局，以应对AI带来的攻防格局变化。"
+    },
+    {
+      "title": "COMMENTARY: Is the AI bubble deflating, or bursting? - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeXlfX0VjaHdsLXZYdWViYjhJNXNWSjNPeGxKZFMyR1VrLTh4bzVDNmluS2ctVXFjLVl2anpycXI4U2RoUTRuWkk5ZlM3UkpYN3hlaTZtT01oRTlPU2VRRnd5aURjYVNWM2dZOGcxWDUzVm9OTHpHVk8xNHluc1gtUncxVjZGaml4anEyRjZLVXByQmpOeUZob00wZGp1eEJpMjlUaTVB?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-30T23:31:50Z",
+      "summary": "路透社评论文章探讨当前AI热潮究竟是“泄气”还是“破裂”。文章围绕高估值、巨额资本开支与商业化回报之间的落差展开分析，讨论市场是在经历理性回调还是泡沫破灭。核心问题在于AI基础设施投入能否转化为可持续收入与利润，以及投资者情绪变化对产业链融资与扩张节奏的影响。"
+    },
+    {
+      "title": "AI encryption scare ebbs, but new security fears emerge - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVTUteFVvUWpubHpkU0ZSNm9kWnY1ellHWkVmOWpHQk9rcVJUNnBiZ0ZsV2dRbFczTWdGWlpybEhYcFhDYl90c2VDN3ZnbmZIVC0yc043LTJBUkhGWDYxMHFSRERzZE5icjRIRGFuXzhmVVBOa25ueS1TcGk4dXNWVjRqOXpzVXhvUmFvYU1JWXRfQ3pDUm1McjR1TXY3LVprMi0yUUxR?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-30T22:34:00Z",
+      "summary": "路透社报道称，此前围绕“AI攻破加密”的恐慌正在消退，但新的安全担忧随之浮现。早期耸动的说法被证明夸大，业界转而关注更现实的风险：模型被用于辅助漏洞挖掘、自动化社工攻击与恶意代码生成，以及AI系统自身的数据泄露与提示注入等问题。报道反映安全讨论正从极端假设回归可验证的实际威胁。"
+    },
+    {
+      "title": "Opinion | What’s in a name? Trump wants everyone to stop calling AI artificial intelligence - Poynter",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQkR0dmw3WjJjb19GeEVwc3dISWN3RjI1QnYyY2w5M2x5aFF1OVJhdVZhWHMtb3VVVmh2cnZLMHJOU1ZqUDNCWDNNblRjdnQ2b042VTRqalJsVElYTTc4RlZvY19kNl9NdXVOS25DOENpMndCLXV2a2F4eVJVR0tET19WODhQbjlvTUY0UkRveFhWd29I?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-30T12:30:15Z",
+      "summary": "波因特网站发表评论，聚焦“命名之争”：特朗普方面希望人们不再使用“人工智能”这一说法。文章认为，术语选择本身就是话语权与政策框架的博弈，改变称谓可能影响公众认知、监管定位与产业叙事。评论借此提醒，围绕AI的讨论不应被标签左右，而应回到技术能力、责任归属与社会影响的实质问题。"
+    },
+    {
+      "title": "9 Artificial Intelligence Jobs to Explore in 2027 - Coursera",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15S3ZweldPSTduY1JDa0R5cXJ5NXhISjBVakp1NWhFTC1DMnl4MlVRZFJfVGlqZjJNSjRYV3JiUVp5TXhYUFlFd2V2Q3ZscXdOTHdmbnJEMDV3TWRSZFl6YmVNVVEtSzJ2a1pTbzlnNA?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-30T08:00:00Z",
+      "summary": "Coursera发文盘点2027年值得关注的9类人工智能岗位。文章着眼于AI产业化带来的用人需求变化，涵盖模型开发、数据工程、机器学习运维、AI产品与伦理治理等方向，强调相关职位对编程、数据处理与业务理解等复合能力的要求。内容旨在为学习者和转型者提供职业规划参考，提示技能更新与持续学习的重要性。"
+    },
+    {
+      "title": "Artificial Intelligence Salary: Your Guide to AI Pay in 2027 - Coursera",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wVXFlR0VzV0JibkVOOXAwUzFOVXVEX2I4b0JVN3ZRLWZ2bW5kUVZKajlxSW95aFFhdlhSX0RpeHVlMHk3LXNnUGdlbzVzaU51N0hYVlZwV215VlU1YVlOdXBlNG1TLWd5TWdmbFN0RFlHZw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-30T08:00:00Z",
+      "summary": "Coursera发布面向2027年的AI薪资指南，系统梳理人工智能相关岗位的薪酬水平与就业趋势。文章涵盖不同职位的薪资区间、所需技能与认证，以及影响AI人才收入的因素，为求职者和从业者规划职业发展、评估薪酬预期提供参考。"
+    },
+    {
+      "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdk5mQnJsSjlGQ1JxaHhFRWI2a0xYVTZQUEVQdWxpNWxFNUVRN1FFYXlhSkwxM2JDNzdQSXdwSTc1TlQzNE9IeV8zd1YzcVVhNXJVSUNTakFTRVNKdmI3M28yUFZmU3hTWXlZcG1SQU81dkdrWjNaRVA3ZEJPazVJQ19ZSlFsdzh2Q3J2LXNuZHNYZHFHWEQ4UFBnWlRzVTBnb2Zr?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-28T05:00:00Z",
+      "summary": "据《卫报》报道，多位专家认为部分AI实验室掌握着可能引发全球混乱的“重磅”发现却未予公开。报道探讨了AI研发透明度、安全风险与信息披露之间的张力，引发外界对前沿模型潜在风险及监管不足的担忧。"
+    },
+    {
+      "title": "History of artificial intelligence | Dates, Advances, Alan Turing, ELIZA, & Facts - Britannica",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwMGMwd2UtbzRjeEMyZlR6Y0tHR3BUejFycGkxZm94RTN5SVk0aEY4OG1oZ2NwcE1sd29JQ1g0azJPamZ4Z01obTRpWTg0dGJkMGhZMW5hOHpxU2NuOWt4Ykk0SHJlQVBTeHptd3FxWTR6M2NxdzVPdw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-20T08:00:00Z",
+      "summary": "大英百科全书发布人工智能历史专题，按时间线梳理AI发展的重要节点与技术突破，涵盖艾伦·图灵的开创性理论、早期聊天程序ELIZA，以及各阶段的代表性成果，帮助读者理解AI从概念萌芽到现代应用的演进脉络。"
+    },
+    {
+      "title": "4K Steelbook of ‘A.I. — Artificial Intelligence’ Due Dec. 15 From Alliance - Media Play News",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVVB4NlZmWXA5Z0d2eGpvOGNPc0lnRVBXbGdkekJBNXpndGpPRlBBTmpxUEIyMGZ0NWNtaFNPVUtzYlBtZlhtX09feWR1OVZZM0JnbEFUX2xMS1JEa1FoV2w3UTRJQk1UVEFhYXp6TGo0cFE1MWZoaWZRcXc5aHA1ZjViQ1l2dEU0UHJVRDVB?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-19T08:00:00Z",
+      "summary": "媒体报道，斯皮尔伯格2001年执导的科幻电影《人工智能》（A.I.）将推出4K钢版蓝光，由Alliance于12月15日发行。该版本以更高画质和收藏级包装重现影片，满足影迷与家庭影院爱好者的需求。"
+    },
+    {
+      "title": "How Does AI Work? Basics to Know - Coursera",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oS0s2MnRadGZMUDE4OXd2SG1MZFFHdDZ6b2JYb1k4Y2VDWk04N01ZZElCSllJWTUxdWxsbkhxV1MyTlRCYmdsT2ZqQUFoZ3ZDV3YyMlNPb0c2Qm9uaVE0?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-19T08:00:00Z",
+      "summary": "Coursera刊文科普人工智能的工作原理，面向初学者介绍AI的基本概念与运行机制，包括数据输入、机器学习模型训练、神经网络与推理输出等关键环节，帮助读者建立对AI技术的基础认知。"
+    },
+    {
+      "title": "A.I. Has Changed How We Talk. Here Are the Words You Need to Know. - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUjZHZUZJSFQ2V2t1ZFFIVEJ3ZXl5Z09YTjFnR21ZVzRkLUhzVFNpSUxnanMwVm5maEtwODBkLXhtVE9kX0pvQTlUVXBWXy1uUlM4TUJKenFQR0Z6Tm9wNk9haXU5MVlaU1ptN2ZsTEdZZk1jRGdOUlpDN1gyZnhiTWZnenUxdlNZT1dUdmF4Vll2cmstTDV6VzkzZw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-18T08:00:00Z",
+      "summary": "《纽约时报》撰文指出，人工智能正在改变人们的日常表达方式，并整理了一份AI相关词汇指南。文章介绍随着生成式AI普及而流行起来的新术语与用法，帮助读者理解技术语境下的语言变化。"
+    },
+    {
+      "title": "4 Types of AI: Getting to Know Artificial Intelligence - Coursera",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wTEw1d0JtTklkVlZWUmtHQjZNZnZ2LVdxb1ptMHAtOTZVMERHcE9YWkdrdGpVcWlXcDJybm13RlBRay16UFhFSTg4dmZ6WGpsZjc5U0lOS2c?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-18T08:00:00Z",
+      "summary": "Coursera介绍人工智能的四种类型，按能力与功能对AI进行划分，帮助读者了解从基础规则系统到具备推理与自我意识的AI分类框架，为学习AI概念和判断技术发展阶段提供入门参考。"
+    },
+    {
+      "title": "EXCLUSIVE: China taps US AI models to train homegrown rivals as chip curbs bite - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQemJ2WmtQZV96U0x6Z1FzanV3YlQwT2k5ZXk3Wnc3RzI2cVFsNDdjaHk5TTJJU0FiNnVPYllVYnRVcjZkTEMwYVZ6bU01SE54THNuRl9NdUVrekhxdXlwaVBubmhJTEt6Z1V4R2kwTGpjdmVkdkxxVl9vVkZXYWFuR1lEdjRWUnVPVG4tQVRLdVp4bXJvaVhSM1pXN25keDRrNXA4S0dvWWZoX3FfSE93?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-17T08:00:00Z",
+      "summary": "路透社独家报道，在美国芯片出口管制收紧的背景下，中国企业和研究机构转而利用美国开放的AI模型来训练本土模型，以缓解算力与芯片受限带来的压力。报道称这一做法凸显芯片禁令对AI研发路径的影响，也引发对模型使用与技术竞争的关注。"
+    },
+    {
+      "title": "Steven Spielberg’s Most Misunderstood Masterpiece Was Actually 25 Years Ahead of Its Time - ScreenRant",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV2lRQU1yaDhTZmpfNXJtU0ZmU0tpTC1UaXBJTXVvR1VMTEJ0TUhkZXVPY2VhX3Jxa1QxUnFVNHRxQ3RMSC1pUk8yVHpnTzM0bnpMQmZhNnhNR3RvdUwzQzF1NVJpdERFYURWYzcwOXVCc013Z3VrRk9oLUdiUXhNME1vRENOLTM4U3VOZFI5TmszYkl1Z2pkaw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-14T08:00:00Z",
+      "summary": "ScreenRant回顾斯皮尔伯格2001年电影《人工智能》，认为这部当年被误解的作品实际上领先时代约25年。文章重新评价影片对AI情感、人机关系与未来社会的预言式描绘，指出其主题在当下AI热潮中更显现实意义。"
+    },
+    {
+      "title": "Your Guide to Artificial Intelligence (AI) Degrees - Coursera",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE83WDc1UDV1a2lFYkpWa21adDdnbHZZNmtjYlE3NjFBS3NCN0o2bElTQ1dPR25zWmpscV9EYnZOTWxzQlRVY1dzTU9PN252NmFKN0JKMENUVFZFYVVoMmxpOG52TkN5RmxzUXE4bkZHYkh4U00?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-13T08:00:00Z",
+      "summary": "Coursera发布人工智能学位指南，介绍攻读AI相关学位的路径与选择，涵盖课程内容、核心技能、院校类型及毕业后的职业方向，为有意进入AI领域的学生提供规划学位教育与职业发展的参考。"
+    },
+    {
+      "title": "Rivian Autonomy and AI (artificial intelligence) Day in Palo Alto, California - The Daily News | Texas' Oldest Newspaper",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeGoxWVd5Y3puNGt1eFRIdmczbjdrNGNpR3VGYk9KN2xhN2xZWlp4RVFZenotc0g5cm1peFd0QUJtUWNfWEVwLTNTM0RjeHBwcW53WjVDOUNUcTR6Mm52TTdpVVZBV1prZGpDSDRNTGZSeUxXSUNqcWV5UktBMFBBTHhBZ3Z2LXROZGV1RUdfZnhjSlhrWWtMcFVvbEtxSEpUcmRoaFMzQUdfYll2Q3pjbmZ2cGJiOXI1cTA2OG1XUzB6RW9YOTVqVDRMY3dQbFB1a0lYYTVmWFBDdXhnejdwVEZJa2ctZkk4Q1FsQnJFbjlkTFVNNjFPeUU1anY0QQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-12T08:00:00Z",
+      "summary": "Rivian在加州帕洛阿尔托举办“自动驾驶与AI日”，集中展示其在自动驾驶和人工智能领域的最新进展与规划。活动凸显Rivian正强化AI驱动的辅助驾驶、智能座舱及未来出行技术布局，也反映车企对自动驾驶商业化与AI品牌传播的重视。原文信息有限，具体技术细节和量产时间表尚不明确。"
+    },
+    {
+      "title": "Italy – AnthropoCosmic AI: artificial intelligence at the service of people and the planet - ANS - Agenzia iNfo Salesiana",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWlhEZWlZRmthOXE1S3E0cUlkN000bDVRLUlwWmd2enYxYnc1THVaWVBGdlNwclpUZW1TbTB2TjVtODhMWF9iUGNKNEcxREFiZ0pVVXg3VjZEWWNlekhQTUJzNGkwYzVCODgzVEpONENIU2hCVU9sSEJQbkNqRzJwRTVldkpnbTZGcXFSZ2t3OWtWc2x5anVOc0pSWnhpTkdMQWhIU0tWZEkxYmktenQ0OEkzb3p1U2M0WTViR0VfMjdVTHZxNDdQT1dYT0hYX1FxUlB4U19n?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-05T13:09:54Z",
+      "summary": "意大利慈幼会通讯社报道“AnthropoCosmic AI”理念，主张人工智能应服务于人与地球，强调以人为本、生态可持续和社会责任。该提法将AI发展置于人类福祉与地球未来框架下，可能涉及伦理治理、教育及社会应用，体现宗教与社会组织对AI价值导向的关注。原文细节有限，更多是理念倡导而非技术发布。"
+    },
+    {
+      "title": "AI chip demand powers third-quarter growth at chemical, industrial gas makers - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPckw5Yml2X0hxNU5DcnBqSGtkRjM1UHVEc2JzU3ZPYXc1MGVWSF9kTXFMeGZXeXNvVk05U0Z3VWdWZkJtemhreDlOY21Fclc3YlBXbHB6bGgxLUdMOVBqMnJOZFVXVXA2YmFSWGU2bkJaYTBRY2NHc1lFdVRVZi0za2IxMFprc0RGS2FwUHhZSEZjYUNSd1B2LVdEdVdjN3hSVW9jalhvZEJ2TDZoTW1TTzg2TlE1YjdubGpUMUtISTNTOXRmVFZr?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-05T08:00:00Z",
+      "summary": "路透报道，AI芯片需求正推动化学品和工业气体企业第三季度增长。芯片制造依赖高纯气体、特种化学品和先进材料，AI算力与数据中心扩张带动上游供应链需求，使相关供应商成为受益者。该趋势显示AI热潮正沿半导体产业链向基础材料环节传导，但也需关注周期性与扩产风险。"
+    },
+    {
+      "title": "Steven Spielberg’s 2001 sci-fi ‘A.I. Artificial Intelligence’ to get 4K SteelBook release - The Hollywood News",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLTV6RW5lZGFsWEtSNm5wRUpOM2JPWGN5cVIxbUhxbkI5WW4wYUNNUndJZHpjRWhHdHVCZE1nQVp4VUpDdktMTkJzQ3cxOTFmZHYtSV9ydFB0TWplZm9JbFluZ1ViemlVaFJXUG53elphcHlkVXh4cTA2cWtNb3pGcldjOWhYZjY1MHlSOFJjTUU1aDIydUF5T3FLQWxuNWtpTVViYWFodVdOUHJiTzdsNVdhU21jblNTc2l6d2E3NldPaS1k?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-11-03T08:00:00Z",
+      "summary": "斯皮尔伯格2001年科幻电影《A.I.人工智能》将推出4K SteelBook版本，面向实体收藏市场发行。报道主要聚焦影片的4K格式与SteelBook包装，而非AI技术进展。该片以人工智能与人类情感关系为核心，此次再发行也反映经典AI题材影视作品在AI热潮下持续受到关注。"
+    },
+    {
+      "title": "Super Intelligence - U.S. Department of War (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4RlFCRjY4T0pZcEdfQWRucGVocUFPSHB4U0RoQldVTmVYWjZmNUpXeWxJZW5LN2p4S29SSlNIMzNQMV9hM3pBcFpQTUNHZ0lLdVBtT2FJTDBkZw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-10-30T17:02:47Z",
+      "summary": "美国政府部门网站（原文标注U.S. Department of War）刊出“超级智能”相关内容，涉及超级人工智能议题。由于页面信息有限，尚难判断其具体政策、项目或技术细节，但表明美国政府及军事相关机构正关注超智能AI的能力、风险与潜在应用，相关讨论可能涉及安全、治理与战略竞争。"
+    },
+    {
+      "title": "Trump to ban use of terms ‘AI,’ ‘artificial intelligence’ in federal materials - Washington Times",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc1lubjlGS0wtOFdHdmhkSEphZVJBcGZ6WU40MEJuLXpVREdJcFZaRWZsSE9JbVJyNDhSNWFEaVJJM3Z1SlUxaWVIOGRyemN4WDI4SlgwTjVET1YtTk1ERWdFeHYwUV9TcVF0TDgwdzB3OTNGbEJiY0Z5QVBPNUs4TE82U1VaR0dqZnFQLXFkU0NSMHJYRF9vaEFQQmZ6R3lFcFRXbkV0NWtrNVU0bklUZ0Qtdmk?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-10-27T07:00:00Z",
+      "summary": "《华盛顿时报》报道，特朗普拟禁止在联邦材料中使用“AI”和“人工智能”这两个术语，可能要求政府文件与传播改用其他表述。若实施，将影响联邦机构的政策文本、对外沟通和AI治理话语。报道未说明替代术语、适用范围及执行方式，因此该举措的具体影响仍待观察。"
+    },
+    {
+      "title": "AI Artificial Intelligence What it is and What it is Not - Catholic Stand",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWFQyeGRJUjBhVDFCeG1CZXllVWg0cUVJQ2NYOHp1aFc0R3NHS1dJc0tYTjJEVENwdnRLVGU2T19ta3NSQTZKSHNOTnFzRll1VlJmX1VPWDBfWmxsckdLQ0JzNE5wb0RlMEV5WnRxeXl2cjNTNjZxVGtUYjlFYUluSEE3Z0F0QldfcDJr?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-10-19T07:03:24Z",
+      "summary": "天主教媒体Catholic Stand刊文《AI人工智能是什么、不是什么》，试图澄清人工智能的概念、能力边界与常见误解。文章可能从伦理和人的尊严角度讨论AI能做什么、不能做什么，提醒公众避免神化或恐慌。由于原文信息有限，具体论证与案例不详，整体属于概念辨析与评论。"
+    },
+    {
+      "title": "World Bank says ‘small AI’ could transform developing countries - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYlhMNzlYUUZNc1F4dTZiUktjcDhOc3FMVlVxblc5Yi1sSnN0bWp5dU4zczhReDh4Ym5LbDJVZl8xT2k2TGVveW9CMkFfV2ZvZlA3cC1oQjY0NHh4MDRtRzRCM2xodFoxSjBtR1R5SnJvZDdPRU9BQTFaYXo2LXRyY0lNN1NGSzl1UWpHWkdWQVNVS1BGVnBYd05aV3NUdkJBQ1U4N3VzYllfUQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-10-18T07:00:00Z",
+      "summary": "《卫报》报道，世界银行认为“小AI”有望改变发展中国家。所谓“小AI”通常指轻量化、低算力、易部署的模型与应用，可降低数据、基础设施和成本门槛，在农业、医疗、教育等场景发挥作用。世界银行可能同时强调能力建设、本地化与治理，避免数字鸿沟扩大。原文细节有限。"
+    },
+    {
+      "title": "COMMENTARY: AI isn’t Asia’s only game in town - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYUpOVHc3NGYyMUJiTWt5eGJlaXEzcTBXaE5tci1jSS1mV3ZxUzJyZXdzOVBpU0lmQ09KQ01lZ2JUeS10U0s1VW9pODV0SHVhTm90Z1lqdFJZWWgweDJOWUVzbGJadmF2NkdKb08xNW12UU41SktyTGNGTVRBMUhzQ3pBR2FRbnpvUGJPWXJhSnRTSjZZS2tQTXBsVl9TbUgwUy1qMmpxSnNhWjZRTENpMXZSM25PcUkxaUE?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-10-18T07:00:00Z",
+      "summary": "路透评论指出，AI并非亚洲唯一的增长故事或投资主题。亚洲市场还拥有消费、制造业、金融和区域贸易等多元动能，AI热潮不应掩盖其他产业机会。文章可能提醒投资者避免过度集中于AI概念，关注估值、盈利与结构性风险。原文为评论，具体论据有限，但核心是倡导多元视角。"
+    },
+    {
+      "title": "FSB finalises sound practices for the responsible adoption of artificial intelligence (AI) - Financial Stability Board",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYlowZTZteDU0NjQ1YU9jVWhWVi1WS2gzUlFyN1c0T01CTTBNb0tkeUZfdWJEQ09NNnUtV1VyQ0NDcC1pZ0VnUWt6MnB4cWxhMVJZdDc5SGdrR2I3clFHVHJLa1U4cVlYTXg2djVIVnR5ZU5Mb2VGOGI0aFZocWVFeWJyNWpHVnNYaWN2UW1RQzdKYVBZa1lwSWpVN2RocnpjbkVqdlNuakVxMC1yeEJTVUpBS0JZWVBJ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-10-15T07:00:00Z",
+      "summary": "金融稳定理事会（FSB）完成关于负责任采用人工智能的稳健实践，为金融机构和监管者提供参考。该框架预计聚焦AI治理、风险管理、第三方依赖、透明度和金融稳定影响，推动AI在金融业安全落地。此举体现国际监管机构正加快制定AI金融应用规则，以平衡创新与风险防控。"
+    },
+    {
+      "title": "AI boom stumbles over white swan events - Breakingviews",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcFFqWjJnVXlHVWVfcms5MkJoNURUa1hHX0EwVldENlNMWmhTZEJWQnpPWGl2SUlvRnp4S0NyZ25fUUVfWFhCbEdxSW5ORHFpMTl2czNVNzV5TEY2MEUxTWlGdC1BM3ZnWTR5Q3B0d3p0ZFE0czA4cWQzd0NFd1R3V3NpTG5VYVhhc29GYzJ4Y3ZZWGhZdkZDamlGYThIek56eTNfMGxR?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-10-15T07:00:00Z",
+      "summary": "Breakingviews评论指出，AI热潮正因“白天鹅”事件受挫。所谓白天鹅并非完全不可预见，而是被忽视的明显风险集中爆发，可能涉及监管、算力、估值或宏观冲击。文章核心在于提醒市场：AI行情并非只由技术叙事驱动，外部突发事件会放大泡沫与波动，需关注高估值下的脆弱性。"
+    },
+    {
+      "title": "Letter: AI: Artificial intelligence or absolute insanity? - Shaw Local",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLVFJTGZYRDhlaXJlekwzOHBYQTloMnlNV05pZHBDREZLZjZiLU9MSS1uMU1pRDdINWVsQXZ3T1NCVU9OWkJwZkdVanI5N2tHc3lhYldpS2tXc2tzN3dtWjRGdDdlczBLNTN2bGVEdmt5N2U1T09pLV8wUmZOeHJDYTlOTWxoMlp4TV83ZGkzU0loZjhPaEhMQmV3ekdacjJsdnJvVEszWHM4dEd3RWc?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-10-14T07:00:00Z",
+      "summary": "Shaw Local刊发读者来信，围绕AI发展提出质疑，标题以“人工智能还是绝对疯狂”设问，反映公众对AI快速扩张的担忧。文章可能讨论AI炒作、伦理、就业、安全与监管等议题，强调在拥抱技术潜力的同时需警惕非理性狂热。核心是公众舆论对AI双刃剑效应的审视。"
+    },
+    {
+      "title": "The New York Times. . Artificial intelligence has gone from struggling with basic arithmetic to helping solve some of mathematics’ most famous open problems — and the field is reckoning with what that means.\n\nSteven Strogatz, a professor of mathematics at Cornell University, joined Rachel Abrams on “The Daily” to describe the excitement and grief of watching A.I. take on work that gives people a sense of purpose.  https://nyti.ms/4jkFlGk - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU0RGUE1VajZ0NWZfYWVGbGJOOXBoUi1kNnZXX2lGQjFmS0F4SERhN0VJbXJWc1BKSUl5ekNLbU96X2ZqWXdNNVF6YU1sRTFFZVFIZWpVLWN2NXRSWnRVUlUzam5qQ0xEaE13Z3ZpTmdWeTFMZnJNdkhkTVQ1UDRuNVNyOG8xZzFNV0lrbXFfMnpiWE5aMkw2TFYyUWM?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-10-13T07:00:00Z",
+      "summary": "纽约时报报道，AI已从难以处理基础算术，发展到能协助解决数学领域一些著名开放问题，促使学界重新思考其意义。康奈尔大学数学教授Steven Strogatz在《The Daily》节目中谈到，看AI承担曾赋予人类目的感的工作，既令人兴奋也带来失落。核心是AI在数学研究中的能力跃升及对科研价值和职业认同的冲击。"
+    },
+    {
+      "title": "Trump says anyone who does not refer to AI as ‘super intelligence’ is ‘THE ENEMY' - Politico",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaTV1aTVjdklWRlVSRk44SVpZck9ENF9lWFAxSWVBMmNZQmktWDVZUC04Tmd1aUwwM01WLVJ3Sl93XzRaRTY3S3hvNm5UMFV0MXZiQk1VU0RIR3l4aVJLZHhlSjJ0ZWdHR3Y5YndyMmI2WG9CNnNibU02QS0tWEZhd2NDeG9YYWZqenV1MVpHNA?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-10-08T07:00:00Z",
+      "summary": "Politico报道，特朗普称任何不把AI称为“超级智能”的人就是“敌人”。这一表态把AI术语政治化，凸显“超级智能”正成为政治话语中的动员标签。报道核心是政治人物对AI叙事的强硬立场，可能影响公众认知与政策讨论。需注意原文信息有限，具体语境和政策含义未充分展开。"
+    },
+    {
+      "title": "25 Years Later, the Sci-Fi Adventure Epic Roger Ebert Hailed as Near-Perfect Sets New Release - MovieWeb",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPS2tmV2RBVDRibkFRb0RWQVpBTmwwQTE4bmM0Q292ZkFKUlM2QWV3UlRZOGh2NW42QzhmLXpzWmJPZGtxYXR5c1BveVVTWnRDSGZ5Q0kzLWFKNUlNMmlnWm9TLV9ZUmZJZmtoN3ZPVnZiUmtINGc?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-10-08T07:00:00Z",
+      "summary": "MovieWeb报道，一部25年前上映、曾被影评人罗杰·伊伯特盛赞为“近乎完美”的科幻冒险史诗电影将推出新发行版本。文章回顾其影史口碑与重发消息，但标题未明确具体片名和发行格式。核心是经典科幻作品在四分之一个世纪后再度进入观众视野，体现怀旧发行与经典IP的持续价值。"
+    },
+    {
+      "title": "Most Americans think artificial intelligence is developing too fast, a new AP-NORC poll finds - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUktxTDdUVUhnU0ZOdmxHY2NwODkxQzNhQmlRVlZJclBpbmF1TzdKVktxVjFNUTdJdGhCdmNMVmdteTRVUkV5eEZRNmtMSDFxWTN3Y2tFUFhLZndYeWpJZFg5ZUZyemY3SU9VMGxwVmxka1FOdXJMNmNxWGwxNXRENGswdGFObVM3Rnk4Vy1DeGdKYWlJSE9LLS1BY01mN05DUzRRTzhCYkZyS284TmtYb2E2ZmR4bHAxWFhn?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-10-08T07:00:00Z",
+      "summary": "美联社-NORC最新民调显示，多数美国人认为人工智能发展速度过快。报道反映公众对AI快速渗透的普遍不安，可能涉及就业、隐私、安全、信息真实性和监管滞后等担忧。核心信息是：尽管AI产业加速推进，社会接受度和治理节奏并未同步，政策制定者需回应公众对风险与可控性的关切。"
+    },
+    {
+      "title": "What is Super Intelligence? - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYV1RFejMzMzkxQmpESE1mOVVnRHJ1QUt6bi1WbFVISENxTkM4MTgxZEJfNGIwY09KNmF1ckh1ZEVuSjFXbWtUY0ZpMGEtSjZ1QWFrbDFnY0V3bEll?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-10-06T16:15:19Z",
+      "summary": "NASA官网发布“什么是超级智能？”相关页面，标题显示其试图界定“超级智能”概念。由于原文仅提供标题和链接，无法确认具体定义与技术细节；可合理概括为科普性或机构性说明，可能涉及超越人类智能的系统特征、能力边界及潜在影响。核心价值在于权威机构参与超级智能概念讨论。"
+    },
+    {
+      "title": "Super Intelligence - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LNDdCUDJLUjJFbjJuNXNwbWgyMjFJRkg0a2MzR25XNFBWb1U2WUh6QWRNMXRWd1JqXy1RVzhhSTVIVlNCOWhCSGVzdFVOcUw1bnc?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-10-06T16:15:18Z",
+      "summary": "NASA官网另有“超级智能”页面，标题简洁，未提供正文摘要。结合来源看，可能是NASA对超级智能相关概念、研究或项目的说明页。由于信息有限，只能确认该机构在公开渠道使用并展示“超级智能”这一术语，具体内容需查阅原文。核心是权威科研机构对该概念的关注与传播。"
+    },
+    {
+      "title": "Our minds aren’t equipped to handle AI - The Verge",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbk96WWh1eUxOUjhwX0VtdV9UQlNrdzRTeldSOFl6ODBKVUVWNjVmU0R0ZmZocklWdmxLWG5YQk0wQW1VSGE4N0Q0YVowd3RSS2J3ZFNvZ3lYeFBnanVxSFdTbFpzSjNqcXF4Um9POHdMME8xZWhuY3BWNEhYOC15dFRGQkVwQTVNOVpqLU9NdlY2YWZHMjZBSkdWLW1aN3BfWVE?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-10-05T07:00:00Z",
+      "summary": "The Verge文章指出，人类心智尚未准备好应对人工智能。报道可能从认知偏差、风险感知、信息过载和情绪反应等角度，解释为何公众和政策制定者难以准确理解AI的复杂影响。核心观点是：AI带来的挑战不仅是技术问题，也是人类认知与治理能力问题，需要借助制度、教育和审慎设计来弥补心智局限。"
+    },
+    {
+      "title": "Super intelligence - National Institute of Standards and Technology (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iQnN0U1VjRWY5TUFWRElmZzJMZFl5VjM2UGlmanFnSnp4bzF6dnNXZnNYYkpsSk1HeWZqMk5nY2ZzRVhWdVF4LU4wWkJXUXd0?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-09-30T19:12:46Z",
+      "summary": "美国国家标准与技术研究院（NIST）官网出现“超级智能”相关页面，标题仅显示该术语。作为标准与计量机构，NIST可能从技术标准、评估、安全或治理角度涉及超级智能概念。由于原文信息有限，无法展开具体内容；核心是权威标准机构已将该议题纳入公开知识框架，显示超级智能讨论正向政策与标准层面延伸。"
+    },
+    {
+      "title": "Super Intelligence at DHS - Homeland Security (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE50Q2g1cDlGTUNoMENYdXFIUjBIaXlSQUtLd0g2UmI4a1dhbmpiMEJTUE9ndHVmQ1ZKdkE?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-09-29T07:00:00Z",
+      "summary": "美国国土安全部官网刊文关注“超级智能”在国土安全领域的应用与治理。标题显示DHS正将前沿AI能力纳入国家安全议题，可能涉及情报分析、应急响应和安保等场景。公开摘要有限，具体措施未详，但释放出美政府重视超级智能风险管控与政策协调的信号。"
+    },
+    {
+      "title": "AI godfathers warn of runaway ‘intelligence explosion’ - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMFNkQmpvTmdlZER6dDF6NXlNZ2x2WnpicUlHeDBvRjNRUzlaZy01OUI5Sm91YV9DRUh0Qmk4TzNwTTQ1alBveEdGOHNHcy0wa1pqR0lsZVR2dUxoQ3R1V1FnZTJuZG9MS1d3OWs3eTgxb0ZmUl96dGNiWkhzMk1wN3oyV0xFYjVrdGtIQ1Vzb0l0SWdBWlZEalo3WmxNbVpxNjJoX1dR?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-09-28T07:00:00Z",
+      "summary": "《卫报》报道，多位被称为“AI教父”的专家警告可能出现失控的“智能爆炸”，即AI能力在短时间自我迭代并超出人类控制。他们呼吁加强安全研究、治理机制与国际协调，在推进技术的同时优先防范生存性风险，避免竞争压过安全。"
+    },
+    {
+      "title": "Tech leaders to UN: For the sake of humanity, please control the AI technology we created - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSHBObE1ZM3ZSc0QwNURQWkZkS2tORVNRMHhNUUhvNjNZRjR4RHNIVWlyUE5qZV82WVowbEFFX2RhR09TeE5WMHQ4S3l0TkdZTjN3YWdvVUNfRUZYdTZVOW9jc3YtQlNHdWNjcFh4cl9jNlk4VDkxMlFJc18ybzlLN3B4NjZxZVB3cFNBTy1mSXlLVmZlbDRpdXd4WVljVEtaZGxkRHpIMTBSZw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-09-23T07:00:00Z",
+      "summary": "美联社报道，多名科技领袖向联合国发出呼吁，强调为了人类利益应控制其创造的AI技术。报道凸显国际社会对前沿AI风险、治理赤字和监管协调的关注，科技界希望借助联合国平台推动全球规则制定，防止AI无序发展带来安全与社会冲击。"
+    },
+    {
+      "title": "Trump says AI will be renamed ‘super intelligence’ in all US documents - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTHFSRVlHOGRzQlVzcWRvcHlCU2pyMGhSXzlPLUxvNnFqaldRVnpIYWJWMHpvRHY5OUR3UmV1eGtCS29LbHlHUFFDaHc5YjVhN1owS0RfT2Y1X0FSVVJsZ09WZUNNOUV4MGtZLTRMeS01bVJ2MHdaaE5VMEI3M3laVEZGejJCNHZSWDFuNWZ1NjBHd9IBlwFBVV95cUxQTnJVNkJmdXZuX2pHN0pqd1JKczNfM21JVHFLaHU5QVFHN1VERkxtNUhqQVZuZi1xaUZrZms3SzFWU201SUs2Y0cySEN2SG4wUmQ1TnVOMEo5T2lacDJpMzVoS2RwQWdUOUV2cG93bkZURUxNb2JhRkE1R1RyZlk1dkhvS1k2cGxSTjRlallVRzF4RzB4RkJr?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-09-22T07:00:00Z",
+      "summary": "《国会山报》报道，特朗普表示美国所有文件中的“人工智能”将改称“超级智能”。这一表态更多体现政策话语和战略定位变化，试图突出AI能力的跃升及其国家安全含义。具体实施范围和影响尚不明确，但可能影响联邦文件表述与AI政策传播。"
+    },
+    {
+      "title": "Advisory Group on Mathematics and Artificial Intelligence - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50TVpFbHFkWkJyVkNRV1l3T0VTb3V4YmFhOWZsd19nNEYwV0ZsVURHeElOMG8zYVNRc0NEYUxMYkNua3ozeXBGTTdoRlY5amo1b3dIU3o3TkxUQ0VHRnZ1STYta0FkM3NxZ0dob2Npdw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-09-21T07:00:00Z",
+      "summary": "OpenAI宣布设立数学与人工智能顾问小组，汇聚数学和AI领域专家，围绕AI数学推理、形式化方法、评测基准与可靠性等议题提供建议。此举旨在提升模型在复杂推理任务中的表现，并推动数学与AI交叉研究及安全评估。"
+    },
+    {
+      "title": "Trump says US will form 'AI Force' and appoint an artificial intelligence tsar - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EY3VnMXl3UWxCSEdXd19kVUx1UDAzdS0xY2RrdFh6NWRINDRXb29xNjdPLW5CMDRQbE9TdHMtMXY4MC1yb01kcHpwSlNLQVI0TndKaVM1Q2xFWmM?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-09-19T07:00:00Z",
+      "summary": "BBC报道，特朗普称美国将组建“AI Force”并任命人工智能事务负责人（AI沙皇），以强化联邦层面AI战略协调。该计划可能涉及政府AI应用、产业竞争与安全治理。具体编制、职权和预算尚未明确，但显示美国正提升AI政策的统筹层级。"
+    },
+    {
+      "title": "Could AI pose a serious threat to our existence? | Letters - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMUVzaDBWS09WZWNFRkNlS3RObzI4S2RhaDJweFZVWFpGaFVUU2REUlN1SDVFWWFVWUMxV3JNZTVTLTZVYTVFa3dXSGczalFiQVQ1R0cyOU9LQks0Qm5XczV0aDBUNVFBZ2Z5MlBDc2pDRy1ZeGxVemxSdGdPTFBUWkF2ZFVJRkFFcm40RG9vYTJEVGJranlBREVoTHRGV0U?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-09-18T07:00:00Z",
+      "summary": "《卫报》读者来信围绕“AI是否会严重威胁人类生存”展开讨论，涉及失控风险、恶意滥用、就业冲击与治理责任等。来信观点反映公众对AI生存性风险的担忧，也强调需在技术发展、透明监管和国际合作之间取得平衡。"
+    },
+    {
+      "title": "What are the five pros and cons of artificial intelligence? - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUkJUcjZydEhPb3Itel9PUVFhWFpZcm5GRE1UYUhQQWxRYjdLbmp0RTg4T050Q0N3UGtral9HSFEzc2NXcWFnd3FwOUhPS0tpc0k4cXFZOHJuWHJ1TUYzN1ItMUNxMGRDbDNiMlZYV205eERMTk9uUjg3NzJleUdYOG0zSEIzU2RHTDZCRjROMU9qZW14MXh1SnU1MlFrWkkt0gGmAUFVX3lxTE1PXy1fNFdzYUxKLUVpWWN0RjhGaEp4ZnJXOFVEOGZ6RkxYb0NKUDR5SkliWmZTSXpYR3U1RFdVc0ZPM0FuVll2cF9lbnRpcTN5ZWVWbm1mTVdobklyaVlqUGdRSlFaMEg5SVNTa1AyR25HN0pOUHptdnVmY01JQmRDZUxUbTV1OXl1Z2JjRDI5UXBRR1N5MzJqZWRHd1gxN1ZZZ1U2cHc?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-09-13T07:00:00Z",
+      "summary": "半岛电视台梳理人工智能的五大利弊，正面包括提升效率、推动创新和改善服务，负面涉及就业替代、偏见歧视、隐私泄露、虚假信息与安全风险。报道以清单方式帮助读者理解AI的双刃剑效应，并提示需通过监管和伦理规范扬长避短。"
+    },
+    {
+      "title": "AI will transform capitalism – but how? - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX0FZa2NtaEdMSERqbGRwMDN4Q1doVzF4VXIyVFFvNzVVRVZoVUtEYUY0eTZtbmtZQ3dVRjVoSGduMXp6OFNCVXVwaFd2SG5ISEtDSGNvQktCTEsxQ1RsYUdaSkFad2FKUWVyN3RiV1BoSjk0XzBXY0NPTVJocDZ6Z0FvZXhjOVJKam02M29Wb2Y?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-09-13T07:00:00Z",
+      "summary": "《卫报》探讨AI将如何改造资本主义，关注生产力提升、劳动市场重组、企业垄断、财富分配和监管模式等议题。文章核心在于：AI可能提高效率并创造新价值，也可能加剧不平等和权力集中，因此需要公共政策决定技术红利的分配方向。"
+    },
+    {
+      "title": "I’m a father of three who studies the impact of artificial intelligence: this is what parents need to know about AI - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZUp6TVFuemZ5UmY1aXQ3a1dSRzhKTk5FbDRvUktyYkNPQnpEZFhJWjh3Ym1EamdrVVNWdkh4MEhyN0w0aVpWRi13THcyQkh2Q05xLUVZUDlaekt6aUF6LVlId2liVXVTZC1fa09aM3E4RWtYclBkeG5kUVFVOEQtaFI4X3laOFJNemlGUlI1RG0yY3NJc0RncU1sYVpvR2VNdV9nNlpoZ0FDUTc2ajhPX3pQeDBTN2FqT0M3Ylo5cGUwSzJnOE1lMVlNVQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-09-06T07:00:00Z",
+      "summary": "《卫报》刊文，一位研究AI影响的三孩父亲向家长解释应了解的人工智能问题，涉及儿童使用AI的隐私、安全、学习依赖和批判性思维培养。文章建议家长主动陪伴、设定使用边界，并与学校沟通，帮助孩子在利用AI工具的同时保持独立判断。"
+    },
+    {
+      "title": "Los Angeles District Bans Most A.I. for Students - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcnVGZFNVdFlpRXBrNmMzYkt1Z2xjTVp6eC1uczFycnVVZWhkbVFocGVVZHJHNlp5UU5CLXdGazVDN1JoTTNFVFNxNkM5cVhNdWhqRTlsYV9udjRheFp0ZnMtU2pEZ1U2dElKMWZBVGRsU0c3bldUNXlQSzlOREUyXzIzektibV93dXMtbDR2QUM?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-09-03T07:00:00Z",
+      "summary": "据《纽约时报》报道，洛杉矶一学区禁止学生使用大多数人工智能工具。该政策反映教育界对学术诚信、数据隐私、学生过度依赖AI以及公平获取等问题的担忧，倾向于对生成式AI采取更严格的校园管理。报道未披露禁令的具体技术范围和执行细则，但显示地方学区正从鼓励试验转向风险控制。"
+    },
+    {
+      "title": "Image Quality in the Era of Artificial Intelligence: Understanding the Limitations of AI-based Image Reconstruction and Postprocessing - RSNA Journals",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrV1p0M1pfWERvVHdaZER5ZFFCOG9idTFNTzBkMGVYVTdkV0tLaWVRdGpBUl8yYmpFcFdqbHhQRXNMaVZjX0Rjc29NSFJ0TWZTbTJVblhIcEg?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-09-02T23:35:38Z",
+      "summary": "RSNA Journals刊文讨论AI时代的医学图像质量，重点分析基于AI的图像重建与后处理技术的局限性。文章指出，这类方法虽可提升效率或改善视觉效果，但可能引入伪影、失真和泛化不足等问题，临床应用中需审慎评估算法边界与图像真实性，避免过度依赖后处理结果。"
+    },
+    {
+      "title": "Worthware Systems International Inc. Announces CellSell® AI: Artificial Intelligence Integrated Directly into CellSell® - Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSUV2WG84TldyclA4b3hpUW1tVlJqRldiOGYzNWlJazJOaVdrcHpUSHlaMFpIN2RGU0o3ZWsyNXFtNnZvMnhOMEs2R25qZTZrcm1tWlRkRXN5V1ZyV25vOFQ1NER5ejVnQ1NQWmc1TXlZNWNVQlgxMktjbkRpd2d3cEg0ZWl0SlpmRlpEMHByZUFic0FSMW1LOWJR?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-09-01T07:00:00Z",
+      "summary": "Worthware Systems International Inc.宣布推出CellSell AI，将人工智能直接集成到其CellSell平台中。该举措意在把智能分析、自动化等能力嵌入现有业务流程，提升运营效率与决策支持。公告未详细说明具体功能、可用时间及客户范围，但显示传统行业软件正加速把AI作为内置能力而非外挂工具。"
+    },
+    {
+      "title": "FSB Chair warns of risks arising from frontier Artificial Intelligence (AI) models - Financial Stability Board",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbmJIcDlHZ0Y3aGJ0VHA1ZUNOaTIzSkR3YThzNVdKdkVMQUhRU252NWpTV3ZQMHoyYnNjZWEtcWowTW9jNjhPaWxuT1JZQjUxb0tlS3ROaTJkVmNfRDh0dGxZVWs4OG5mTXFib3lsMVd5TVczZEEwTWlPMnd6R0hlZHQ0WXVtaTdUTWt1WWFqU0h1ZWhwLWd2bWV4WmlKVU4ybWVfT1lZNkVob0J0R2c?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-08-31T07:00:00Z",
+      "summary": "金融稳定理事会主席就前沿人工智能模型带来的风险发出警告，指出强大AI可能给金融体系带来新的脆弱性，包括网络攻击、第三方依赖集中、模型不透明和风险管理不足等。其表态呼吁监管机构、金融机构与国际社会加强监测和协调，在鼓励创新的同时防范系统性风险。"
+    },
+    {
+      "title": "A.I. Artificial Intelligence heading to 4K Ultra HD Blu-ray - IMDb",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0xLWgwc05zOURVR1ZnS3dmc0ZuQUFHSDVnZFB5UnQ2S2Z1MW5YSURPamQteVR1Z0sxVk1xaVlGSDk2QVQ3NnRTME9nbERtQQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-08-21T23:11:41Z",
+      "summary": "据IMDb消息，史蒂文·斯皮尔伯格执导的科幻电影《人工智能》将发行4K超高清蓝光版。该片以机器男孩追寻母爱为主线，探讨人机情感与伦理。此次以4K格式重制，预计将提升画面分辨率、色彩与音效表现，为影迷提供更高规格的收藏与重温版本。"
+    },
+    {
+      "title": "Opinion | I’m Begging You: Never Write With A.I. - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcjVoUVhCUTFjY01GVi16ajNGNzNlSXVEZGVsU0hKbzR1SmdaMjBBRjdXMGtXTml4Ukhpa1BrSTV3aW5LaU10emdCMU9nOFp4UEJhM0d2am9KMjhfWms0WkJ5bHBLbU82WlY4ei11SmhKbmtGY0FfbXBhRUliZ3dNbVlXcnlOM3VzV1E?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-08-04T07:00:00Z",
+      "summary": "《纽约时报》观点文章呼吁人们不要用AI代笔写作。作者认为，写作本身是整理思路、形成判断和表达个性的过程，过度依赖AI可能导致表达同质化、思维惰性以及作者责任模糊。文章强调应保留人的主体性，把AI限制在辅助工具的位置，而非替代真实写作。"
+    },
+    {
+      "title": "Steven Spielberg’s A.I. Artificial Intelligence turns 25. Here’s why the movie still feels unsettling today - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONGFKY01faTkzU1lPbksxcUhGMDEwRlVJUThxeEJGWHNiM281dTU0b2RuRzJfcVlGblF4UUpEdDNCWnhVMmxGUi1JMVZMY0dWbWU3Q1AxbklxWGliVk9jTWVDS1BLQUxiTUhSRHM1UWU2eUludXNOdGtfcEMtX29NQTYtRC1SdDVybkUxTUZNUnZjdDNETlVxdVV4MUtLbDlkUlRFOTRqSlFLTFFzcmdDZFBNS21nNjFta2c?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-07-28T07:00:00Z",
+      "summary": "《独立报》在斯皮尔伯格《人工智能》上映25周年之际回顾影片，认为它今天仍令人不安。电影通过机器男孩大卫渴望母爱的故事，触及人机情感、创造物意识、人类责任与抛弃等议题。在生成式AI快速发展的背景下，影片对拟人化AI和伦理边界的追问显得更具现实警示意义。"
+    },
+    {
+      "title": "We must reject any notion of AI consciousness | Letters - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU0lfUEVKLXU2STZwclhldFFFeXJhb0lERDZCcVVsTUFqTkEzdUFsSEZIWnR5UkwtOEVXQWNEOTBXQlFWUjVMY0V4c0Z0V3NraThOYjhDcElocHpScmw0VVBxSUk1TGdfbnlLRkhsQTlJQU9STWtqanByVFdfTG9ZT1ppX2RfNHg3Tk1aOU9aWTRiRkozU2pldThvYm0?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-07-22T07:00:00Z",
+      "summary": "《卫报》读者来信主张拒绝任何关于AI具有意识的说法。来信认为，当前AI本质上是基于数据和统计的模式匹配工具，并非有感受、有意图的主体；将其拟人化会误导公众、模糊责任归属。讨论应聚焦AI的实际风险、透明度和治理，而不是赋予其虚假的道德地位。"
+    },
+    {
+      "title": "AI: Artificial Intelligence at 25: Revisiting Steven Spielberg’s Masterpiece - That Shelf",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb2RfYnBPbWJzMGluM19YWWVzYVJUeXdidVNYWm9ONUY0NjNHeG5lSFRFQW1oWFhEM29xTlVXVVhMbEFyYWktWEk0RmpwZjBUNXdNd0NoOC1IbkNjNUFWVmplS21DcHZXY0ZmZ050czN4elJaQzlwX0h0eUw5ai15V0k4U3dLOEZGNUNkNnVpZDJOM0ZzaGFtWmdnZE4?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-07-13T07:00:00Z",
+      "summary": "That Shelf刊文在《人工智能》上映25周年之际重访这部斯皮尔伯格作品，称其仍是一部杰作。文章围绕机器男孩寻找母爱的主线，讨论童话叙事与人性阴暗面的交织，以及影片对AI伦理、情感投射和人类责任的预言性表达，认为今天重看依然具有启发和讨论价值。"
+    },
+    {
+      "title": "A.I. Artificial Intelligence: 25 Years On - Substack",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TT1BuTWpGNzhhQmhmaDlabzJTUnFVcGxjMWM0cTkyeDVWRzNtZVAtM2N6MHc0M2ZGcDZJOFBTZzc5YXRyRnFXMTNFQ3FCcWpwazMycWdyX2tqa0F3ZzNzSEFSQ3dfZVE5Wi1iSFJtVHZjTllhTFRNQzln?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-06-30T07:00:00Z",
+      "summary": "Substack文章以《人工智能：25年后》为题回顾斯皮尔伯格电影，梳理影片对AI发展、人机共处和情感伦理的预言。文章将电影中的机器男孩与现实中AI进步相对照，讨论意识、爱与责任等恒久问题，指出这部作品在四分之一世纪后仍能引发对技术与人性的思考。"
+    },
+    {
+      "title": "It's been 25 years since 'A.I. Artificial Intelligence', and we think this was peak Spielberg sci-fi - Space",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPV1ZiY01LNzRFYXAwTVVPS2RldzY2QzhzeTV6dWNSOGh3TlNaRTBLUHlCZmtQMExQQlFTQjdxTG55WVNuZXBsQS1zc2tPOHVFV0ViS2ZkQjZOLU14dG9uTXNkYWNQcjRoTXBMUjZDWGlsN2Y1eWNqd2U3Slk4NHVRQWtLaWUteGxVV3hULXpBLXNRRkhvZ2d5VWVQMlUwajV6NXFZMHhtUnZrd2NOVDY3VFdkaGlidURhSlRaa3dLWFZVRVphTnZWU2pGRXJmOFlDZFV4Q2dIZ1RKUXZnaGx5TExhN3RndjZpREh4eVY3cTMyb203TG12Mnl5N3M?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-06-29T07:00:00Z",
+      "summary": "据Space报道，《人工智能》（A.I. Artificial Intelligence）上映已满25周年，文章回顾了这部由斯皮尔伯格执导、源于库布里克构想的科幻电影，并认为它是斯皮尔伯格科幻创作的巅峰之作。影片讲述了一个被赋予情感的小机器人渴望成为真正孩子的故事，探讨人工智能是否能拥有爱与意识、人机关系的伦理边界以及何为人性等核心命题。文章指出，其视觉呈现与思想深度在四分之一个世纪后依然具有前瞻性，对当下生成式AI与情感计算的发展仍具启示和讨论价值。"
     }
   ]
 }
