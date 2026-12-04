@@ -1,34 +1,62 @@
 {
-  "updatedAt": "2026-12-03 14:03:51 UTC",
-  "totalArticles": 4,
+  "updatedAt": "2026-12-04 02:42:15 UTC",
+  "totalArticles": 8,
   "articles": [
     {
-      "title": "Interpol warns AI fuels scams and terror as members back misuse resolution - The Standard (HK)",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQektqbURCQndhcTY5a2dmVkRZaW5OdWI0TDl1NGE2YmhnRWpsREEwZ3ZWYkkwNVRBX3RJbTNJSVpDVHV2Rk4xN3MwYzh2bFh2bEZFanowOTNmNXMwTHVRTDExam9vRUw1aV90d1RRM2JQN2lReFc0S3BNdkQyU252VlIzZFJBUXpyUUlpS1VsUmY5M3FteHZ2UzZZZWExUHZTYk9hU3RlZFJMOUlzc282UUpPTHJMYXR3cFpUWmVTalctUTg?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-03T11:38:14Z",
-      "summary": "国际刑警组织发出警告，指出人工智能正被犯罪分子和恐怖组织利用，用于实施诈骗、开展恐怖活动等违法行为，相关风险持续上升。与此同时，该组织成员国支持一项关于防止AI滥用的决议，意在推动国际协作与治理。报道核心在于AI双刃剑效应：技术快速普及在提升效率的同时，也降低了犯罪门槛、扩大了攻击规模。各国有必要加强情报共享、执法协作和规则建设，以应对AI驱动的新型诈骗与安全威胁。"
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-04T00:35:52Z",
+      "summary": "英伟达CEO黄仁勋在美国参议院遭遇两党议员质疑，焦点包括芯片走私至中国、他与特朗普的关系以及与前Megaspeed高管的私人关系。报道称其可信度受到明显冲击，听证会将其置于政策、伦理与公众信任的审视中心。"
     },
     {
-      "title": "Wexner Center performance brings AI and art together - Axios",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaHAyWncwd3NBV1RIa3RHXzdsQ3U2RjZxb2VvY3FMcGg1aFctekVWbUdKY19NSXlQMGthdldJdVM3NlRjWkdmRXJscjZPTWJvNHNNZXZYTXZ2WHpWRUdWUE1lVlh3U2xEWnpyMlU4WXc0aFAwVEQ0VG9nTVlaZ1E2ZkEzSnk5aFpZVG5lb29DaEJjWU9GOVpQNUpuaFJnaWFxM29HSW1zSi13eTdmMkhMS3ppaFN4NEwtcmZEOXN3?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-03T11:18:45Z",
-      "summary": "Axios报道，美国韦克斯纳艺术中心举办了一场将人工智能与艺术融合的演出，探索AI在舞台创作与现场表演中的应用。此类实践通常涉及算法生成内容、实时数据处理或人机互动，使技术不仅是创作工具，也成为表演主题。报道反映出艺术机构正积极尝试把AI引入公共文化空间，引发观众对创造力、作者身份与人机关系的讨论。整体来看，这是AI与艺术跨界合作的一个案例，体现了技术赋能文化表达的探索方向。"
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-04T00:14:12Z",
+      "summary": "美国参议院银行委员会首席民主党人沃伦表示，黄仁勋在国会作证时撒谎，应被追责，并称将与同僚讨论是否将其移送司法部，寻求可能的刑事起诉。此事升级了围绕英伟达CEO国会证词真实性与责任的争议。"
     },
     {
-      "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S. - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LQllLSk90SnJxYzQ1akQ2NDBEaExrX1daRHA1VmlLVlo5c29telgyd2NHVFdoOFg5RWZheEktMDlZMU56UDBYNjdKd0FGa0pUTDlMWlNVZFRwcERJVnBPamRubXBRNWRmemU2bkU1ZFpkUmlxd29YWkdlUdIBgAFBVV95cUxQdzBCbGlCRmRPa0hORVFXNWZ1OEJ2dFNaWHY3dXZfWEdZWEdpdUhXQ2Y4YjBLMzJ4LUpVcHFUMmQ3V2dUeWI4c00tVnVzWDdjUmdSekFmeVRUY2FCaXZTQ0hfaUhady0zZGR2dmpDZVlhUkxoTFQzQUxlSkZQWWVJXw?oc=5",
+      "title": "Florida court seeks investigation into prison AI use over inmate's filings - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZkhySEVkM3JDdjQtOHp6Z1k3bTJQUUhPYkh4cnhfM2hQUGgtT1dVaXd1dmR3VVhSNUY3Zk4yU0RaRkJId0hZc1BjZ3p1Q0RQQ0lGM1RzLVg3V3cxUFBrV01HbC1sanN2Z0NsdDZ6X1NxeHo0WV83V3RCRUdRTC1hQXROSjd4S0Q0c3BWOHY1ZVpVX0pKbFFLNEhB?oc=5",
       "source": "Google News AI",
-      "publishedAt": "2026-12-03T11:00:01Z",
-      "summary": "CNBC报道称，英伟达芯片曾被用于训练一颗中国卫星搭载的AI能力，而相关技术随后被伊朗方面用于对美实施攻击。报道将焦点放在先进算力与AI模型的军民两用风险上：高端GPU在推动卫星智能化、遥感与自主决策的同时，也可能被用于军事或对抗目的。事件凸显AI供应链、芯片出口与卫星技术扩散之间的复杂关联，也引发对算力管控、技术溯源和国际安全审查的讨论。原文信息有限，具体攻击细节尚不完整。"
+      "publishedAt": "2026-12-03T23:16:18Z",
+      "summary": "佛罗里达州法院要求调查监狱系统使用AI的情况，起因是一名囚犯提交的法律文件引发质疑。报道显示，法院关注惩教场景中AI生成或辅助内容是否合规、准确，以及是否影响囚犯诉讼权利与司法程序。"
     },
     {
-      "title": "Perplexity caught an AI attacker casing its cloud - CSO Online",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLWtRclU5SGFKcEZQdFVkbGNNSURfd3NMVkpHU2Z4Tm9YTC1BZFhrcVdwU2J3bzRJN2Z0ay1kUHVnNnlEZzVyNFdsSkVrelh4dlNDSjRKb29wa0tKZ0lGNEdSb0E0Vm5uZks5b2lLdkVZYzR0MTNSWDNUUXpwemNnYTJqblJKQ2NWMkZkQmRRZzhmY3hNZVliMjVVY0Q?oc=5",
+      "title": "Silicon Valley, is this your king? - The Verge",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSVpYYWZlblRmd2t1WlFCdEEyc040LW1iZ2xQYmE2Wms2T1J5VlAtbDFiM2JXTU9tOEI0WXlnanFYcWFLOElZZVBRdHdWX05WWUNRaU9rOWtyaWZaUE9iMlNvWXNaRVU2M2dKTVdBYUVGbjh4bzVRVks3UmdfTDhrbU13dVVVcW5uRFZaby1IUjVKNzhfNnUxbzN6cFF4RjAwNHhyMFRiTQ?oc=5",
       "source": "Google News AI",
-      "publishedAt": "2026-12-03T09:49:32Z",
-      "summary": "CSO Online报道，AI搜索公司Perplexity发现一名AI攻击者对其云环境进行侦察，即“踩点”活动，试图搜集基础设施信息以寻找入侵机会。事件表明攻击方已开始借助AI自动化完成扫描、信息收集等前期工作，提升攻击效率并降低人工成本。Perplexity方面及时识别并处置了相关行为。报道的核心技术要点在于AI驱动的威胁探测与云安全防护：企业需要加强异常行为监测、日志审计和访问控制，以应对自动化、智能化的攻击尝试。"
+      "publishedAt": "2026-12-03T23:15:00Z",
+      "summary": "The Verge发文以“硅谷，这就是你们的王吗？”为题，对硅谷当前的AI领袖与行业文化提出尖锐质疑。文章借黄仁勋等人物争议，讨论科技巨头被神化、权力缺乏约束，以及硅谷价值取向与公众信任之间的张力。"
+    },
+    {
+      "title": "MoonPay Secures ISO 42001 Certification for Artificial Intelligence Governance - FF News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTTBWTEU4SFVxM1FEN0R5OTkzLWIzUXE2cHFkTWNCeHNXb0Fhc2N6RXBKekVRWmdBeDNmWEowVFlwUmsyR3ByRnFPRHlKVjRFMEFYWWMydTZ3SDRCM2pWWWlxcGlkWkozVkhYZFlEcHZycDdnd3JNY1JRZHN5azVEcDNMeFBLZXlaWXVSZWRLd0pFV2E2R2hxOEplS2FETFdkNHQydQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-03T22:28:47Z",
+      "summary": "MoonPay宣布获得ISO 42001人工智能治理认证，显示其在AI管理体系、风险控制与合规治理方面达到国际标准。该认证有助于加密支付公司强化AI应用治理透明度，回应监管与合作伙伴对负责任AI的要求。"
+    },
+    {
+      "title": "How AI Became the Newest Wedge Between Us - Chatelaine",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5uMGNCbnRULWNVYzhQOGotRll1SWgyXzY5U2RSSy05bXlQUnYzMEdWOG5Ldzk0WkhFLXpBdnpvWnRCSDVBdzVMRE8tLWV1N18xclBjNjFtNDhyX2FvZTY1WERvZ1pLLU9JWUNzMUlxekdfU3puamIyYkxPWQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-03T22:27:34Z",
+      "summary": "Chatelaine文章探讨AI如何成为人际关系中的新分歧点：从工作使用、内容创作到日常决策，伴侣、朋友和同事因对AI的态度不同而产生摩擦。报道关注技术采用背后的价值观冲突、信任问题及沟通隔阂。"
+    },
+    {
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-03T22:22:38Z",
+      "summary": "面向“氛围编程”的AI编程初创公司正把广告作为增长手段。谷歌支持的Emergent和Replit将Google Ads接入其AI编程平台，帮助用户获客；但报道提醒，平台内广告可能带来垃圾信息、滥用和用户体验风险。"
+    },
+    {
+      "title": "$559 Billion Earnings Gap Exposes AI Valuation Risks - Hedge Fund Alpha",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdmRpbnY2WV9xcGVlMVJJTlFBdm5TM2Rnd1pLdG05ejRnU2xaci04REljRVZlLXZsbFhlSzJaU1U2dEdxTk1EQlRWamxEQUtXY0ZTTk9QRHZMSXU2dE4xWXRscVE1aGhpcDg2TXYwWS1hS0pHTGFlWGp4SnJPTUNEY0FOMHo2NzhLN2xSag?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-03T22:00:48Z",
+      "summary": "有分析指出，AI相关公司预期盈利与实际盈利之间存在约5590亿美元的缺口，凸显AI估值过热风险。报道认为，市场对AI增长前景的高预期尚未被兑现，若盈利不及预期，估值回调可能波及整个AI产业链与资本市场。"
     }
   ]
 }
