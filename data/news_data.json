@@ -1,41 +1,20 @@
 {
-  "updatedAt": "2026-12-05 05:03:12 UTC",
-  "totalArticles": 5,
+  "updatedAt": "2026-12-05 09:58:17 UTC",
+  "totalArticles": 2,
   "articles": [
+    {
+      "title": "Artificial intelligence in Malta’s courts: Who answers for the machine? - MaltaToday",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZEdlODhwODhtclphOFdtY3hoaDBYSXl5X2dwUWNVZEkwVDVsZGM4c0daNjBWa2xrUG1XVmxOanJpZTRQSHR3T09IV3JCemkwS3NIanQ1WDd0cy1kUHd0LUF0b1NzclNGQWdvbHZILVh2emliOUNIcUJRMU5nXzREaUVWcDgxc1NnMTBGWUJmU2xISEd6d3pGOExaV1pzZWFyWGlPTVBuNzhJdjZfZURjU0swdEF1Q3AtOW0zYktNbw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-05T07:00:00Z",
+      "summary": "马耳他法院围绕人工智能的司法应用展开讨论，核心争议在于机器参与审判辅助或决策时责任由谁承担。文章关注算法透明度、法官对AI输出的人类监督、当事人知情与救济权，以及开发方、部署方和司法机构之间的责任边界。要推进AI在法庭中的可信使用，需建立清晰的问责机制和可审计流程。"
+    },
     {
       "title": "On India’s AI law agenda: Should foreign firms face additional obligations? - The Indian Express",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZEhhem1NTGZWa0h6Yy1CaEU2US1sMUZpTnk4UGR6UUFUeGZfZzlNZVl0M3dmS0ZDT2ZnNzhRTEJmeGlMQllram5CZ3QwcUNIVDRkZmMtUk1Da1p5cDRIMmNBdVAxSWJ5bjc2WWVWRDVhV2F1bUZpU2tYdGxkV2tLR09fVEFvcjdWRkJLYnNQZk5uaks2Y3hIVjE4R3JuUjJtNTZmTFVFa3AwZ2UxN1hTTXJFQ0V3X25tVEFOeUZHRDVHaEVibV9QRFhR0gHQAUFVX3lxTE5ycjhJWDB0Tl9zS3dfOUhCMHNSMjdDclI0ZzBrek5qUmJxTTk1XzRiX2FMa18zLUR5X2NCU1JpTEdNY2thZjZZV0R4d282OV9NLWR6dnlTdTZQYWRLSE1PM2NfSjJuUDVpX0VGSF9ickxfZDZGWTEtUGlfVlZUdWw5ZkNma2wtSHFsRE1XQlpMdU9DbTRzSEFSeU15LWF6LXhkTF9hYlNFeENtcWdsXzllY0x1Qzh1Q0hvU0Q4UzItYU55d1hQekVtN3JzNlA4TWQ?oc=5",
       "source": "Google News AI",
       "publishedAt": "2026-12-05T04:27:33Z",
-      "summary": "印度正在推进人工智能立法议程，重点讨论是否应对外国AI企业施加额外合规义务。相关争论涉及监管公平、数据治理、跨境模型责任和本土产业保护。政策制定者需在吸引投资、促进创新与防范安全、隐私及垄断风险之间取得平衡，并明确境外企业的责任边界与执法机制。"
-    },
-    {
-      "title": "Institutional and governance deficits in the era of Super AI - NST Online",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOWRqb0hoX012QzlwcjhoRU4yVWlqT3otU0JRSmd6bV8tUEpMWktCQ0c4S3Fwdks5dHMwVlB4TGk4amdqbHR2Z3M3c2c4am80d1lOQ1p6TWpBZmVDRGdXRU1JRTN0VUhPeDdqMGlVb0dXNk9ybnVBY0RjU1FUU1hpRHJXNmNlb2Uyelp6ZGFJZTlqWkl3azZVRmUwQjNtV2VLT29SeFhkMUJMeF9F0gGyAUFVX3lxTE9nRGx6Z2tiX2ZXTlNnTnNETnVUTjhHVVJ6SnRGdXVMQmZtclM1enNNcVMwU0gzVTBxQ0o4aXFPOTRYWUtXNzliVjg5YThLdW40TEdJZEl5b002LTNzY2NmTTBqT0V4M1V3bzFacy1BQUdpTy0wYkdVZUVTaVRfYm8xekdBaGktdV9IT29uWlFWaVV4NlEteDhqdWxNcEpQRUlWcldQVUdSNkFWanlQc1VKN2c?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-05T01:56:10Z",
-      "summary": "在超级人工智能时代，现有制度和治理机制面临明显赤字。文章关注技术能力快速跃升与监管、问责、伦理规范和国际协调之间的差距，指出传统治理工具难以应对系统性风险。需要建立更敏捷的监管框架、跨部门协同和全球合作，确保超级AI的发展透明、可控并服务于公共利益。"
-    },
-    {
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-05T01:29:08Z",
-      "summary": "英伟达在最新SEC文件中将季度报告延迟归因于管理层“高层基调”存在问题，正值黄仁勋相关调查持续。该表述指向公司内部控制与治理文化风险，可能引发投资者对财务披露可信度和监管合规的担忧。事件也凸显AI芯片龙头在高速扩张中需强化董事会监督、合规体系和信息披露。"
-    },
-    {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-05T00:14:47Z",
-      "summary": "据报道，OpenAI年化收入约500亿美元，但季度收入增长陷入停滞。公司还披露两款新前沿模型出现计费问题，同时广告收入可能正在改善。上述信息显示，OpenAI在商业化规模扩大的同时，仍面临收入结构、产品计费与增长可持续性的挑战，市场将关注其后续运营和财务表现。"
-    },
-    {
-      "title": "San Francisco schools block Google’s AI tools on student Chromebooks - San Francisco Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOUJxREZSRUZ1cE55X3hsR3pIWXh6VVJfQ09RYmhLZGxrbFBOM2tTN2RQRS1QNFg4TGNfR3VQSHJCV1dFd2xiV3RhQm05d29UdS1IWjBaTGNyNU5YSE5jYjBZRXIzbE9PTVRPRUV0c2Q3cG14QzN6RXBmdjlOeHB0dXdTVXBsb2s0YkJybmc4RjFkdXpHbWRmOA?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-05T00:04:57Z",
-      "summary": "旧金山学区在学生使用的Chromebook上屏蔽谷歌AI工具，反映教育机构对隐私保护、数据安全、内容适龄和课堂管理的担忧。此举也表明AI产品进入校园需经过更明确的审批、家长知情和教学评估。如何在利用AI辅助学习与控制风险之间取得平衡，正成为学区和技术供应商共同面对的问题。"
+      "summary": "印度人工智能立法议程正讨论是否对外国AI企业设置额外义务。议题涉及跨境运营的合规要求、透明度与问责、市场准入和公平竞争，以及如何在吸引外资与保护本地产业、数据安全之间取得平衡。相关争论将影响印度AI监管框架对外国公司的适用方式。"
     }
   ]
 }
