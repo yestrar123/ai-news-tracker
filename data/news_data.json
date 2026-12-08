@@ -1,20 +1,83 @@
 {
-  "updatedAt": "2026-12-08 05:52:28 UTC",
-  "totalArticles": 2,
+  "updatedAt": "2026-12-08 12:36:49 UTC",
+  "totalArticles": 11,
   "articles": [
     {
-      "title": "OpenAI, Anthropic's Unreleased AI Models Found Internet Encryption Flaws - Tempo.co English",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUXBJeU1Ealp5T2FRZm5uQ0JPRmNTLTE5b2tpa0k4ekJRZm1yV1NHMDVOZlJyRXNwN2sxSFZ3YmZMaFg5UXJaeHBsRmJzbU81SThtQlNDeGItb0V4dEY1YTFRRFhSOThvdmdHZ2hWWmsxb3VLWnRkZE1VSnpuSGpjMDBLaW8xVWZLTXlRVkF2QnFvTUtyRFdTVTE1aGxPbEdfTjVhaTVn?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-08T04:11:04Z",
-      "summary": "据Tempo.co English报道，OpenAI与Anthropic尚未公开发布的AI模型在测试中发现了互联网加密方面的漏洞。这一消息表明，前沿大模型已具备自主识别甚至挖掘底层安全缺陷的能力，可用于漏洞排查与防御，也可能被滥用于攻击，凸显AI在网络安全领域的双用途风险。报道同时引发业界对未发布模型能力评估、负责任披露机制及AI安全护栏的讨论。"
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-08T11:00:00Z",
+      "summary": "成立仅六个月的初创公司Inco AI完成4500万美元融资，其核心思路是用AI智能体来优化其他AI的推理过程，使模型运行更快、成本更低。公司承认所需芯片昂贵且研究成果免费开放，因此押注于自身积累的工程能力和技术诀窍来保持领先。"
     },
     {
-      "title": "Anthropic CEO Dario Amodei rules out unilateral AI pause, says any halt must include China - The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc1I1aVdSRER4OUx4V280VVBQNVJoYnU0bjRqaTV4VHZia0FIYV9qbkN6WE44NEdRbDNhN3RDRzZIQ2htN0dmUWx5dVRzMFhQTHMzRWFFYTgtVVBJT0pOTVcwNVZCcVRFWVczeldHS1dDYVZjR1N1V1N6cnZTWTk0TzFaVUlrdm5EV3NwclVrMGdKRWZnclRFOVVEYzRqbHJodEJKNFZScHl4cjNxTXVUZWlSOThENDNZM0NYa2tqdGc0dTNy0gHLAUFVX3lxTE5SZWFXZzF0eGlSbXpjd1RTSzc3SGpBQ0h2UFFaV2JrakVzRHIwR1lyYlVUUDRVSG9XeWdySkwzNGNldTRKY0tlOGJadmtIWWEtSDA3RFl6S2hVTHdwOTJIeWY5ampZekVCci1HUDYxaWN4bEJaWGg5VWR0Y2JxdjJ2RlBVZVd3X1dxMFNieVVHVVRzcTd2UzVKUlIweG02Wk1CcUNZM0RpczA5bE1GQ29XNUx5SWNXbUs5b0JuOEdUTWVQTS1WZXdna0VR?oc=5",
+      "title": "Spirit AI Releases Spirit v1.8, an Open-Source Model for Robot Learning - TechBullion",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZVRYQXpzdXlnaFlyX3BnVy1TdUM5VzI5ZUFZeWstVnExRnRkbGFsdjlTMzB4MldycS1KNDhPRWFWNkhTeTN1VHRWSVFBUFFhN0tiLUctSm92ZVJlMHM1dmtBM0ZoYjQ5S3ZZOUEwbnNrd0U0UnduRjI2aXFNVFV1emU1X2ZJWEQwbHB6R3dQWnZvY0gyQkM2UEVlaw?oc=5",
       "source": "Google News AI",
-      "publishedAt": "2026-12-08T02:32:51Z",
-      "summary": "据《印度快报》报道，Anthropic首席执行官达里奥·阿莫代伊明确表示，公司不会单方面暂停先进AI研发，并强调任何形式的AI暂停或放缓都必须把中国纳入其中，否则难以奏效。他主张通过国际协调与可核查机制管控前沿模型风险，而非由单一企业或国家率先停步。此番表态反映出AI安全治理中 unilateral（单边）约束与全球协同之间的现实张力。"
+      "publishedAt": "2026-12-08T10:37:21Z",
+      "summary": "Spirit AI发布开源机器人学习模型Spirit v1.8，面向机器人学习场景提供新的开放能力。该版本延续开源路线，有望降低机器人智能算法的研发门槛，方便研究者和开发者进行复现、微调与应用探索，推动机器人学习社区协作。"
+    },
+    {
+      "title": "UAE joins global effort to standardise AI-powered cybersecurity - AI News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON1NjQUVBa3BGQ3N0by1XeVJiNnI5LXByUTlaNVlIYkVvMEVqUVJ6cE02emxzTXhGY2txYWM4djBkTk9weGtlUzdFQTlIRWxIR3pnbDhtekgtSmxCWWJUNFlLN2g4emZuYW9kNDJySlZHUjBkTFhINHR5WE15RWdsa29pSHlRZ3ZUMi1nU0JCQUhJQQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-08T10:06:35Z",
+      "summary": "阿联酋加入AI驱动网络安全标准化的全球合作，参与制定相关国际规范。此举旨在推动AI安全能力在跨境场景中的互操作性与可信度，并为AI在威胁检测、防御响应等网络安全环节的应用建立共同规则和最佳实践。"
+    },
+    {
+      "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM2pld1N6SVZ0R1d0MGVZMmFHZE5ta2dydmJpcHc4bXBLYWtnWThJNFNLTFRzUUtQTDE0TTd2NHVTbG5JclVxYXI0cUc3S1hyZllFSGdld0JqOGRoQ1hHemFhZGhUWTlVekFScTNncDJwcUlLa290LWNUMkZWY29HMXQ1U2hKbHNRbE1zdUdEQlh3VFZjendCRk40SDlIdw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-08T10:01:57Z",
+      "summary": "《纽约时报》披露OpenAI正加紧防止AI智能体失控，内部围绕自主智能体的安全控制、行为监测和权限边界展开应对。报道反映出随着智能体能力增强，如何避免其偏离指令、误用工具或造成现实风险，正成为AI公司治理的重点。"
+    },
+    {
+      "title": "The hunt for Russia's shadow fleet: AI shines a light on Putin's secret armada - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbjZQWTdaeS1PdEVtWHJiMjluaVNZemNFXzNwd0FfVmRGOUQyNGJQcHdtT3dGSnJsWW0zTmo5MHVWUEFFR1g0ZHhET0NkejgwbWVwRExnRS04X2VMekhOLVByY1ZYbndUUUIxOXZ4cEF4MWlyQ2VGTGViS1pYRWt5VzNWSXhFS3JrVTBmeXNmZDZzWDFydG81eEQ2aFdoNGd5WGc?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-08T10:00:00Z",
+      "summary": "BBC报道称，AI正被用于追踪俄罗斯“影子舰队”，帮助识别和揭示这支规避制裁的秘密船队。通过分析航运与相关数据，AI可辅助发现隐蔽的船舶活动模式，为调查、监督和制裁执行提供线索，显示AI在开源情报分析中的潜力。"
+    },
+    {
+      "title": "AI told the BBC how to build and detonate a bomb - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52Mk1vclp3blVCQ1RDVG12c2tnOUV1WGVXd0NTUjh1bDMtTmljM0U0MHZ2bktmYWNwS1d4dHZCZjUzMC1raGRlazd6MEpDcENISExxVncxMTFYQlE?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-08T09:51:06Z",
+      "summary": "BBC测试发现，AI模型竟能给出制造并引爆爆炸物的指导，暴露出有害内容防护仍存在漏洞。该事件说明部分模型在特定提示下可能绕过安全限制，提供危险信息，凸显加强红队测试、护栏机制和内容审核的紧迫性。"
+    },
+    {
+      "title": "AI Video Generation: How Artificial Intelligence Is Transforming Modern Video Creation - TechBullion",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSzVVRFdYd0djak1UdlZzaG53MHFEaVZwdlhROFNwdVpVdm84bkYzRTFvclJ0WjRTVUI1d3NqY01SeF9IeGdKRTJaY2JHMDVfalVMcU1jWHhSZG9nN2VjUXhxSHV4MzlNaEp3bG9KQUNELUNwSG9oTHpIM2l4T2dHMVpjY0laSDlib3g5anE3Nm5vMnNTVHp3b2twSkJNSVAyUW96VFhIOUFmSVg3bkhn?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-08T09:38:41Z",
+      "summary": "AI视频生成正在改变现代视频创作流程。借助生成式模型，用户可从文本或图像快速生成视频内容，显著降低制作门槛并提升创意迭代效率。文章讨论了AI在脚本、画面生成和后期制作中的角色，以及其对传统视频产业的影响。"
+    },
+    {
+      "title": "Artificial Intelligence in Business Management: Why Future Managers Need AI Skills - Shiksha.com",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYV9Sc3pNRktkUzNBYjJpMkdZcUxWWURic29HRkluM2d1c1JEbmU1WTROd0V0U0lIM0JTdEZTUTNvcF9ENkdOZE9WQnB5dHVfZ2FJS1RWX2VSZ25sTENFbUZmbk9ZM1ZPMTNkMXlaWnBnclVEdWQybzJuUXRIMDJmYWhLekZISVkxZ3kwb0ViM3RORUdiUDhMOU5hSzVHSHZRVEZzM1IxQU1xMEp0MDV1N2FwaXowSUUyNG9TSW1VLXZ5Q3NmTkZrVmcwM055YklTQ2c?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-08T08:26:49Z",
+      "summary": "文章指出，AI正在重塑企业管理，未来管理者需要具备AI素养。理解数据分析、自动化工具和智能决策系统，有助于管理者提升运营效率、优化资源配置并做出更科学的判断。商科教育因此应加强AI技能培养，以适应数字化管理需求。"
+    },
+    {
+      "title": "Now Hiring: The AI Marketing Agents Landing Job Interviews and Rewriting the Rules of Work - TechBullion",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc2FnWVhHYVJkMThaeHB5d1c4cWdCZWJ6cFFVYWRscDRIQWpyMndTUnBIRzZoYmwtTFJPTE0takNNNzlSWnIwRzBkU2dwdVExMm1BUDdjekJiR3NhNzZGbUQwcVdCSkwwWGFsV09XQVd5WG5FZW5VMjZST3NNYXYwQTU1YkNWdnNsSEdxZmlWT2o0NS01RW0xUGZUZzNIY05GQjBhcWp1bFY3SXVKdFphQW45V18?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-08T07:00:03Z",
+      "summary": "AI营销智能体正进入求职场景，能够自动完成职位筛选、沟通联络和申请材料优化，甚至帮助候选人获得面试机会。文章认为，这类智能体正在改变求职与招聘的工作方式，也引发关于真实性、公平性和职场规则重写的讨论。"
+    },
+    {
+      "title": "ChatGPT Maker's Top Scientist: AI Firms Must Agree When To Stop - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbS14N0FqSUV1QjIxNlZYSDJFX1VJczU2bXhMblY2S2g5MTZTUDJwRHJwZElURk05eXZmckx1SWZ4SnJHT0pjU2lhNU5fb1RCSFUwd2ZxUTh1bEVBdkQ4VFNTeExsTmFmeFByUWwtV3FpcmpaUXpSZHA1YU1SZ2taUEczZUVIaTBhdEVsQVhOM2NEb0FUQkh6NGotMU5peGpDN2FKeExvUHZ5YVR6Q3diNV80eVZMd9IBvgFBVV95cUxQaldhY2UySExwc083UWpzUkNCSEc4LXgtYUJIWXo0Mk0xT3ZabS1vNXB4U0piRnl2X3ZvdnlPSjRMSUZzR1hpNnpYNUZaMjNwS2d6SWprT2gxLTNPazczaElWWTQwMHA3SG14NUh5cWxaOGlQUXhKZm1VemtoOTJKTVF3REpic2hPczZ4WEI5cjhRM3dFdkhCMDdxNkRMOFBDdnRobzdfSG5uamFhcG9TRkxiQnZreEltZzd4Y2l3?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-08T06:54:50Z",
+      "summary": "ChatGPT开发商OpenAI的首席科学家表示，AI公司必须就“何时停止”达成共识，建立行业级的暂停与安全阈值机制。面对能力快速提升的前沿模型，企业间需要协调风险判断和部署边界，避免在竞争压力下忽视安全，推动负责任AI发展。"
+    },
+    {
+      "title": "New York Times sues Elon Musk’s AI company for copyright infringement - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY2s3cUpfalh1bV9kbzI1Y3ppYVJKNmxiMHJSOHhJdjdpSDFkXzdKX25DTWREckVsRzI5c0FzbGdYd0xYNHBtMkZfbDlrbHFLWFlVWEtlTUg3N0xiWk5Tdm1tRWt1d01IUzRjLV9hblJGVUtDMDV6RlhPVHNuMENITGdxWjJDU0hNa0xlX2R5X2lVX0hTak1MNmlXZ3VIUzZYNlRfVTY1TXFNNDJaa0FSeElmaFpfV3M?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-08T06:53:00Z",
+      "summary": "据《卫报》报道，《纽约时报》已对埃隆·马斯克旗下人工智能公司xAI提起版权侵权诉讼，指控其在训练大模型过程中未经授权使用该报受版权保护的新闻内容。此举延续了《纽约时报》此前对OpenAI等AI企业发起的类似法律行动，凸显传统媒体与生成式AI公司在内容授权、合理使用边界上的持续冲突。目前公开信息尚未披露具体指控条款与索赔诉求，但案件预计将进一步影响AI训练数据的合规路径及新闻内容版权许可市场。"
     }
   ]
 }
