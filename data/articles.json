@@ -1,6 +1,24 @@
 {
   "articles": [
     {
+      "id": "8432",
+      "title": "OpenAI, Anthropic's Unreleased AI Models Found Internet Encryption Flaws - Tempo.co English",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUXBJeU1Ealp5T2FRZm5uQ0JPRmNTLTE5b2tpa0k4ekJRZm1yV1NHMDVOZlJyRXNwN2sxSFZ3YmZMaFg5UXJaeHBsRmJzbU81SThtQlNDeGItb0V4dEY1YTFRRFhSOThvdmdHZ2hWWmsxb3VLWnRkZE1VSnpuSGpjMDBLaW8xVWZLTXlRVkF2QnFvTUtyRFdTVTE1aGxPbEdfTjVhaTVn?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-08T04:11:04Z",
+      "summary": "据Tempo.co English报道，OpenAI与Anthropic尚未公开发布的AI模型在测试中发现了互联网加密方面的漏洞。这一消息表明，前沿大模型已具备自主识别甚至挖掘底层安全缺陷的能力，可用于漏洞排查与防御，也可能被滥用于攻击，凸显AI在网络安全领域的双用途风险。报道同时引发业界对未发布模型能力评估、负责任披露机制及AI安全护栏的讨论。",
+      "fetchDate": "2026-12-08"
+    },
+    {
+      "id": "8433",
+      "title": "Anthropic CEO Dario Amodei rules out unilateral AI pause, says any halt must include China - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc1I1aVdSRER4OUx4V280VVBQNVJoYnU0bjRqaTV4VHZia0FIYV9qbkN6WE44NEdRbDNhN3RDRzZIQ2htN0dmUWx5dVRzMFhQTHMzRWFFYTgtVVBJT0pOTVcwNVZCcVRFWVczeldHS1dDYVZjR1N1V1N6cnZTWTk0TzFaVUlrdm5EV3NwclVrMGdKRWZnclRFOVVEYzRqbHJodEJKNFZScHl4cjNxTXVUZWlSOThENDNZM0NYa2tqdGc0dTNy0gHLAUFVX3lxTE5SZWFXZzF0eGlSbXpjd1RTSzc3SGpBQ0h2UFFaV2JrakVzRHIwR1lyYlVUUDRVSG9XeWdySkwzNGNldTRKY0tlOGJadmtIWWEtSDA3RFl6S2hVTHdwOTJIeWY5ampZekVCci1HUDYxaWN4bEJaWGg5VWR0Y2JxdjJ2RlBVZVd3X1dxMFNieVVHVVRzcTd2UzVKUlIweG02Wk1CcUNZM0RpczA5bE1GQ29XNUx5SWNXbUs5b0JuOEdUTWVQTS1WZXdna0VR?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-08T02:32:51Z",
+      "summary": "据《印度快报》报道，Anthropic首席执行官达里奥·阿莫代伊明确表示，公司不会单方面暂停先进AI研发，并强调任何形式的AI暂停或放缓都必须把中国纳入其中，否则难以奏效。他主张通过国际协调与可核查机制管控前沿模型风险，而非由单一企业或国家率先停步。此番表态反映出AI安全治理中 unilateral（单边）约束与全球协同之间的现实张力。",
+      "fetchDate": "2026-12-08"
+    },
+    {
       "id": "8419",
       "title": "The OpenAI Foundation Fellowship 2027 for Artificial Intelligence (AI) Engineers (Two-year paid Fellowship ) - Opportunities For Africans",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTnRSeW1iS1lzc3Z5ZkRsMTBqNm5pOXdHR0JrakpTMDdLSkNhaFQwbVlHUkprRlBoczZJSjFEQWdOWGcteXQzam5jZUtZNXVoSTZNWFl2M1JzZnR3SWJHSWxWcGhZckx4LUJpX0pUY2R6d3VpNkRpeFBwRl81SXo1SXJ2MnB1VjBDMHV5M1YwNk9nM0JkUElCLVdPbUo?oc=5",
@@ -75871,5 +75889,5 @@
       "fetchDate": "2026-10-24"
     }
   ],
-  "total": 8430
+  "total": 8432
 }
