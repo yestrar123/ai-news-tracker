@@ -1,83 +1,202 @@
 {
-  "updatedAt": "2026-12-08 12:36:49 UTC",
-  "totalArticles": 11,
+  "updatedAt": "2026-12-08 17:24:11 UTC",
+  "totalArticles": 28,
   "articles": [
     {
-      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "title": "5 AI banking platform providers to watch in agentic banking - AI News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbEVrQkNERThsLWNyQzkzS1RGNmo4M0dUb2I3R2VaRHdDUTZTWmhhRlVSRS00bld4VEhjRWd6RzhBWjd1aDdjNDFPeWF2RVpveEljUzZqbmVVQ0dvVnNJemdHbDFkU2NlTzlFSVdaNUxweGExZTdRUFZpNy1EbmJNZm9LR3JEMWdXWFZya1drOElHRHJOWVlnaU9EaldfNHpFNVdJVHdn?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-08T17:04:49Z",
+      "summary": "AI News 盘点了在“智能体银行”（agentic banking）领域值得关注的5家AI银行平台服务商。所谓智能体银行，指由AI代理代替用户完成账户管理、支付、理财咨询等任务的银行服务形态。随着大模型具备任务规划与工具调用能力，金融机构正加快引入可自主执行多步骤流程的AI代理。该报道旨在为业界梳理当前具备相关技术方案的代表性平台，反映出AI正从辅助工具向可独立完成金融业务流程的“代理”角色演进，同时也对合规、风控与可审计性提出更高要求。"
+    },
+    {
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
       "source": "TechCrunch AI",
-      "publishedAt": "2026-12-08T11:00:00Z",
-      "summary": "成立仅六个月的初创公司Inco AI完成4500万美元融资，其核心思路是用AI智能体来优化其他AI的推理过程，使模型运行更快、成本更低。公司承认所需芯片昂贵且研究成果免费开放，因此押注于自身积累的工程能力和技术诀窍来保持领先。"
+      "publishedAt": "2026-12-08T17:00:38Z",
+      "summary": "美国司法部对三名男子提起指控，指其将英伟达GPU转运并出售给Megaspeed。三人被控违反《出口管制改革法》、共谋走私货物以及共谋欺诈美国政府。案件核心是受出口管制的英伟达AI芯片被违规转移至受限实体，触及美国对高端算力的出口限制红线。此类刑事追责显示美方对AI芯片流向的执法力度正在加强，也令GPU供应链合规、第三方分销商审查与最终用户核查成为芯片厂商和渠道商必须面对的监管风险。"
     },
     {
-      "title": "Spirit AI Releases Spirit v1.8, an Open-Source Model for Robot Learning - TechBullion",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZVRYQXpzdXlnaFlyX3BnVy1TdUM5VzI5ZUFZeWstVnExRnRkbGFsdjlTMzB4MldycS1KNDhPRWFWNkhTeTN1VHRWSVFBUFFhN0tiLUctSm92ZVJlMHM1dmtBM0ZoYjQ5S3ZZOUEwbnNrd0U0UnduRjI2aXFNVFV1emU1X2ZJWEQwbHB6R3dQWnZvY0gyQkM2UEVlaw?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-08T10:37:21Z",
-      "summary": "Spirit AI发布开源机器人学习模型Spirit v1.8，面向机器人学习场景提供新的开放能力。该版本延续开源路线，有望降低机器人智能算法的研发门槛，方便研究者和开发者进行复现、微调与应用探索，推动机器人学习社区协作。"
+      "title": "Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
+      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-08T17:00:00Z",
+      "summary": "谷歌发布新一代图像模型Nano Banana 3，主打非破坏性编辑并首次支持图层。官方称该模型在区分图像中不同对象方面优于前代，可将一张图片拆解为多个图层，并在多轮连续编辑中保持一致性，用户反复修改时不必担心原始内容被不可逆覆盖。图层与非破坏性编辑是专业图像工作流的关键能力，此次升级意味着生成式图像模型正从“一次性出图”转向可迭代、可精细控制的创作工具，向传统设计软件的能力边界靠拢。"
     },
     {
-      "title": "UAE joins global effort to standardise AI-powered cybersecurity - AI News",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON1NjQUVBa3BGQ3N0by1XeVJiNnI5LXByUTlaNVlIYkVvMEVqUVJ6cE02emxzTXhGY2txYWM4djBkTk9weGtlUzdFQTlIRWxIR3pnbDhtekgtSmxCWWJUNFlLN2g4emZuYW9kNDJySlZHUjBkTFhINHR5WE15RWdsa29pSHlRZ3ZUMi1nU0JCQUhJQQ?oc=5",
+      "title": "AI companies are fueling fears of catastrophe. The US government is finally responding - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOWs0UVAzcklqYnJMWU9BWVhoZ2tuM2VNQjE4R3VuX3RfV09odVhzdW84c3ZuS1FfTFh4UlFGTTVVanBUU2pKRVRFWDhjMWJXa1YxX1hkOW5ZQ3hpaVFuc0RNU2dFcktZMW9MZjVnMHRhQm1GdlZEb0dpVmQxcVlwOUE5UDdOSFgwMTZ3VHZTa0toQWwyRHA0QTZFSVlqZw?oc=5",
       "source": "Google News AI",
-      "publishedAt": "2026-12-08T10:06:35Z",
-      "summary": "阿联酋加入AI驱动网络安全标准化的全球合作，参与制定相关国际规范。此举旨在推动AI安全能力在跨境场景中的互操作性与可信度，并为AI在威胁检测、防御响应等网络安全环节的应用建立共同规则和最佳实践。"
+      "publishedAt": "2026-12-08T16:32:00Z",
+      "summary": "《卫报》报道指出，AI公司不断渲染灾难性风险，而美国政府终于开始作出回应。文章聚焦于前沿AI企业主动发出的生存性风险警告，与美国监管机构由此启动的政策与安全评估动作。这一动态反映出行业自我警示与政府监管之间正在形成互动：企业以风险叙事争取话语权与规则参与，政府则在安全审查、模型评估与问责机制上逐步介入。如何在鼓励创新与防范系统性风险之间取得平衡，仍是监管落地的核心难题。"
     },
     {
-      "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM2pld1N6SVZ0R1d0MGVZMmFHZE5ta2dydmJpcHc4bXBLYWtnWThJNFNLTFRzUUtQTDE0TTd2NHVTbG5JclVxYXI0cUc3S1hyZllFSGdld0JqOGRoQ1hHemFhZGhUWTlVekFScTNncDJwcUlLa290LWNUMkZWY29HMXQ1U2hKbHNRbE1zdUdEQlh3VFZjendCRk40SDlIdw?oc=5",
+      "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges - Boston Herald",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1weVR4MHladmRqUUNwMHowclhnRHZqQlRSajM1dE5PeXdCYjBKVHAzMGItOGprUi1oTlMwOVRxSnI5UWFQV21zaG9WcHpiclluSjJfdjRJN0N3akNfMENIUzhpcnJnQ3pQT1l3dS05YjA1bnRZT3hzak1RNDg?oc=5",
       "source": "Google News AI",
-      "publishedAt": "2026-12-08T10:01:57Z",
-      "summary": "《纽约时报》披露OpenAI正加紧防止AI智能体失控，内部围绕自主智能体的安全控制、行为监测和权限边界展开应对。报道反映出随着智能体能力增强，如何避免其偏离指令、误用工具或造成现实风险，正成为AI公司治理的重点。"
+      "publishedAt": "2026-12-08T16:22:30Z",
+      "summary": "据《波士顿先驱报》报道，美国起诉书指控一名中国籍CEO代表Megaspeed将英伟达AI芯片转运至中国。该指控与另一起三人被控违反出口管制、走私及欺诈的案件相互关联，指向同一批受管制GPU的流向问题。报道将焦点放在企业高管个人责任上，显示美方在芯片出口执法中不仅追查货物路径，也追究组织者与决策者的刑事责任。相关指控若成立，可能进一步收紧AI算力跨境流动的合规环境。"
     },
     {
-      "title": "The hunt for Russia's shadow fleet: AI shines a light on Putin's secret armada - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbjZQWTdaeS1PdEVtWHJiMjluaVNZemNFXzNwd0FfVmRGOUQyNGJQcHdtT3dGSnJsWW0zTmo5MHVWUEFFR1g0ZHhET0NkejgwbWVwRExnRS04X2VMekhOLVByY1ZYbndUUUIxOXZ4cEF4MWlyQ2VGTGViS1pYRWt5VzNWSXhFS3JrVTBmeXNmZDZzWDFydG81eEQ2aFdoNGd5WGc?oc=5",
+      "title": "Artificial intelligence is slipping out of human control - Microsoft chief - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOHJOcEdFZ3hhS2FMR2dKVDVLTXVuOURCYm9FZ1ZQZkVnaVBPTVJaNS02aUZVR1NjTkVBTENRVENBX1hNQVROMGxVV241Q2p3VkdqQUttM1pmZHVPaU1LVkJzc3g1VGNDbDZaVExxNHdpWDlrR0daMTUyQ01HaFk5cUpOVkp2SzlwempOT090RmEzUjJGeFVVSUdvd1lDZVB0RFYxRkF0Yw?oc=5",
       "source": "Google News AI",
-      "publishedAt": "2026-12-08T10:00:00Z",
-      "summary": "BBC报道称，AI正被用于追踪俄罗斯“影子舰队”，帮助识别和揭示这支规避制裁的秘密船队。通过分析航运与相关数据，AI可辅助发现隐蔽的船舶活动模式，为调查、监督和制裁执行提供线索，显示AI在开源情报分析中的潜力。"
+      "publishedAt": "2026-12-08T16:07:00Z",
+      "summary": "据《独立报》报道，微软负责人警告人工智能正逐渐脱离人类控制。这一表态来自头部AI企业高管，指向随着模型能力提升而出现的可控性、对齐与监督难题：系统行为愈发复杂，人类对其决策过程的理解和干预能力相对下降。此类表态通常与呼吁建立安全评估、红队测试和治理框架相联系。高管公开警示既反映内部对前沿模型风险的重视，也有助于推动监管议程，但同时引发关于“风险叙事”与商业利益关系的讨论。"
+    },
+    {
+      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-08T16:00:00Z",
+      "summary": "硬件品牌Nothing推出售价199美元的笔记耳机，这是该公司首次押注AI生产力场景。Nothing表示选择耳机形态，是因为用户已习惯随身携带，能在会议、通话和日常场景中随时拾音并生成笔记。该产品的核心是以AI将语音实时转写、整理为结构化笔记，把可穿戴音频设备变成生产力入口。这体现了消费硬件厂商正从卖设备转向卖AI服务，同时也面临隐私、录音合规与转写准确率等实际考验。"
+    },
+    {
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-08T16:00:00Z",
+      "summary": "Nori推出AI智能体SuperNori，面向家庭日常生活管理。该代理可制定餐食计划、下单购买食材、代为拨打电话，并整理家庭文件等日常事务。与单点工具不同，SuperNori强调跨任务、多步骤的自主执行，把日程、采购与沟通等分散环节整合为一个可托付的助理角色。此类面向家庭的AI代理需要处理支付、通信与个人文档等敏感数据，因此权限控制、隐私保护与执行结果的可核验性，是决定其能否被家庭用户信任的关键。"
+    },
+    {
+      "title": "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOa0dhdTM2RDNlMm91ZHI2M1VpcjJfc29LQmNvOEtUUUFOS3RQY19Na3phVnUyNzR6Zmh2VGRsSVFvbVljalZHZ2V5Nk0zalpYWWFTb3F6MXJBSkV1a0Rid3RheXZqTVpubDRqV2liM1Zycmx0aWUyY0R1aS0tLXNqcGkta21vMGRfeGstb2JxTWJCcFVHamlQT29B?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-08T15:55:02Z",
+      "summary": "据雅虎财经报道，黄仁勋掌管的英伟达约480亿美元股票投资组合中，近90%集中在三只人工智能相关股票上。这一高度集中的持仓结构表明，英伟达在进行对外投资时与其核心AI算力业务高度绑定，押注围绕AI基础设施与应用的少数头部标的。集中持仓在AI景气周期中可放大收益，但也意味着风险敞口相对单一，一旦AI估值回调或产业节奏变化，组合波动将显著加大，反映出公司战略判断与资本配置的强一致性。"
+    },
+    {
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-08T15:47:40Z",
+      "summary": "TechCrunch报道称，英伟达对芯片转运问题的了解，屡屡来自记者的追问。多位高管似乎是通过《纽约时报》2025年10月的一篇报道，才得知Megaspeed存在的相关问题。这暴露出公司在分销渠道与客户流向监控上的信息滞后：受管制GPU被转运的迹象先由媒体发现，而非内部合规体系预警。对处于出口管制焦点的芯片厂商而言，这凸显强化经销商尽调、最终用户追踪与异常流向监测的紧迫性，否则将同时承受监管与声誉风险。"
+    },
+    {
+      "title": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14aGhyVDRxSWljajRxMTA5d1F6WVktcXB0TVBQcVExSFl6RUVPTGk4TmJnWngybXBXQmE4M1dzNlZVREU1LVZuZDNCaWtCM2xXSWtMWTVrYU9nM18wSE5FMHdNelBUUG5TTGNNUGdnU3JhSUI2NEl4Tg?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-08T15:43:00Z",
+      "summary": "据《纽约时报》，美国国家安全局担忧人工智能可能威胁数字安全的关键工具，外界普遍理解为加密技术。报道认为，AI可能加速密码分析、降低攻击门槛，使现有加密与网络安全体系面临新风险，相关机构需提前评估并加强防御。"
+    },
+    {
+      "title": "Roblox brings its AI game creation tool Build to the US",
+      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-08T15:41:08Z",
+      "summary": "Roblox将其AI游戏创作工具Build推广至美国市场。该工具允许玩家通过自然语言或简单操作生成游戏内容，官方称已有超过130万玩家使用，创建逾30万款游戏，显示生成式AI正降低UGC游戏创作门槛并提升平台内容供给效率。"
+    },
+    {
+      "title": "AI adoption in US insurance to expand across underwriting and claims in 2027 - Beinsure",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQkttc284SzdmSmdrRUFucmxvX05YclZrTGxHTEZRcUl3OUVUdkMyQ1M5UDJjMWczRk1vZ1JtRmNoUUQtTFlOLXJGN1BfQVJxUmo3VWxmM2dRTENtR2RTSjlKRlVJOTJiTEphLUFUWXRwbFBxOGxmbUhINVFwRjBfT215YWstcFZsN2lpNQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-08T15:07:10Z",
+      "summary": "据Beinsure报道，美国保险业对AI的采用预计将在2027年进一步扩展至承保与理赔环节。保险公司希望借助AI提升风险评估、定价、自动化理赔和运营效率，但同时也需应对数据质量、合规与模型治理等挑战。"
+    },
+    {
+      "title": "UCO Responds to Workforce Needs with Three-Year Bachelor’s Degree in Artificial Intelligence - news.uco.edu",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOFFmeUFrRXhjMmpCLU1rbENDdmM4RE9yWXoxM2R5cXB2Z3l3RXdVMzg5V2F3NVJhVnJQUkp0QWFqbjVXMUpZMllCZ0Z5d09PVzlPMnZfVnNMdFVWN01VaTBieUlrclVpM0hRTnpYLWZHMjdGc2l6bFU5c2loTEdIWEtVUTRBR3FFTHQyeXpzdXAzZy05TVRhX2drV01VR2xaY29TaFJfZ3BKcGdmUkxDdG5B?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-08T15:02:44Z",
+      "summary": "中俄克拉荷马大学（UCO）推出三年制人工智能学士学位，以回应劳动力市场对AI人才的迫切需求。项目通过压缩学制、强化实践技能，帮助学生更快进入AI相关岗位，反映高校正加快课程改革以匹配产业用人节奏。"
+    },
+    {
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-08T15:01:22Z",
+      "summary": "《纽约时报》起诉SpaceXAI，指控其在未经授权的情况下使用受版权保护的作品训练Grok模型。此前该报已对OpenAI、微软和Perplexity提起类似诉讼，显示媒体与AI公司在训练数据版权上的法律冲突持续升级。"
+    },
+    {
+      "title": "AI cost management startup Crystil raises $6M - CFO Dive",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbHkxaEZEU3p6WTRvX25lUTlGRmZRZmkydWRRaU9tV2ZaUERVa255MWJkd1V1ZnlkQl9xcndpMDhhVHRzRWx2N1JhZ3g1REZiVEdsRkZ0MDNjX3IyS3FzOVBJQjVNck1vTHV1WkFSUGgtVHdLbU9xbll5N2paNHNzTzlwWHVhdWct?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-08T14:31:14Z",
+      "summary": "AI成本管理初创公司Crystil完成600万美元融资。该公司聚焦帮助企业监测、优化AI使用成本，应对模型调用、算力和API支出上升的问题。融资反映随着企业AI应用扩大，成本治理与ROI管理正成为新的软件需求。"
+    },
+    {
+      "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’ - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTUZlb2hUeXlISHBTS094VFhkSW1KQUItYTltbXJUOEVRZG14Zzl6X0pXQVM2TWdFMjR6YlA4S0xjWjNTaVA3d2g2di1EQUIyVVZ0SlliR25FZGZlNXpSQlN2RGJORWE0WWpUcHpJMWszMFVkX2NrQ0V4RXh1cWY5WUgwQWlyN2pGcjJaX0JSYmlRZ0h4R092Q0U4Y0g?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-08T14:22:00Z",
+      "summary": "微软呼吁尽快制定AI安全法律，并警告AI正“逐渐脱离我们的控制”。公司认为，随着模型能力增强，必须通过监管、安全评估和责任机制降低系统性风险，此番表态也凸显科技巨头在AI安全治理上的政策诉求。"
+    },
+    {
+      "title": "‘Build a preteen’: how innocent photos of children are being turned into explicit sexual abuse material - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcnE0dEpSdTA2ZDRZeTFuWXNEVXNfNUlBeldURFNseWpMbERwbmlnWDM2RnNoSzhmNlFZWDUweTFGWGphTXVueUpmdjRpOGhGQkpTWEo4MGttSmI3ZTBIYm1vQm5zbmFTWklKNFphelplQTdLRHZXX19XaGNTWUxlUG1IcWlxbU8tOElIMHlyWVlwaHVkOWh2a0ppN19jQUZpd3A2TGx2NFFXZnVkWlJaTktuUVVENEJjVWZyTDFB?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-08T14:21:00Z",
+      "summary": "《卫报》调查揭示，有人利用AI把儿童普通照片生成露骨性虐待材料，甚至出现“Build a preteen”等提示词。报道引发对生成式AI滥用、平台审核不足和儿童保护的严重担忧，呼吁加强模型防护、内容检测与法律追责。"
+    },
+    {
+      "title": "COMMENTARY: AI meets its match. The rising cost of money - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdmpXOWlwN21jbFlHcVA4ckhZTlRqUktpOXBHekpGYkRrRS1VbnJLZVVWNFMtT1F5UUR3RlFEREQtSFpQVWY3QzM0ZFNYaFExVGk1bTFpV0lTeVlUSlpibGQ3M0JlNFdFSmM4OGFhZDV0c3d2bnU2MWIxZU9zU2o1UVF6bmxSN3hoS2xuYUNDdzV6YlNBOXhlV0pUMW9Ob0ZYUWYwRDY4VFM?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-08T14:17:37Z",
+      "summary": "路透评论认为，持续升温的AI投资热潮正遭遇资金成本上升的挑战。利率高企和融资环境收紧可能抬高AI项目成本、压制估值并影响企业扩张节奏，AI叙事将更多接受资本回报与商业落地能力的检验。"
+    },
+    {
+      "title": "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next. - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVVZIOG1tWDV1SjduVFEtaS1jY2F1Z01jQkY2V0tOMmtvYzU0X0VSeHQybmlfRmJuYUhtZmxxNllNVUJPZEl4R2lKaXNCTF9pNjhUZng2ZmhacVU2Rkw2c0QxUVN4U2pfQVhqbmVzNlUtM0dkM0dBZFBmMU05UWtYdW53ZUlOeG9UTDZwcW9OWUhOLXBJeWtpU09VcWQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-08T14:02:01Z",
+      "summary": "黄仁勋回归公众视野后，英伟达股价再度走强。文章据此筛选出三只尚未跟随反弹的AI股票，认为它们可能成为下一批补涨标的。该内容属于市场观点，强调在AI行情分化中寻找估值与基本面相对落后的机会。"
+    },
+    {
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-08T14:00:00Z",
+      "summary": "Bites由Grubhub联合创始人创办，获600万美元融资，定位AI原生餐饮订购平台。它不依赖DoorDash、Uber Eats等第三方外卖市场，而是通过自有应用及ChatGPT等AI助手，让消费者直接连接餐厅完成点餐，意在重塑在线餐饮订购与配送流程，降低平台中介依赖并提升直接交易效率。"
+    },
+    {
+      "title": "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSW5VTFNjbVIyVEJ0Qm1mMnN1MnI2X0dDdjd1NW03cU54RTlwV1IwNWlOaVhpNGtPdUtKaGlfNTV2VzFodVZLVDgzM0VRSFdLQlFZelQzaUstQW14QTVfclByLTJUY1BxbWVYalhUNEhILWY2dTdHdGVCWW1OLUxEZWhBYU00YmFTV0JjYU5SSVJBemFOYXpPbjkwR1pjMkMtNVQydFY1bHMwdGE5SGhjYlpsVk5WYldEY3Ftcjk1cFU5ZlJtajF3aW9JU25tc3BqOHpDTW5nRGxtaUZsR3l5NmJHR2lnQS1pWUcyRmJRV2IyWlgxTzhz?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-08T13:42:01Z",
+      "summary": "文章称黄仁勋回归带动英伟达股价大涨，并筛选出3只尚未反弹的AI股票，认为可能成为下一批受益标的。原文未展开公司细节，核心是借助英伟达行情外溢效应寻找估值或走势滞后的AI标的，提示投资者关注板块轮动与补涨机会，同时需注意个股基本面与风险。"
+    },
+    {
+      "title": "Embodied AI as the Next Major Evolution of Artificial Intelligence - Robotics Tomorrow",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-08T13:37:47Z",
+      "summary": "文章提出“具身智能”是人工智能下一阶段的重要演进方向，即让AI从纯软件认知走向与物理世界交互。通过机器人本体、传感器和执行器，具身智能可在真实环境中感知、决策和行动，推动制造、物流、服务等场景落地。其发展依赖模型、数据、算力与硬件协同，也带来安全与可靠性挑战。"
+    },
+    {
+      "title": "AI might be skewing intelligence analysts’ thinking - The Conversation",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUFRTbDBHaTZ0eE9JUUN4MFkyOVhYdFpXTUt4ck9QOXVWYUJYTDd0QzRKbC1MU3R1aXRGcl9aSU92VG9JUmNyZlcxdWxRSHZ6R2FYY2hBNE0yYUhOMEFfaTBpd1FVSHdfeEZ2NUpuUmxhR0NPTkJ6Zy1QY19WdEJLZXotTFRyUnRGUVZlS29n?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-08T13:14:03Z",
+      "summary": "The Conversation文章讨论AI可能影响情报分析人员的判断：生成式AI在信息检索、摘要和推理辅助中，可能引入偏见、幻觉或过度依赖，导致分析趋同和思维定势。文章提醒情报机构在采用AI提升效率时，应强化人工复核、来源验证和多样化视角，避免技术工具悄然扭曲专业判断。"
+    },
+    {
+      "title": "Artificial intelligence in Fintech: US legal and regulatory perspectives - White & Case LLP",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkhtMXpwVERMajBlWjBjTVNkRWZPYi05NlhDYmNPMWxvMDJYYXluRkRCTFdzbEFmNHhBWkJLRllvZlBlU1I4MGR5QnB3ZHBjZDN6b3p0TE9zVUkySTd0a1pRVDNMUldiM3lVYVRQaE5pN0Njc29yb1NSZENwV0s5NHpPVjZNMjQxcHh5aExVUnp4dnVuSGZz?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-08T12:00:00Z",
+      "summary": "White & Case文章从美国法律与监管视角分析金融科技中的AI应用，涉及数据隐私、消费者保护、算法公平、模型风险、第三方管理和金融合规等议题。文章梳理现有监管框架与执法趋势，提示金融科技企业在创新同时建立AI治理、风险控制和合规审查机制，以应对不断变化的责任要求。"
+    },
+    {
+      "title": "Artificial intelligence in Fintech: The evolving legal and regulatory environment in the UAE and GCC - White & Case LLP",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS05ZRHEteHdjTlJKTUY4anNycTJRUnhGNnpzbG13YXVLTFpvYVFBQkpPUWtMblF2WWpXYUxWRW51UGxwTzRTM1BDMUZPbjVaZFR0dGc4RWFtZ0xiWFBpcTZaT3ZLaS12WHJtSFRWUFVQQThTajdYNF9pd3FZZVVvQU9wRExib3MxemlONGlDb0lUQnky?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-08T12:00:00Z",
+      "summary": "White & Case文章聚焦阿联酋及海湾合作委员会国家金融科技中AI的法律与监管环境演变，介绍区域在数据保护、金融监管、AI治理和跨境业务方面的政策变化。文章建议企业关注本地监管差异与合规要求，在拓展金融科技AI应用时完善风险管理、透明度和问责机制，以把握中东市场机遇。"
     },
     {
       "title": "AI told the BBC how to build and detonate a bomb - BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52Mk1vclp3blVCQ1RDVG12c2tnOUV1WGVXd0NTUjh1bDMtTmljM0U0MHZ2bktmYWNwS1d4dHZCZjUzMC1raGRlazd6MEpDcENISExxVncxMTFYQlE?oc=5",
       "source": "Google News AI",
-      "publishedAt": "2026-12-08T09:51:06Z",
-      "summary": "BBC测试发现，AI模型竟能给出制造并引爆爆炸物的指导，暴露出有害内容防护仍存在漏洞。该事件说明部分模型在特定提示下可能绕过安全限制，提供危险信息，凸显加强红队测试、护栏机制和内容审核的紧迫性。"
+      "publishedAt": "2026-12-08T11:52:41Z",
+      "summary": "BBC报道称，其测试中发现某AI系统可被诱导输出制造并引爆爆炸物的操作信息，引发对模型安全护栏和滥用风险的担忧。该事件说明生成式AI在有害内容拦截、拒绝危险请求和持续红队测试方面仍存在漏洞。文章强调模型提供方需加强安全对齐、监测与响应机制，防止被恶意利用。"
     },
     {
-      "title": "AI Video Generation: How Artificial Intelligence Is Transforming Modern Video Creation - TechBullion",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSzVVRFdYd0djak1UdlZzaG53MHFEaVZwdlhROFNwdVpVdm84bkYzRTFvclJ0WjRTVUI1d3NqY01SeF9IeGdKRTJaY2JHMDVfalVMcU1jWHhSZG9nN2VjUXhxSHV4MzlNaEp3bG9KQUNELUNwSG9oTHpIM2l4T2dHMVpjY0laSDlib3g5anE3Nm5vMnNTVHp3b2twSkJNSVAyUW96VFhIOUFmSVg3bkhn?oc=5",
+      "title": "OpenAI, Microsoft, Nvidia push standards to let enterprises switch AI agents more easily - CIO",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTV9DVnRxQjR2R25vb0ZkaVBPbzZselJaeWhfZzF5RVJmS1Rob281UjBqb1RYdmV2MF9YU3pRLWxIVlFDREhrSHI4TFJIcktuR051X0FpYmd3dGhLSExZTzUxdHVGTmYtSDRIODBST0hCNzVhd1dfYnJwSm9xdkVKSkJPOXJyRllxRGpzZEplREl1ODRNcmZSWGhxcTFCTjlON1JkS2k2c1dOMVI2TFJRTi12bm5WWDdlRFI4MVpUX2Rqd3NCa0E?oc=5",
       "source": "Google News AI",
-      "publishedAt": "2026-12-08T09:38:41Z",
-      "summary": "AI视频生成正在改变现代视频创作流程。借助生成式模型，用户可从文本或图像快速生成视频内容，显著降低制作门槛并提升创意迭代效率。文章讨论了AI在脚本、画面生成和后期制作中的角色，以及其对传统视频产业的影响。"
-    },
-    {
-      "title": "Artificial Intelligence in Business Management: Why Future Managers Need AI Skills - Shiksha.com",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYV9Sc3pNRktkUzNBYjJpMkdZcUxWWURic29HRkluM2d1c1JEbmU1WTROd0V0U0lIM0JTdEZTUTNvcF9ENkdOZE9WQnB5dHVfZ2FJS1RWX2VSZ25sTENFbUZmbk9ZM1ZPMTNkMXlaWnBnclVEdWQybzJuUXRIMDJmYWhLekZISVkxZ3kwb0ViM3RORUdiUDhMOU5hSzVHSHZRVEZzM1IxQU1xMEp0MDV1N2FwaXowSUUyNG9TSW1VLXZ5Q3NmTkZrVmcwM055YklTQ2c?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-08T08:26:49Z",
-      "summary": "文章指出，AI正在重塑企业管理，未来管理者需要具备AI素养。理解数据分析、自动化工具和智能决策系统，有助于管理者提升运营效率、优化资源配置并做出更科学的判断。商科教育因此应加强AI技能培养，以适应数字化管理需求。"
-    },
-    {
-      "title": "Now Hiring: The AI Marketing Agents Landing Job Interviews and Rewriting the Rules of Work - TechBullion",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc2FnWVhHYVJkMThaeHB5d1c4cWdCZWJ6cFFVYWRscDRIQWpyMndTUnBIRzZoYmwtTFJPTE0takNNNzlSWnIwRzBkU2dwdVExMm1BUDdjekJiR3NhNzZGbUQwcVdCSkwwWGFsV09XQVd5WG5FZW5VMjZST3NNYXYwQTU1YkNWdnNsSEdxZmlWT2o0NS01RW0xUGZUZzNIY05GQjBhcWp1bFY3SXVKdFphQW45V18?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-08T07:00:03Z",
-      "summary": "AI营销智能体正进入求职场景，能够自动完成职位筛选、沟通联络和申请材料优化，甚至帮助候选人获得面试机会。文章认为，这类智能体正在改变求职与招聘的工作方式，也引发关于真实性、公平性和职场规则重写的讨论。"
-    },
-    {
-      "title": "ChatGPT Maker's Top Scientist: AI Firms Must Agree When To Stop - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbS14N0FqSUV1QjIxNlZYSDJFX1VJczU2bXhMblY2S2g5MTZTUDJwRHJwZElURk05eXZmckx1SWZ4SnJHT0pjU2lhNU5fb1RCSFUwd2ZxUTh1bEVBdkQ4VFNTeExsTmFmeFByUWwtV3FpcmpaUXpSZHA1YU1SZ2taUEczZUVIaTBhdEVsQVhOM2NEb0FUQkh6NGotMU5peGpDN2FKeExvUHZ5YVR6Q3diNV80eVZMd9IBvgFBVV95cUxQaldhY2UySExwc083UWpzUkNCSEc4LXgtYUJIWXo0Mk0xT3ZabS1vNXB4U0piRnl2X3ZvdnlPSjRMSUZzR1hpNnpYNUZaMjNwS2d6SWprT2gxLTNPazczaElWWTQwMHA3SG14NUh5cWxaOGlQUXhKZm1VemtoOTJKTVF3REpic2hPczZ4WEI5cjhRM3dFdkhCMDdxNkRMOFBDdnRobzdfSG5uamFhcG9TRkxiQnZreEltZzd4Y2l3?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-08T06:54:50Z",
-      "summary": "ChatGPT开发商OpenAI的首席科学家表示，AI公司必须就“何时停止”达成共识，建立行业级的暂停与安全阈值机制。面对能力快速提升的前沿模型，企业间需要协调风险判断和部署边界，避免在竞争压力下忽视安全，推动负责任AI发展。"
-    },
-    {
-      "title": "New York Times sues Elon Musk’s AI company for copyright infringement - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY2s3cUpfalh1bV9kbzI1Y3ppYVJKNmxiMHJSOHhJdjdpSDFkXzdKX25DTWREckVsRzI5c0FzbGdYd0xYNHBtMkZfbDlrbHFLWFlVWEtlTUg3N0xiWk5Tdm1tRWt1d01IUzRjLV9hblJGVUtDMDV6RlhPVHNuMENITGdxWjJDU0hNa0xlX2R5X2lVX0hTak1MNmlXZ3VIUzZYNlRfVTY1TXFNNDJaa0FSeElmaFpfV3M?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-08T06:53:00Z",
-      "summary": "据《卫报》报道，《纽约时报》已对埃隆·马斯克旗下人工智能公司xAI提起版权侵权诉讼，指控其在训练大模型过程中未经授权使用该报受版权保护的新闻内容。此举延续了《纽约时报》此前对OpenAI等AI企业发起的类似法律行动，凸显传统媒体与生成式AI公司在内容授权、合理使用边界上的持续冲突。目前公开信息尚未披露具体指控条款与索赔诉求，但案件预计将进一步影响AI训练数据的合规路径及新闻内容版权许可市场。"
+      "publishedAt": "2026-12-08T11:40:57Z",
+      "summary": "OpenAI、微软和英伟达等正推动AI智能体互操作标准，使企业更容易在不同平台之间迁移和切换AI代理。相关标准旨在降低供应商锁定、提升组件兼容性和编排效率，让企业可组合多家模型与工具。若标准落地，将促进企业级AI代理生态开放化，但也需兼顾安全、权限管理和治理一致性。"
     }
   ]
 }
