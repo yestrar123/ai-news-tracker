@@ -1,6 +1,159 @@
 {
   "articles": [
     {
+      "id": "8527",
+      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-09T19:00:00Z",
+      "summary": "Anthropic为Claude推出新的Explore页面，用户可发现同事创建的Artifacts，并浏览官方精选的公共Artifacts合集。该功能强化团队协作与成果复用，让Claude从对话助手进一步延伸为可共享、可发现的内容创作与协作平台。",
+      "fetchDate": "2026-12-09"
+    },
+    {
+      "id": "8528",
+      "title": "Google teases new AI 'minis' to handle recurring business tasks - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQjNja08yNGM0ckxmRG1qaXVrTG9nMGEwQUE0Y2U4WGtrd0NIZEVTRERIS2NzV3ZHYTRQaWJ0V3JSaW9wdC15X0hDclZxNGQtb1ZTcGhYZlU4ZHduUTZXSE9SbXZBS3U3M2JmNjRWRHFsRXpJaDVJdXh3S2ZabF9KZFBNYWRSd0V6OXNIRjdZeTNqMlZsVTBVdWN4b2dfakVHbnlYdnhOdjdRa1VoaER4MVpKbm0yenJOdzlnWlk1MzlEdmZUVVBXX1hndzc1TXB2ZUdnUEUyUjVHM3pCdDRBUEZzNGTSAeoBQVVfeXFMTzQ5dG9PeXh6WVhDLVByTkJsTGsyUVJMUGpUdGhQeElYVUhKRndDbXhpVUVFRm1tcGxrZ3lfMDROMnAxZjBiQ0RhbVNGYTE0bDF0WlFkaEQ5RW54VXREM1RTU2dHd0N1NDdDU01pLXJrTmlYSm9hSW9rdFV1NHFkdmxaeUNmOVlhSzdOZ2gySTBMbEd5VlN4OF9aRVhYMDFZRThDaUdqNlItb3dsS2FNcVdHRlRyQVE3Ty1fOWwyU2hIdG13b3NKRWJkSGFZRVAwRThqU0I5a3pacHo4bnZIZk1waGpyWm4wRk5R?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-09T17:52:26Z",
+      "summary": "Google预告将推出新的AI“minis”，面向企业重复性业务任务，强调以小型化、可复用的AI代理能力处理日常流程。该方向显示Google正推动AI从通用聊天助手向企业工作流自动化工具延伸，但具体功能和上线时间尚待公布。",
+      "fetchDate": "2026-12-09"
+    },
+    {
+      "id": "8529",
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-09T17:50:19Z",
+      "summary": "Google发布AI代理“minis”之际，Meta的Muse助手进入Messenger。Muse借助Messenger这一用户熟悉的聊天场景触达更多人，用户无需额外下载独立应用即可使用AI助手，体现AI助手向现有社交平台内置化、低门槛分发的趋势。",
+      "fetchDate": "2026-12-09"
+    },
+    {
+      "id": "8530",
+      "title": "Artificial Intelligence and Therapy - Illinois Department of Financial & Professional Regulation (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBiajNPSFpkQjlkTS1UZldPRFFUQ015VkhwTUxrVzZKb0tKelJ5V0JrSWFoTExrRWxjYTdzeGhKMHhPcHh3cUdobjNtMkdaLW9zMVNVSjVCMThJNW0wRXpWUjZqSWFUVFhNaUt0RXB0Yk1aTDNVS2E3THczWQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-09T17:49:20Z",
+      "summary": "伊利诺伊州金融与专业监管局发布有关人工智能与心理治疗的内容，关注AI进入心理健康服务后的执业监管、专业标准与患者保护问题。随着AI治疗工具增多，如何在提升服务可及性的同时防范误诊、隐私泄露和伦理风险，成为监管与行业共同议题。",
+      "fetchDate": "2026-12-09"
+    },
+    {
+      "id": "8531",
+      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-09T17:47:47Z",
+      "summary": "ChatGPT再次成为美国苹果App Store免费iPhone应用下载榜第一，Google Gemini、TikTok、WhatsApp、Google、Threads、YouTube、Instagram、Gmail和CapCut紧随其后。榜单显示AI助手在移动端保持高热度，ChatGPT与Gemini占据前列。",
+      "fetchDate": "2026-12-09"
+    },
+    {
+      "id": "8532",
+      "title": "Dr. Google has a new sidekick. But should you trust AI with your health? - Midland Reporter-Telegram",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVEtwOWUwOUpva21sYUR1bmgyZVZOUnVKRWMzU3VzbC1HZWh2NG9KNVNlcnNwLXVtM0x6T1JqVUZjWmFEMXJXaU5XVWtHeWF1aEEwdjA3SWNhSUlUNzRmRXFpYTZLNkpkeGRMeDQ0dmpzZ21uNWw0VGhBTFdxUnpyd3c4b3lEdHg0NWpSalM3ZVVzek0wSFlFNlJxanBGd0MzNTZwWU1vZw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-09T17:30:26Z",
+      "summary": "有媒体以“Google医生有了新AI助手”为切入点，讨论公众是否应信任AI提供健康建议。文章反映AI健康咨询在提升信息获取效率的同时，仍存在准确性、责任边界和隐私风险，提醒用户将其作为辅助而非替代专业医疗诊断。",
+      "fetchDate": "2026-12-09"
+    },
+    {
+      "id": "8533",
+      "title": "Assistant Professor in Artificial Intelligence + Engineering - The Journal of Blacks in Higher Education",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hOXBpSFVUVUZzanc3c0R3R2ZzM2ZoUmI1Slk2QkZZVjNLNlgtSDJQbW0zcjB1OXhOREdodHZMd0xMbnBVbV9SYTZLb096TFYwVFJ5eUM1MTM1ZmFVZ0J3dGhadm12Mm9wYnBRVFN3?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-09T17:16:32Z",
+      "summary": "《黑人高等教育杂志》发布人工智能与工程学助理教授招聘信息，招聘对象为从事AI与工程交叉研究的学术人才。该岗位反映高校持续加强AI工程教育与应用研究，并为相关领域学者提供教职发展机会。",
+      "fetchDate": "2026-12-09"
+    },
+    {
+      "id": "8534",
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-09T17:00:00Z",
+      "summary": "曾将Fig出售给亚马逊的创始人创办Hercules，并获得General Catalyst和a16z支持的4100万美元融资，旨在把“vibe coding”引入企业场景。公司希望帮助企业用AI生成的定制应用替代现成软件，推动企业软件开发和采购方式变革。",
+      "fetchDate": "2026-12-09"
+    },
+    {
+      "id": "8535",
+      "title": "GPSSA launches Data & Artificial Intelligence Lab to advance digital transformation - www.wam.ae",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVXM3Y3pZNHVhT1ZPQkF3bjhKLUhiZTVNd1hmVmFZT3lFd2x6LWE1eFZqRTJVS2JtWUw2RTRiSGdxNkFWM2VDOU9oanlrcjFkTUNDbHNHUllFd0JaUHZkRFRUdTE5czZxM0ozRUduZnpPUHBVMGc0dncwUldNSlBrakpONUhUZWE0blFEQTdB?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-09T16:43:24Z",
+      "summary": "GPSSA宣布成立数据与人工智能实验室，以推进数字化转型。该实验室预计将围绕数据治理、AI应用和业务创新提升机构服务与运营能力，体现公共部门借助数据和AI技术加速数字化升级的趋势。",
+      "fetchDate": "2026-12-09"
+    },
+    {
+      "id": "8536",
+      "title": "Artificial intelligence swarms attack company defences - Yahoo Finance Australia",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZWkxaTdYb0x5THRJYW1qemtvUFh5TmtILVc2VmJ0V0pqVnU5MzR2QVhLdjZOTGNISU53ck1jdERuVUZsQ2RCTkpreVIzd2JsTHhlS25VQ3BEdm9kQUJ6c1J1VTJHQUdUSjBrdU11X2dINTRteXFaOWNCaFM0TVdoS0E5RjRJaDJfc1NhbHVaS2Y2LWRWVk9ybmxR?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-09T16:30:00Z",
+      "summary": "有报道警告，人工智能驱动的“蜂群”式攻击正在冲击企业防御体系。此类攻击可能借助自动化与协同能力扩大规模和速度，给传统网络安全防护带来新挑战，企业需提升对AI赋能攻击的检测、响应与韧性建设。",
+      "fetchDate": "2026-12-09"
+    },
+    {
+      "id": "8537",
+      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-09T16:30:00Z",
+      "summary": "亿万富翁投资者Chamath Palihapitiya与Anita Verma-Lallian押注数亿美元，推动亚利桑那州成为下一个AI数据中心枢纽。由于全美多地数据中心开发面临电力供应紧张和社区反对，亚利桑那被视为具备能源与区位潜力的替代选择。该投资反映AI基础设施竞争正从芯片延伸到电力、土地与地方政策。",
+      "fetchDate": "2026-12-09"
+    },
+    {
+      "id": "8538",
+      "title": "Structured Data and AI: How Artificial Intelligence is transforming access to corporate information - شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HR1VjUm1raU15cXFtN01pZ3lSemFFYThwQk9vWlFHU0FwZGNKZ3M5Q2RtNGRrTmV1T0dDZmdXRVdDakZYRmpBajRRRkducElCZVlR?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-09T16:02:51Z",
+      "summary": "该报道聚焦结构化数据与人工智能如何改变企业信息访问方式。通过将企业数据按统一结构组织，并结合AI的语义理解与检索能力，员工可更高效地查询、整合和分析内部信息，提升决策效率。文章认为，结构化数据是AI发挥价值的重要基础，也推动企业知识管理从传统搜索走向智能化访问。",
+      "fetchDate": "2026-12-09"
+    },
+    {
+      "id": "8539",
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-09T15:25:26Z",
+      "summary": "YC支持的初创公司AgentPhone完成450万美元融资，目标是让AI智能体拥有自己的电话号码。该产品允许AI代理自主注册号码，并跨多个消息平台进行通信，从而扩展AI在客服、外联和自动化流程中的能力。此举也引发对身份验证、通信治理和滥用的关注。",
+      "fetchDate": "2026-12-09"
+    },
+    {
+      "id": "8540",
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-09T14:30:00Z",
+      "summary": "Google推出Gemini minis系列，包括Dots和Muse等外形可爱的AI助手，定位为帮助用户处理工作。报道称这是Google新一批小型AI助手产品，强调更轻量、更易用的交互方式。其具体功能尚未充分披露，但显示Google正将Gemini能力延伸到日常办公和陪伴式助手场景。",
+      "fetchDate": "2026-12-09"
+    },
+    {
+      "id": "8541",
+      "title": "What is neuralese, AI’s own ‘language’ that Microsoft is warning about? - The National Scot",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLVY3eTMxOGlFbTlSRG9iVjZSN1NfWEVNQkN2X1pCOG1yWmZEYUpiaXVKNC1uanhyN2RmQlF1RmZtSGU5bmtJck1yR0ZEVVJiS0ZxSXhHNjNwZk5LekNNYmJ2MHpQV0JNM2Y0b0pkNTZJTXF1YjVneXJGN0t2c3lrZXVGQVdWUDFvM21jMw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-09T14:22:22Z",
+      "summary": "报道介绍并讨论“neuralese”——一种被视为AI系统内部或自生的“语言”，并称微软对此发出警告。文章可能关注AI模型之间使用人类难以直接理解的表征进行交流所带来的可解释性、安全与监管风险。核心问题是：当AI通信脱离自然语言，人类如何审计其行为并防止隐藏意图或失控。",
+      "fetchDate": "2026-12-09"
+    },
+    {
+      "id": "8542",
+      "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-09T14:00:00Z",
+      "summary": "TechCrunch记者体验亚马逊小型粉色AI设备Bee Eclipse四天，发现该常开设备会持续监听用户及周围人的对话。报道将其置于一系列威胁隐私的常开AI硬件浪潮中，指出便利性与隐私边界之间的冲突。核心问题是：始终在线的麦克风、数据上传和第三方访问如何获得充分知情同意与有效监管。",
+      "fetchDate": "2026-12-09"
+    },
+    {
+      "id": "8543",
+      "title": "Yegor Koriagin’s AI-Augmented Approach Cuts Data Modeling Time by Over 80% - TechBullion",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcVdqY1pkZzVSNUpCLVRGQjJxN0hJc3dFR2FoQ0lBREZ3c2dwLUt2aW42STcyTGQyZ1NzQm1odVVialptbkdLc2RLWmZlcGJFblhCcDYyLTRGT1NVcE5QOVZDdnhkb3doWFB6MnA5eWhrN0FZekg0Q19EN2ZVSHVBVWhqNUYtdVJmUkUyYmhZSjJRY3VQX3NscXY3VUdJdw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-09T13:48:05Z",
+      "summary": "报道介绍Yegor Koriagin的AI增强方法，声称可将数据建模时间缩短80%以上。该方法可能通过AI辅助数据理解、模式识别和建模流程自动化，减少重复性人工工作，提高数据团队效率。文章以此说明AI在数据工程与分析中的实际增效潜力，以及方法创新对传统建模流程的改造。",
+      "fetchDate": "2026-12-09"
+    },
+    {
       "id": "8483",
       "title": "Open-source Chinese AI matches most advanced US models for cyber-attacks, says AI Security Institute - The Guardian",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbnhsczV4VENOZUNLSUk1b2dPUndaa3VtRDR0UGJRaHhlOG5XSG9zVHZrNHJiS3dKNkFMQzA4VVVBX2hoQllNdWZkWkd5clhmekRtSlUySXQ1VVVoVUdZejdGa1lURHBERVNKUEZzOFlPV1dBN0ZEZDlibklLQ25kVzJBRERFYldTX3B4OE04cXZiUGNySEdEV1BHSUVqMlgxSVZqUXQxSHNPQUk?oc=5",
@@ -76726,5 +76879,5 @@
       "fetchDate": "2026-10-24"
     }
   ],
-  "total": 8525
+  "total": 8542
 }
