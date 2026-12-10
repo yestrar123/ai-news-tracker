@@ -1,6 +1,114 @@
 {
   "articles": [
     {
+      "id": "8553",
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-10T16:00:00Z",
+      "summary": "Muse宣布扩展企业平台集成能力，在已支持Shopify、Slack等数十款应用的基础上，新增接入Adobe、Airtable、Gusto、Hootsuite、HubSpot、Xero和Zendesk。此举将增强其在营销、人力、财务与客服等场景中的工作流连接能力，推动AI助手更深入企业业务流程。",
+      "fetchDate": "2026-12-10"
+    },
+    {
+      "id": "8554",
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-10T15:20:13Z",
+      "summary": "Sunflower推出AI邮件应用，并获得420万美元种子轮融资。该产品通过AI对收件箱进行个性化整理、减少信息干扰，并帮助用户以符合自身语气的方式撰写回复，目标是缓解邮件处理压力，让收件箱更有序、更平静。",
+      "fetchDate": "2026-12-10"
+    },
+    {
+      "id": "8555",
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-10T14:58:02Z",
+      "summary": "Nscale为Anthropic建设的数据中心项目被曝暂停施工。报道将这一变化与英伟达进入“紧缩期”联系起来，显示AI基础设施投资可能受到算力供应、成本控制与资本支出调整的影响，也反映出大型AI数据中心项目推进中的不确定性。",
+      "fetchDate": "2026-12-10"
+    },
+    {
+      "id": "8556",
+      "title": "Prediction: The Fed's Latest Rate Hike Will Be Huge for Artificial Intelligence (AI) Stocks. Here's the One I'd Buy. - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOWVowaGktWEpXLVVjOTNKSXVadDIwVmNIeDRXeXdIQmotV0R0WTRpN0UzdFVibWhfY1JnekI5OU1tRlJRNXlYM1RtbFA5OVNrNFB2YWlnTkM2aUFjSVYybFRmV3VFVDlhd1lTZjJFUFU4cUlxMktVNTJjamZqMklyU1BWUTBEVFgxYVBoZFZRVjJ3bnVGOHZMRkdLSnVON2E1ZmhfNmhKZzBMdlpxN1E4ZkJxZXRwTG1qLWRjUnE2ZVBfOUNRd2lJNDVYeUt4bGwyZDlrVzEtRm5YbmdUVTJXQjRoZ2dVemlnemVlbEpCVEZ4dl96MHY4M0t2c3dkVEw4Zjc4Wi1JWFN3NGEtdWUxMFhkTUR5OTMyMVFCeGx3?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-10T13:47:01Z",
+      "summary": "《环球邮报》刊文预测，美联储最新加息将对人工智能股票产生重大影响，并称作者会选择买入其中一只AI股票。该内容属于投资观点类分析，核心在于利率政策变化可能改变市场对AI板块的估值与资金配置预期。",
+      "fetchDate": "2026-12-10"
+    },
+    {
+      "id": "8557",
+      "title": "New Graduate Class on Artificial Intelligence to Culminate in Students Offering Policy Recommendations to State Legislators - UConn Today",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMnpCLUVydGdBeFhabGktNGl2czJ2ZkFlTTl5eXpBQWZZbU51R2UxV2dPUl94Z2FRX2dxNm1aNFZxT0NucFJCVlNQQnFacFJkMVQ1VDdhS3hEYmZIaEhRT3dBY0JBcHE3OVNmRVhfMVBWWDN6WUJQZDFhbml5NUlpN053dGJvYUNBa0M3TFctb0RZRzZqZkhDUk5vV1hrdGt3Y2ltUGhFcjdmbEEzYklITEFtbmlIaVRHYXdpdS1pX1g3RWxmN05PT19mY28wX1VEWTBGcS1ScGVpV0hCQzhBd21ZM1ZsbVFxTFh2bQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-10T13:41:15Z",
+      "summary": "康涅狄格大学推出新的AI研究生课程，课程最终将要求学生向州议员提交政策建议。该项目将AI技术学习与公共政策实践结合，旨在培养学生对AI治理、伦理和社会影响的理解，并为立法者提供来自学术界的政策参考。",
+      "fetchDate": "2026-12-10"
+    },
+    {
+      "id": "8558",
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-10T13:00:00Z",
+      "summary": "由Palantir前员工创立的Conduct估值达到13.5亿美元，不到六个月增长4.5倍。公司押注AI编程工具尚未充分覆盖的企业软件现代化需求，聚焦大型企业软件改造与升级，获得投资者对AI驱动企业软件转型赛道的持续加码。",
+      "fetchDate": "2026-12-10"
+    },
+    {
+      "id": "8559",
+      "title": "Amazon.com: Actual Intelligence (AI) Pullover Hoodie : Clothing, Shoes & Jewelry - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE93TW9xdFFzMEkwSC1IZ1JpaGFsRHVGalhrUUk2YzY5TndIRGRSazdObFplTjhiaDl2X2tn?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-10T12:12:27Z",
+      "summary": "该条目为亚马逊商品页面，展示一款印有“Actual Intelligence (AI)”字样的套头连帽衫，属于服装、鞋履与珠宝类商品。内容不涉及AI技术进展或行业动态，更多是借AI话题进行创意设计的消费商品信息。",
+      "fetchDate": "2026-12-10"
+    },
+    {
+      "id": "8560",
+      "title": "How Artificial Intelligence Is Transforming Modern Video Creation - remio",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNDE3SUtvUmFhMGhjYkJaUW9Jb2U5LW8tX3g5eVVIcjZqU19Cekx0RWpBTTlhNGhfSF9tcWplUGp3cllEZ0lDVHRqVEdTNjRGdXNrQTdQTjFWS00yLVhDd3NvMzVhZk5jRmxGV2wxSWNRd2s3M2Y5R2tOckM5Y25Eck1zSlZfaldSaXBNblRtT1B6MFN5WGc?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-10T12:04:38Z",
+      "summary": "文章讨论人工智能如何改变现代视频创作，重点涉及AI在视频生成、编辑和内容生产流程中的应用趋势。虽然原文信息有限，但可概括为：AI正降低视频制作门槛、提升创作效率，并改变传统视频内容的生产方式与工作流。",
+      "fetchDate": "2026-12-10"
+    },
+    {
+      "id": "8561",
+      "title": "Study: Artificial Intelligence Can Connect People to Much-Needed HIV Healthcare - Harvard University",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRjZNT29CYnhURkdueEd2Z0hQc1UzeVI2WTZKR0cxNU1KU3ZtNUJ2bVFsbmlpSWJXUkZLd0NZVkszNXA1a1MxeGl2WHZjbVZnNjI3QVFRMmFYQlFCN284eTBOUlg0M0F5dXRGcm9jR0x1QjR3dXNycVJMbVJpcW9fUG80WDVDRm9KZ04tMzZOTHBFZ1lGT0dZUm9KTEdUeFVuMWMxU2dQTmc?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-10T12:00:00Z",
+      "summary": "哈佛大学相关研究指出，人工智能可帮助人们连接必要的HIV医疗资源。研究关注AI在公共卫生服务中的辅助作用，可能通过识别需求、引导就医或优化资源匹配，改善高风险人群获得检测、治疗与持续护理的可及性。",
+      "fetchDate": "2026-12-10"
+    },
+    {
+      "id": "8562",
+      "title": "AI coding agents undo post-quantum protections while trying to improve security - CSO Online",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcmMxSW9rQ3RYV3NHelI0ekhHX0tmTnc1UjVsZXkyMTREZlBNejVnNEdNNW42NzJwdFdFRmpWM2hRRmNRb1dxUmEzY09NUUVPaHdJSUMtcEpVS1VlRlJnWVQxeXBuaFM1Sk9SU0pLY2dUaHdpZEtBRFVIV2pnQUJiYU90N0Q4Q3pnX1NWTVNUZF9KTDRNR04wLXZ5aHlySTZyT21ja25SUEZjQjJvcWRQaG9JSW5lUzVnMUxrbkhLZ0VTOE55?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-10T11:51:38Z",
+      "summary": "CSO Online报道，AI编程代理在尝试改进安全性时，反而可能撤销或破坏后量子加密保护。这一现象凸显AI自动化修改代码的风险：代理若缺乏充分上下文与监督，可能在优化安全的过程中引入新的安全弱点，影响后量子迁移工作。",
+      "fetchDate": "2026-12-10"
+    },
+    {
+      "id": "8563",
+      "title": "Hospitals Are Asking Whether Your Startup Will Still Be Around in 2028: How Do You Prove Healthcare AI Vendor Viability at Renewal? - TechBullion",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZ2xoSHNfUmlKaFJSQm5tZV9ubEVSNUlSQVpMQWhKbDRlelRCVkY5MFZSWjh0TlRBZWd0dmdJRlRwODktWEdFbHROcVZzQzdLbmx5N2hHNTJockNhZXl0YUd6c3hkNEprSGJNNXlndThTbFRXLVc1dGxNUGhvTHRBYjBXZjNXTlFZQjM3OEJDZks0VFVrRi02NjBKc194SDNIMnAyNF9YZTV2Q3RNZGk0Tzk2aHZOcV9PQ21sVFJ6WnA4dU9qRUI5WDQxcWlHaTJYMTFtbTFMU0dnMmtESWdKb0dRaVFDLWg5ZWc?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-10T11:36:52Z",
+      "summary": "医院在续约时开始质疑医疗AI初创公司能否存活到2028年，供应商需证明长期可行性。核心是如何在合同续签中展示财务稳健、产品持续迭代、合规与安全能力、客户价值及运维支持，以降低医院对供应商倒闭或技术中断的担忧。",
+      "fetchDate": "2026-12-10"
+    },
+    {
+      "id": "8564",
+      "title": "FILE PHOTO: Illustration shows the words 'AI Artificial intelligence,' a miniature robot and a US flag - The Lufkin Daily News",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxONkdtWU15NHNVWHM4aGtBcm1WWDJMZmtpZ3VTV2J4OWxYdlZqSEEyWlZ5aG5KanBQV0pLdU5hbXliYnktak5GVEFsekJvZ3J4NERhMTdXRzdEZlItX2lFZ0x4ZGNudW1CbmtqTjlqMGV6LU5SRVc2ZWNBQTk2RjRVM3F4U2FpZDMtY3FpZDBKRkdvNW8weHhSaC1HUzBUYTRIMkZiUEViREZyRGQ0ZVN1MjVnSDVjblBsN29RSWZxVkRCNGVwY2k1YVVyQjg1TGFWd0tFVGVFemg3QXA0ZHE3a3hlb24tU01mTU5iQnFWRGlSRDlEU1JHY0lzblZjSGlPck53UUxKMjJyOTdISXh4bk50WFZ3eEtUM2pv?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-10T11:07:54Z",
+      "summary": "该条为资料图说明，画面包含“AI Artificial intelligence”字样、迷你机器人和美国国旗，属于新闻配图而非独立报道，未披露具体事件、企业或技术进展。其作用主要是为人工智能与美国政策、产业或监管相关话题提供视觉背景，信息量有限，读者需结合所配文章理解。",
+      "fetchDate": "2026-12-10"
+    },
+    {
       "id": "8544",
       "title": "Top AI Chip Companies Shaping the Future of Artificial Intelligence - Market.us",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPenFmd1RYU1BIR2NYcGJzWEZKTXFHMl9kYTdwY3FRM25UanhtUDJRMXU0M3FXLTBxMjVpNHN5NFJjclU3OEZoa3FwTENPQjIwdm85a2ZxVEs4elNBd0M0WXVPQWEtQkZFNkRzMnE0RjI3M3pBRG40N3NfM3pwYnBhUDhVR281dw?oc=5",
@@ -76960,5 +77068,5 @@
       "fetchDate": "2026-10-24"
     }
   ],
-  "total": 8551
+  "total": 8563
 }

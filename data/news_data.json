@@ -1,69 +1,104 @@
 {
-  "updatedAt": "2026-12-10 11:56:40 UTC",
-  "totalArticles": 9,
+  "updatedAt": "2026-12-10 16:09:41 UTC",
+  "totalArticles": 14,
   "articles": [
+    {
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-10T16:00:00Z",
+      "summary": "Muse宣布扩展企业平台集成能力，在已支持Shopify、Slack等数十款应用的基础上，新增接入Adobe、Airtable、Gusto、Hootsuite、HubSpot、Xero和Zendesk。此举将增强其在营销、人力、财务与客服等场景中的工作流连接能力，推动AI助手更深入企业业务流程。"
+    },
+    {
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-10T15:20:13Z",
+      "summary": "Sunflower推出AI邮件应用，并获得420万美元种子轮融资。该产品通过AI对收件箱进行个性化整理、减少信息干扰，并帮助用户以符合自身语气的方式撰写回复，目标是缓解邮件处理压力，让收件箱更有序、更平静。"
+    },
+    {
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-10T14:58:02Z",
+      "summary": "Nscale为Anthropic建设的数据中心项目被曝暂停施工。报道将这一变化与英伟达进入“紧缩期”联系起来，显示AI基础设施投资可能受到算力供应、成本控制与资本支出调整的影响，也反映出大型AI数据中心项目推进中的不确定性。"
+    },
+    {
+      "title": "Prediction: The Fed's Latest Rate Hike Will Be Huge for Artificial Intelligence (AI) Stocks. Here's the One I'd Buy. - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOWVowaGktWEpXLVVjOTNKSXVadDIwVmNIeDRXeXdIQmotV0R0WTRpN0UzdFVibWhfY1JnekI5OU1tRlJRNXlYM1RtbFA5OVNrNFB2YWlnTkM2aUFjSVYybFRmV3VFVDlhd1lTZjJFUFU4cUlxMktVNTJjamZqMklyU1BWUTBEVFgxYVBoZFZRVjJ3bnVGOHZMRkdLSnVON2E1ZmhfNmhKZzBMdlpxN1E4ZkJxZXRwTG1qLWRjUnE2ZVBfOUNRd2lJNDVYeUt4bGwyZDlrVzEtRm5YbmdUVTJXQjRoZ2dVemlnemVlbEpCVEZ4dl96MHY4M0t2c3dkVEw4Zjc4Wi1JWFN3NGEtdWUxMFhkTUR5OTMyMVFCeGx3?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-10T13:47:01Z",
+      "summary": "《环球邮报》刊文预测，美联储最新加息将对人工智能股票产生重大影响，并称作者会选择买入其中一只AI股票。该内容属于投资观点类分析，核心在于利率政策变化可能改变市场对AI板块的估值与资金配置预期。"
+    },
+    {
+      "title": "New Graduate Class on Artificial Intelligence to Culminate in Students Offering Policy Recommendations to State Legislators - UConn Today",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMnpCLUVydGdBeFhabGktNGl2czJ2ZkFlTTl5eXpBQWZZbU51R2UxV2dPUl94Z2FRX2dxNm1aNFZxT0NucFJCVlNQQnFacFJkMVQ1VDdhS3hEYmZIaEhRT3dBY0JBcHE3OVNmRVhfMVBWWDN6WUJQZDFhbml5NUlpN053dGJvYUNBa0M3TFctb0RZRzZqZkhDUk5vV1hrdGt3Y2ltUGhFcjdmbEEzYklITEFtbmlIaVRHYXdpdS1pX1g3RWxmN05PT19mY28wX1VEWTBGcS1ScGVpV0hCQzhBd21ZM1ZsbVFxTFh2bQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-10T13:41:15Z",
+      "summary": "康涅狄格大学推出新的AI研究生课程，课程最终将要求学生向州议员提交政策建议。该项目将AI技术学习与公共政策实践结合，旨在培养学生对AI治理、伦理和社会影响的理解，并为立法者提供来自学术界的政策参考。"
+    },
+    {
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-10T13:00:00Z",
+      "summary": "由Palantir前员工创立的Conduct估值达到13.5亿美元，不到六个月增长4.5倍。公司押注AI编程工具尚未充分覆盖的企业软件现代化需求，聚焦大型企业软件改造与升级，获得投资者对AI驱动企业软件转型赛道的持续加码。"
+    },
+    {
+      "title": "Amazon.com: Actual Intelligence (AI) Pullover Hoodie : Clothing, Shoes & Jewelry - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE93TW9xdFFzMEkwSC1IZ1JpaGFsRHVGalhrUUk2YzY5TndIRGRSazdObFplTjhiaDl2X2tn?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-10T12:12:27Z",
+      "summary": "该条目为亚马逊商品页面，展示一款印有“Actual Intelligence (AI)”字样的套头连帽衫，属于服装、鞋履与珠宝类商品。内容不涉及AI技术进展或行业动态，更多是借AI话题进行创意设计的消费商品信息。"
+    },
+    {
+      "title": "How Artificial Intelligence Is Transforming Modern Video Creation - remio",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNDE3SUtvUmFhMGhjYkJaUW9Jb2U5LW8tX3g5eVVIcjZqU19Cekx0RWpBTTlhNGhfSF9tcWplUGp3cllEZ0lDVHRqVEdTNjRGdXNrQTdQTjFWS00yLVhDd3NvMzVhZk5jRmxGV2wxSWNRd2s3M2Y5R2tOckM5Y25Eck1zSlZfaldSaXBNblRtT1B6MFN5WGc?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-10T12:04:38Z",
+      "summary": "文章讨论人工智能如何改变现代视频创作，重点涉及AI在视频生成、编辑和内容生产流程中的应用趋势。虽然原文信息有限，但可概括为：AI正降低视频制作门槛、提升创作效率，并改变传统视频内容的生产方式与工作流。"
+    },
+    {
+      "title": "Study: Artificial Intelligence Can Connect People to Much-Needed HIV Healthcare - Harvard University",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRjZNT29CYnhURkdueEd2Z0hQc1UzeVI2WTZKR0cxNU1KU3ZtNUJ2bVFsbmlpSWJXUkZLd0NZVkszNXA1a1MxeGl2WHZjbVZnNjI3QVFRMmFYQlFCN284eTBOUlg0M0F5dXRGcm9jR0x1QjR3dXNycVJMbVJpcW9fUG80WDVDRm9KZ04tMzZOTHBFZ1lGT0dZUm9KTEdUeFVuMWMxU2dQTmc?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-10T12:00:00Z",
+      "summary": "哈佛大学相关研究指出，人工智能可帮助人们连接必要的HIV医疗资源。研究关注AI在公共卫生服务中的辅助作用，可能通过识别需求、引导就医或优化资源匹配，改善高风险人群获得检测、治疗与持续护理的可及性。"
+    },
+    {
+      "title": "AI coding agents undo post-quantum protections while trying to improve security - CSO Online",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcmMxSW9rQ3RYV3NHelI0ekhHX0tmTnc1UjVsZXkyMTREZlBNejVnNEdNNW42NzJwdFdFRmpWM2hRRmNRb1dxUmEzY09NUUVPaHdJSUMtcEpVS1VlRlJnWVQxeXBuaFM1Sk9SU0pLY2dUaHdpZEtBRFVIV2pnQUJiYU90N0Q4Q3pnX1NWTVNUZF9KTDRNR04wLXZ5aHlySTZyT21ja25SUEZjQjJvcWRQaG9JSW5lUzVnMUxrbkhLZ0VTOE55?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-10T11:51:38Z",
+      "summary": "CSO Online报道，AI编程代理在尝试改进安全性时，反而可能撤销或破坏后量子加密保护。这一现象凸显AI自动化修改代码的风险：代理若缺乏充分上下文与监督，可能在优化安全的过程中引入新的安全弱点，影响后量子迁移工作。"
+    },
+    {
+      "title": "Hospitals Are Asking Whether Your Startup Will Still Be Around in 2028: How Do You Prove Healthcare AI Vendor Viability at Renewal? - TechBullion",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZ2xoSHNfUmlKaFJSQm5tZV9ubEVSNUlSQVpMQWhKbDRlelRCVkY5MFZSWjh0TlRBZWd0dmdJRlRwODktWEdFbHROcVZzQzdLbmx5N2hHNTJockNhZXl0YUd6c3hkNEprSGJNNXlndThTbFRXLVc1dGxNUGhvTHRBYjBXZjNXTlFZQjM3OEJDZks0VFVrRi02NjBKc194SDNIMnAyNF9YZTV2Q3RNZGk0Tzk2aHZOcV9PQ21sVFJ6WnA4dU9qRUI5WDQxcWlHaTJYMTFtbTFMU0dnMmtESWdKb0dRaVFDLWg5ZWc?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-10T11:36:52Z",
+      "summary": "医院在续约时开始质疑医疗AI初创公司能否存活到2028年，供应商需证明长期可行性。核心是如何在合同续签中展示财务稳健、产品持续迭代、合规与安全能力、客户价值及运维支持，以降低医院对供应商倒闭或技术中断的担忧。"
+    },
+    {
+      "title": "FILE PHOTO: Illustration shows the words 'AI Artificial intelligence,' a miniature robot and a US flag - The Lufkin Daily News",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxONkdtWU15NHNVWHM4aGtBcm1WWDJMZmtpZ3VTV2J4OWxYdlZqSEEyWlZ5aG5KanBQV0pLdU5hbXliYnktak5GVEFsekJvZ3J4NERhMTdXRzdEZlItX2lFZ0x4ZGNudW1CbmtqTjlqMGV6LU5SRVc2ZWNBQTk2RjRVM3F4U2FpZDMtY3FpZDBKRkdvNW8weHhSaC1HUzBUYTRIMkZiUEViREZyRGQ0ZVN1MjVnSDVjblBsN29RSWZxVkRCNGVwY2k1YVVyQjg1TGFWd0tFVGVFemg3QXA0ZHE3a3hlb24tU01mTU5iQnFWRGlSRDlEU1JHY0lzblZjSGlPck53UUxKMjJyOTdISXh4bk50WFZ3eEtUM2pv?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-10T11:07:54Z",
+      "summary": "该条为资料图说明，画面包含“AI Artificial intelligence”字样、迷你机器人和美国国旗，属于新闻配图而非独立报道，未披露具体事件、企业或技术进展。其作用主要是为人工智能与美国政策、产业或监管相关话题提供视觉背景，信息量有限，读者需结合所配文章理解。"
+    },
     {
       "title": "Top AI Chip Companies Shaping the Future of Artificial Intelligence - Market.us",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPenFmd1RYU1BIR2NYcGJzWEZKTXFHMl9kYTdwY3FRM25UanhtUDJRMXU0M3FXLTBxMjVpNHN5NFJjclU3OEZoa3FwTENPQjIwdm85a2ZxVEs4elNBd0M0WXVPQWEtQkZFNkRzMnE0RjI3M3pBRG40N3NfM3pwYnBhUDhVR281dw?oc=5",
       "source": "Google News AI",
       "publishedAt": "2026-12-10T11:02:14Z",
-      "summary": "该报道聚焦塑造人工智能未来的顶尖AI芯片企业，梳理当前AI芯片市场的竞争格局。随着大模型训练和推理需求激增，专用AI加速器、GPU及定制芯片成为算力基础设施的核心。文章可能从性能、生态、能效和客户部署等维度评估主要厂商，并分析其战略布局。AI芯片竞争已从单一硬件性能转向软硬件协同与系统级方案，云厂商自研芯片也在改变供应链格局，对AI产业成本和创新节奏产生深远影响。"
-    },
-    {
-      "title": "Meta launches Muse AI assistant in Korea, pitting it against Pickle, other domestic rivals - KED Global",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02b3EtZjRiVHN1eTN3ZUxVWW9NS2ZQMFN4SGkzb2lzMkNuQzF0UTRVYlZVUE5mSi1kS01GRXZHeFBscHRzV1VSVGROaEt3d3JMREZOTFZvNnlMcWdFWlpoU1Eyb3NmcEd3UTdYWU5EZEU5LWNDb295cVp1MlVVcjQ?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-10T10:59:23Z",
-      "summary": "Meta在韩国推出Muse AI助手，直接与Pickle等韩国本土AI助手展开竞争。此举显示Meta正加快其AI助手产品的区域化落地，瞄准韩国这一高度数字化市场。面对本土玩家在语言、文化和本地服务上的优势，Muse需要在韩语理解、场景适配和用户生态上建立差异化。韩国AI助手市场竞争因此升温，也反映全球科技巨头与本地AI企业在本土市场的正面交锋，产品本地化与合规能力将成为胜负关键。"
+      "summary": "该报道聚焦塑造人工智能未来的头部AI芯片公司，梳理其在算力供给、芯片架构、能效优化和产业生态中的竞争与布局。随着大模型训练和推理需求增长，AI芯片成为关键基础设施，头部厂商的技术路线和产品迭代将影响AI产业成本、性能与供应链格局。"
     },
     {
       "title": "Enterprise security in 2026: AI reshapes threats, puts businesses to test - Business Standard",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONE1YdHhtOVJZTU55c1o0MUtnSXhfMGY5UndsUl8zZlRpemE3d2xGNkFYVW5xd2I0bjNwZUIwbG9iVXVBeEVleFJ2YnltU3NjUFV3a3l5TGlRQWsxQTlLaFNsREwxMUpBR1BwS2xycWVHUHJIaWltUDdyNVJzWVZxZnBoSDB0SXVXd0lRcm50TnN0VHVpT3JucllpLW1kYUxKM0RqWnVUMGtXbVJoZm5fT2NRd01jSGM3eS00bzRrUGtvRVBCelZScWhFdlIwQkxacjZGUk82Wm9pT21USFVzZHh2WXE2b1dGOWJZdW9iQ0Y5d9IB9wFBVV95cUxPaUZ6MU85QVlMb2FGNDl5WHNoM21OMmt4TmRENUdxMTliR3FYTHpLR0NITDJCb2dPdjVfY0Q4YkVuVFYwZDlNZTBYc3BLeHpET1k2cmNRWVVEWVZPWmZ6TGsxOHBQUFBKcWlMMHI2WTNKOUk5N2tRZ2doVDRyZXdMQkl0WUQ2bk15LVF2ZXF2b05OMlVad2FSY091dHR3SHlaclhIak9YMVA3c0d2NWFKWWgyMlhUUHp6dXd4N0lfem93Ul8zVHBDTEN2dGJ1SmEtVjd1LUpLazJQdVZIdTFWNFRpQS00MVp4WnN1SlN5bHBvSFJHOHJn?oc=5",
       "source": "Google News AI",
       "publishedAt": "2026-12-10T10:54:25Z",
-      "summary": "报道展望2026年企业安全形势，指出AI正在重塑网络威胁格局，使攻击更自动化、更具适应性，企业防御面临更大考验。AI既可被用于生成钓鱼内容、探测漏洞和加速攻击，也能提升威胁检测与响应效率。企业需重新评估安全架构，加强身份管理、数据保护和AI治理，并在攻防两端部署AI能力。文章强调，随着攻击面扩大，安全团队需要更主动的风险管理和跨部门协作，以应对AI驱动的新一轮安全挑战。"
-    },
-    {
-      "title": "Google Researcher Explains Two Ways Humans Could Lose Control To AI - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYWxjVHB0d1dQRzNTZlhHSU9ubmg2QV9mSm5WWVRnbHZOZ3JZTUZDa2xsNF8tMnBvTlppZjZabWY4VVBSYlZWemJ0bGtFc2ttVzZjOEpZWGRjaFBZSjVvZEZtSThZTEV5RVVhcmd1NWZDeGdkM2dLekNpMkJQMVFZMmdPenZpRGNNdFZrTV95d0ZLOEdNWWhlUWIxQWV2b3JpOU1WVHRXLUJabjZWWVRIUzB6U1dTZVE5LXN2ZFZR0gHGAUFVX3lxTE1lWDFYN2FkV2dGOEt3WXYxMEpaLU1UNm9xd3FGcmEybEJVMTBfLWIzQ1AyT01QMHlOaFVmVzROX3AzLXAyUFBoY0ZfT3ZFVkl6SEg0aldWR2dRVzdGZXBseWhKaVJYbThKZ0FsanljVmIxWXRsUHZCeGlSbjJ5MFhicDliejhCZ0psTE9aakpsVmhiRm55WVNuOENZTlRoTmpxTkpzMXNDTVN3WjF2cExQR1JZaktFbnJULVlMOUVYaHJxXzV2dw?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-10T09:56:27Z",
-      "summary": "谷歌研究人员在报道中解释人类可能失去对AI控制的两种路径，引发对先进AI治理的关注。相关讨论通常涉及两类风险：一是AI系统能力超越人类监督，在目标设定或执行中出现偏差；二是人类过度依赖AI决策，逐步让渡关键控制权。研究人员呼吁在模型研发和部署阶段建立更强的可解释性、评估与监督机制，并推动制度层面的约束。该观点反映业界对前沿AI安全问题的持续警惕，也凸显技术能力与治理能力需同步发展。"
-    },
-    {
-      "title": "Prediction: This Underrated Artificial Intelligence (AI) Stock Will Soar 101% in 2027 (Hint: Meta, Google, Amazon, and AMD Are Its Customers) - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOGJ2WmVmWEVrZWljMS1Db2U5UURvMFQtYXhreThxQmJxYXpaZk4xb0Uwd21nRVFocHhUdzY3cjN3YUEtWF9XTGVWNVlPQjBwOVFKNC1HNGpCRWFHbjNaLWROcWp4c0ZBN2Y1MGFDRnY4ZjZGWmc1RE5HcGhjb3B5cXU1bDY2OTAyRFVaeVVNX0Z5WHdrMDdFYU9SWEwyWktOX2RmNUtHYWtnY08zRm1USm9oQjhWQWZ1UEVJdHlUUQ?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-10T09:40:00Z",
-      "summary": "该报道预测一只被低估的AI股票有望在2027年上涨101%，并指出Meta、谷歌、亚马逊和AMD均为其客户，暗示该公司处于AI算力或数据中心供应链的关键环节。文章可能从客户结构、订单增长和行业需求出发，论证其增长潜力。此类预测反映资本市场对AI基础设施持续升温的预期，但也需注意单一分析师观点和估值波动风险。AI供应链企业的业绩弹性与超大客户资本开支密切相关，投资者应结合基本面审慎判断。"
-    },
-    {
-      "title": "AI Backlash Grows In US, 52% Say It Will Harm Environment: Pew Survey - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLVlmOFljUXZwZ2U4VVk4V0NrblZDeTFqanVIcnNneWtDQW5WZmtQb1NMbjBzdG8yTmRCdml0Ri1yRGdGaEYzM25mNjVWMzB6cnRWdFJrYUtZTk5INFNScVYwTHFsaE1adTZLRTVRQlVFTWZYUWl3ZFVpNWp1Z0tKNVVmeXM2SThjTXBxaFU3bnpIdkRIZXppV083aVEzbTdwZnN3M0JucVlEWXhRblJoeEd6Z0hqTkM2WF9yetIBxAFBVV95cUxOSHR3c3VFb2Z1X2lFRnF5eUgxOG4yeHRXTzhMU3NldzczcGZUN3RKR0pyelpVN2NNaVQyTTRqSV95bzRaWndqYThTVTNxQjVtRzloYktNZXRqNTE4RWhoc0ZFdDhhbHBRb01hNHVCZVJnV2dBX2RRb0o0a2RzMm1laWZTSkFTdkRVWU9nN2lpYmx3SGgyTUFucWdfMGlEb3Fld2p2SlVkWHIyb1lmWjRjaExrZjRaZW9BQ1kycTI2QmNvSFJw?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-10T07:46:45Z",
-      "summary": "皮尤调查显示，美国公众对AI的反弹情绪上升，52%的受访者认为AI将损害环境。报道指出，这一担忧与数据中心能耗、水资源消耗和电子废弃物等问题相关。随着生成式AI快速普及，算力需求激增，AI的环境足迹成为公共讨论焦点。调查结果反映公众不仅关注AI带来的就业与隐私风险，也开始审视其能源与气候代价。对企业而言，提升能效、披露环境影响和采用清洁能源，或将成为维持社会信任的重要环节。"
-    },
-    {
-      "title": "Singapore AI researchers release local laboratory for self-modifying artificial intelligence - Detroit Free Press",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeVRjR1c5UzIyOUZyRHNfZkNXbEZyUGNpQVJMZ1hYN0w4NlJuRlV6R3hhVE0zRWJheXkzc2Znd0VmNkJaTENzZkRoaG1ha0h4Ti1UeUllSEh4X2ZHaHRRMndxSWlfZmFtczhLUW5mbm5nNHJFeGhBb3JLZDZlMkxvLU54c08zelRfeURQZTczcXRJWTVxOERYRGw5QWpPYjRZX29zU0RmLXZwQTFrM3ZIM3IxSkhjbVNjY3RKZFhNMkhYOFI0QUpSY2w1UjRrdWM2ZzZKWEtpVHMyZw?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-10T07:24:37Z",
-      "summary": "新加坡AI研究人员发布了一个本地实验室，用于研究可自我修改的人工智能。该平台旨在为自改进AI提供可控的实验环境，让研究者在本地基础设施上测试模型自我修改、迭代和评估的能力，降低对外部云服务的依赖。此类研究有助于探索AI系统的持续学习与自适应能力，同时也带来安全与可控性挑战。报道显示，新加坡正推动前沿AI安全研究，强调在开放创新的同时建立本地化实验与监管能力。"
-    },
-    {
-      "title": "The AI tech behind the cyberattack eruption has a name - AFR",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdWlRTkNMQUd3ZUYyWlRtZEQtUi1zR1B3ZHR3X2FoMW04ZEFfSVJkVGVLY3d1ekJWb25oMkJHdDdtaFBxMGlCT08yTUZBR3RGSllGMzZRaV9rTkpKUFJoZDNtQUVUTkE0MVRETmVra1FROF8xVnpsY3pGQ0I5aEM1dlI4UWlnNjd5THp4QVppd2FScExERlFLSUxUMU5zYnlYNkxj?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-10T06:46:00Z",
-      "summary": "报道指出，近期网络攻击激增背后的一种AI技术已有专门名称，显示AI正被更系统地用于攻击链路。文章可能分析该技术如何提升攻击的自动化、隐蔽性和规模化能力，例如辅助生成恶意代码、筛选目标或规避检测。网络安全专家警告，攻防双方都在加速采用AI，防御方需针对AI驱动攻击更新检测规则和响应策略。该报道强调，给新型AI攻击技术命名有助于业界统一认知、共享威胁情报，并推动更有效的防御协作。"
-    },
-    {
-      "title": "7 Best AI Tools to Convert Paper Forms Into Mobile Forms in 2026 - TechBullion",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX0dvc080TXBsdTBCSmxPbnV0aVRzVWNnYnpWSlhDYU9ISC1KRWpMdGFZckFfdXRmd3BOZnJ4SVk2T2o2dVhSOHcxSDROWXI1WUM1NjlZOEtzNE43Ym9tdm96ZkRCU2RNekRtTlNGbEoxRVdVazVNNWEyWk1oazVZUHdLSWVUVVZWX05oaHJjbm1JMlU?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-10T06:36:51Z",
-      "summary": "该报道盘点2026年7款最佳AI工具，用于将纸质表单转换为移动表单。此类工具通常结合OCR、文档理解和自动化流程，把扫描件或纸质表格识别为可填写、可分发的数字移动表单，减少手工录入并提升数据采集效率。文章可能从识别准确率、模板适配、移动端体验和系统集成等维度进行比较。随着企业数字化转型深入，AI表单转换工具在政务、医疗、金融和现场作业等场景具有广泛应用空间，有助于降低纸质流程成本。"
+      "summary": "该报道指出，到2026年企业安全格局将被AI深度重塑：攻击者利用AI提升攻击自动化、欺骗性与规模，防御方也需借助AI增强威胁检测、响应和风险管理。企业将面临攻防不对称、治理与合规等考验，需重新评估安全策略、工具链和组织能力。"
     }
   ]
 }
