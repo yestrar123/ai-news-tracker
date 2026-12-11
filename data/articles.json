@@ -1,6 +1,87 @@
 {
   "articles": [
     {
+      "id": "8565",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-11T00:55:42Z",
+      "summary": "英伟达股价已几乎回吐黄仁勋公开亮相带来的全部涨幅。黄仁勋11月23日受到英雄般欢迎后，市场情绪一度推高股价，但不到三周相关涨幅基本抹平。这显示事件性催化难以支撑持续上涨，投资者对AI芯片龙头的高估值、出口管制与短期增长前景更趋谨慎。",
+      "fetchDate": "2026-12-11"
+    },
+    {
+      "id": "8566",
+      "title": "Carney says AI poses existential risk that must be managed - Yahoo News Canada",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tVmk1bnBsckY3RTl3SnpINUYtQU9tdjFtWkN4NDBLXzlpcUlzamgyRlJ4YmFabm03U08wendDVEpLMW9oUkl2YjVWcmxqNW1UclJ6NnZmRGhZN29lUGRzSkl5enExbVFybE5FeVdhQUFWeDduWEg4YzlGVHh0QQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-10T22:20:30Z",
+      "summary": "卡尼指出，人工智能可能构成生存性风险，必须纳入有效管理。该表态将AI治理提升至经济安全和社会稳定层面，强调不能只追求创新与效率，还需建立跨机构的风险识别、监管协调和应急机制，以降低技术失控带来的不可逆冲击。",
+      "fetchDate": "2026-12-11"
+    },
+    {
+      "id": "8567",
+      "title": "New York Department of Financial Services Issues Request for Information on Consumer-Facing Agentic AI - Inside Global Tech",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcm5MZi1ySUZUby1oRmhNOFN6aHMwNlo5RXpadmVvTWdBVDNmRGVUVmtrZkwtSENHYjdncmt6YzRhZjNiNXhZVUpudkN2MzVIX0tjVFBXZjJyQXRoYktnUy1YT3JaM3NjazlrTlFuT3pUWUxwTm1kRVB6RklzVEJqZXhTYmk4MmQ1NXVsUkxWekZFQzdvMUlpVzlhTUl1ek85X3F1ZFUybXk1SzRfRkZWb2syWnEwdWllNWZZX0docXhkN0tTTU84NkJHZEdXaUdWcHI2MzNzZ3JhcWt3R2gyVg?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-10T22:07:53Z",
+      "summary": "纽约州金融服务局就面向消费者的代理式AI发布信息征询，旨在了解金融机构使用可自主执行任务的AI代理时面临的风险与治理实践。此举可能为后续监管提供依据，重点关注消费者保护、透明度、问责机制以及模型行为的可控性。",
+      "fetchDate": "2026-12-11"
+    },
+    {
+      "id": "8568",
+      "title": "Lying eyes: Real versus fake in era of AI - Brantford Expositor",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRTI4ZjFEYUx2WFNfVHh5bnNYb0V1aUJCNnBLNW9mT2FOZGVjTEhuLVJSZU1EU2dYUGFyVmRQYnM3RlM1d0pPcGQxQ0lsREZHRU9VVDN4cUtieUlhN0FDLUR1ajZzUTRDZTlHY3o1aGNPenp1RVlFZTU0dnJsQVFhUnNkWkUzaFk?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-10T22:01:20Z",
+      "summary": "文章讨论AI时代真实与虚假内容的辨别难题：生成式AI使图像、视频和文本更易伪造，公众仅凭肉眼更难判断真伪。应对需要结合数字水印、内容溯源、平台审核与媒体素养教育，形成技术、制度和用户层面的多重防线。",
+      "fetchDate": "2026-12-11"
+    },
+    {
+      "id": "8569",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-10T21:20:03Z",
+      "summary": "英伟达CEO黄仁勋提出防止芯片流向他处的方案，并本月第三次赴美国国会作证。相关举措预计围绕出口合规、客户审查和供应链追踪展开，以回应监管机构对高端AI芯片可能被转运或规避出口管制的担忧，并修复市场与政策信任。",
+      "fetchDate": "2026-12-11"
+    },
+    {
+      "id": "8570",
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-10T21:14:59Z",
+      "summary": "谷歌工程师Jeff Klingner在任职14年后公开辞职，理由包括公司背离不开发AI武器的立场，以及AI开发节奏过于鲁莽。该事件凸显科技公司内部对AI伦理、军事应用和安全治理的分歧，也加大外界对AI开发透明度、责任机制与员工异议渠道的关注。",
+      "fetchDate": "2026-12-11"
+    },
+    {
+      "id": "8571",
+      "title": "Artificial Intelligence In Fintech: US Legal And Regulatory Perspectives - JD Supra",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVnYyb3paeDNlcjF2ZDkzdFRrZjV0clNrRU1ZelAyMm5EZ3RrUUp6amhhYTczZTRxMzhoMG1pMnlxYkFHNmw1VHAwLUZpc1JDWFlyT0R1Wk80Zmk2c3FSaTlUNlQ0YXVuUjRyNkhTTGdOeEN5WVhUbDNES2JUVkF2cnNJVURaSEk?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-10T21:08:47Z",
+      "summary": "文章从美国法律与监管视角梳理AI在金融科技中的应用，涉及数据隐私、算法歧视、消费者保护、模型治理与合规问责等议题。随着AI渗透信贷、支付和风控，金融机构需建立可解释、可审计的治理框架，以应对多头监管和日益严格的合规要求。",
+      "fetchDate": "2026-12-11"
+    },
+    {
+      "id": "8572",
+      "title": "AI strategy: 3 steps to build proprietary intelligence rivals can’t rent - CIO",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORk1DVzVFM2xyR3oweGpDQ0NqbEZwNDJHTlRjbm1CV3ZDYThhdFZ0UEtFaWhjN0R6Vkl1Yl9BQ3pVTjNJTjl6RGxoODlVS1hGMW9LblZjb3BaTTMxZERQTDh1RTRtSDI2bVlUaFd4bTFUcHpIclBlVkJWN08tUGMxRjc4VHBiTEsyY29Xdmk3Z3AwdE1iaUZvUl9LUXktbWpYRUZ2ODhmSkhNZkNVVUVXRg?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-10T20:21:53Z",
+      "summary": "文章提出企业构建专有智能的三步策略，核心是避免仅依赖可租用的外部模型，通过积累独特数据、嵌入业务流程和持续反馈形成竞争壁垒。该路径强调数据资产、领域知识与组织学习相结合，让AI能力沉淀为难以被竞争对手复制或租用的内部资产。",
+      "fetchDate": "2026-12-11"
+    },
+    {
+      "id": "8573",
+      "title": "Anthropic’s Amodei named Time’s Person of the Year for 2026 amid AI uncertainty - Baltimore Sun",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaDJqaDVRcGtUWEZycUc3SkQ3LWdWMExpTlNDVXBVaFltSWlBTGJlRDlDbk8tMFBPTU15NVdQZ1JydXZ3U3p2dzR5dzZsaDllb0taWUR5YVZvVExnQTRQUHBwck1fV3cyQzFQM2F2SFdKZE5lcUo3aXVHd2Vsd3FDTFRlSkFiS3hnNlg3cGRJSVVvcUIxbTBxNW5aby1WYTNtaXpma2VUMXk4MEk1c21qdTZlb3RhZnBnckE?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-10T19:29:53Z",
+      "summary": "Anthropic的Dario Amodei获评《时代》2026年度人物，背景是AI快速演进带来的不确定性。这一选择反映外界对AI安全、治理和行业领导力的关注，也凸显头部AI实验室创始人在技术方向、公共政策与伦理讨论中的影响力；其获奖也被视为对AI安全路线和负责任创新理念的某种认可。",
+      "fetchDate": "2026-12-11"
+    },
+    {
       "id": "8553",
       "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
       "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
@@ -77068,5 +77149,5 @@
       "fetchDate": "2026-10-24"
     }
   ],
-  "total": 8563
+  "total": 8572
 }

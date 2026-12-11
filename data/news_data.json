@@ -1,104 +1,69 @@
 {
-  "updatedAt": "2026-12-10 16:09:41 UTC",
-  "totalArticles": 14,
+  "updatedAt": "2026-12-11 01:28:00 UTC",
+  "totalArticles": 9,
   "articles": [
     {
-      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
       "source": "TechCrunch AI",
-      "publishedAt": "2026-12-10T16:00:00Z",
-      "summary": "Muse宣布扩展企业平台集成能力，在已支持Shopify、Slack等数十款应用的基础上，新增接入Adobe、Airtable、Gusto、Hootsuite、HubSpot、Xero和Zendesk。此举将增强其在营销、人力、财务与客服等场景中的工作流连接能力，推动AI助手更深入企业业务流程。"
+      "publishedAt": "2026-12-11T00:55:42Z",
+      "summary": "英伟达股价已几乎回吐黄仁勋公开亮相带来的全部涨幅。黄仁勋11月23日受到英雄般欢迎后，市场情绪一度推高股价，但不到三周相关涨幅基本抹平。这显示事件性催化难以支撑持续上涨，投资者对AI芯片龙头的高估值、出口管制与短期增长前景更趋谨慎。"
     },
     {
-      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "title": "Carney says AI poses existential risk that must be managed - Yahoo News Canada",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tVmk1bnBsckY3RTl3SnpINUYtQU9tdjFtWkN4NDBLXzlpcUlzamgyRlJ4YmFabm03U08wendDVEpLMW9oUkl2YjVWcmxqNW1UclJ6NnZmRGhZN29lUGRzSkl5enExbVFybE5FeVdhQUFWeDduWEg4YzlGVHh0QQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-10T22:20:30Z",
+      "summary": "卡尼指出，人工智能可能构成生存性风险，必须纳入有效管理。该表态将AI治理提升至经济安全和社会稳定层面，强调不能只追求创新与效率，还需建立跨机构的风险识别、监管协调和应急机制，以降低技术失控带来的不可逆冲击。"
+    },
+    {
+      "title": "New York Department of Financial Services Issues Request for Information on Consumer-Facing Agentic AI - Inside Global Tech",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcm5MZi1ySUZUby1oRmhNOFN6aHMwNlo5RXpadmVvTWdBVDNmRGVUVmtrZkwtSENHYjdncmt6YzRhZjNiNXhZVUpudkN2MzVIX0tjVFBXZjJyQXRoYktnUy1YT3JaM3NjazlrTlFuT3pUWUxwTm1kRVB6RklzVEJqZXhTYmk4MmQ1NXVsUkxWekZFQzdvMUlpVzlhTUl1ek85X3F1ZFUybXk1SzRfRkZWb2syWnEwdWllNWZZX0docXhkN0tTTU84NkJHZEdXaUdWcHI2MzNzZ3JhcWt3R2gyVg?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-10T22:07:53Z",
+      "summary": "纽约州金融服务局就面向消费者的代理式AI发布信息征询，旨在了解金融机构使用可自主执行任务的AI代理时面临的风险与治理实践。此举可能为后续监管提供依据，重点关注消费者保护、透明度、问责机制以及模型行为的可控性。"
+    },
+    {
+      "title": "Lying eyes: Real versus fake in era of AI - Brantford Expositor",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRTI4ZjFEYUx2WFNfVHh5bnNYb0V1aUJCNnBLNW9mT2FOZGVjTEhuLVJSZU1EU2dYUGFyVmRQYnM3RlM1d0pPcGQxQ0lsREZHRU9VVDN4cUtieUlhN0FDLUR1ajZzUTRDZTlHY3o1aGNPenp1RVlFZTU0dnJsQVFhUnNkWkUzaFk?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-10T22:01:20Z",
+      "summary": "文章讨论AI时代真实与虚假内容的辨别难题：生成式AI使图像、视频和文本更易伪造，公众仅凭肉眼更难判断真伪。应对需要结合数字水印、内容溯源、平台审核与媒体素养教育，形成技术、制度和用户层面的多重防线。"
+    },
+    {
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
       "source": "TechCrunch AI",
-      "publishedAt": "2026-12-10T15:20:13Z",
-      "summary": "Sunflower推出AI邮件应用，并获得420万美元种子轮融资。该产品通过AI对收件箱进行个性化整理、减少信息干扰，并帮助用户以符合自身语气的方式撰写回复，目标是缓解邮件处理压力，让收件箱更有序、更平静。"
+      "publishedAt": "2026-12-10T21:20:03Z",
+      "summary": "英伟达CEO黄仁勋提出防止芯片流向他处的方案，并本月第三次赴美国国会作证。相关举措预计围绕出口合规、客户审查和供应链追踪展开，以回应监管机构对高端AI芯片可能被转运或规避出口管制的担忧，并修复市场与政策信任。"
     },
     {
-      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
       "source": "TechCrunch AI",
-      "publishedAt": "2026-12-10T14:58:02Z",
-      "summary": "Nscale为Anthropic建设的数据中心项目被曝暂停施工。报道将这一变化与英伟达进入“紧缩期”联系起来，显示AI基础设施投资可能受到算力供应、成本控制与资本支出调整的影响，也反映出大型AI数据中心项目推进中的不确定性。"
+      "publishedAt": "2026-12-10T21:14:59Z",
+      "summary": "谷歌工程师Jeff Klingner在任职14年后公开辞职，理由包括公司背离不开发AI武器的立场，以及AI开发节奏过于鲁莽。该事件凸显科技公司内部对AI伦理、军事应用和安全治理的分歧，也加大外界对AI开发透明度、责任机制与员工异议渠道的关注。"
     },
     {
-      "title": "Prediction: The Fed's Latest Rate Hike Will Be Huge for Artificial Intelligence (AI) Stocks. Here's the One I'd Buy. - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOWVowaGktWEpXLVVjOTNKSXVadDIwVmNIeDRXeXdIQmotV0R0WTRpN0UzdFVibWhfY1JnekI5OU1tRlJRNXlYM1RtbFA5OVNrNFB2YWlnTkM2aUFjSVYybFRmV3VFVDlhd1lTZjJFUFU4cUlxMktVNTJjamZqMklyU1BWUTBEVFgxYVBoZFZRVjJ3bnVGOHZMRkdLSnVON2E1ZmhfNmhKZzBMdlpxN1E4ZkJxZXRwTG1qLWRjUnE2ZVBfOUNRd2lJNDVYeUt4bGwyZDlrVzEtRm5YbmdUVTJXQjRoZ2dVemlnemVlbEpCVEZ4dl96MHY4M0t2c3dkVEw4Zjc4Wi1JWFN3NGEtdWUxMFhkTUR5OTMyMVFCeGx3?oc=5",
+      "title": "Artificial Intelligence In Fintech: US Legal And Regulatory Perspectives - JD Supra",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVnYyb3paeDNlcjF2ZDkzdFRrZjV0clNrRU1ZelAyMm5EZ3RrUUp6amhhYTczZTRxMzhoMG1pMnlxYkFHNmw1VHAwLUZpc1JDWFlyT0R1Wk80Zmk2c3FSaTlUNlQ0YXVuUjRyNkhTTGdOeEN5WVhUbDNES2JUVkF2cnNJVURaSEk?oc=5",
       "source": "Google News AI",
-      "publishedAt": "2026-12-10T13:47:01Z",
-      "summary": "《环球邮报》刊文预测，美联储最新加息将对人工智能股票产生重大影响，并称作者会选择买入其中一只AI股票。该内容属于投资观点类分析，核心在于利率政策变化可能改变市场对AI板块的估值与资金配置预期。"
+      "publishedAt": "2026-12-10T21:08:47Z",
+      "summary": "文章从美国法律与监管视角梳理AI在金融科技中的应用，涉及数据隐私、算法歧视、消费者保护、模型治理与合规问责等议题。随着AI渗透信贷、支付和风控，金融机构需建立可解释、可审计的治理框架，以应对多头监管和日益严格的合规要求。"
     },
     {
-      "title": "New Graduate Class on Artificial Intelligence to Culminate in Students Offering Policy Recommendations to State Legislators - UConn Today",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMnpCLUVydGdBeFhabGktNGl2czJ2ZkFlTTl5eXpBQWZZbU51R2UxV2dPUl94Z2FRX2dxNm1aNFZxT0NucFJCVlNQQnFacFJkMVQ1VDdhS3hEYmZIaEhRT3dBY0JBcHE3OVNmRVhfMVBWWDN6WUJQZDFhbml5NUlpN053dGJvYUNBa0M3TFctb0RZRzZqZkhDUk5vV1hrdGt3Y2ltUGhFcjdmbEEzYklITEFtbmlIaVRHYXdpdS1pX1g3RWxmN05PT19mY28wX1VEWTBGcS1ScGVpV0hCQzhBd21ZM1ZsbVFxTFh2bQ?oc=5",
+      "title": "AI strategy: 3 steps to build proprietary intelligence rivals can’t rent - CIO",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORk1DVzVFM2xyR3oweGpDQ0NqbEZwNDJHTlRjbm1CV3ZDYThhdFZ0UEtFaWhjN0R6Vkl1Yl9BQ3pVTjNJTjl6RGxoODlVS1hGMW9LblZjb3BaTTMxZERQTDh1RTRtSDI2bVlUaFd4bTFUcHpIclBlVkJWN08tUGMxRjc4VHBiTEsyY29Xdmk3Z3AwdE1iaUZvUl9LUXktbWpYRUZ2ODhmSkhNZkNVVUVXRg?oc=5",
       "source": "Google News AI",
-      "publishedAt": "2026-12-10T13:41:15Z",
-      "summary": "康涅狄格大学推出新的AI研究生课程，课程最终将要求学生向州议员提交政策建议。该项目将AI技术学习与公共政策实践结合，旨在培养学生对AI治理、伦理和社会影响的理解，并为立法者提供来自学术界的政策参考。"
+      "publishedAt": "2026-12-10T20:21:53Z",
+      "summary": "文章提出企业构建专有智能的三步策略，核心是避免仅依赖可租用的外部模型，通过积累独特数据、嵌入业务流程和持续反馈形成竞争壁垒。该路径强调数据资产、领域知识与组织学习相结合，让AI能力沉淀为难以被竞争对手复制或租用的内部资产。"
     },
     {
-      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-10T13:00:00Z",
-      "summary": "由Palantir前员工创立的Conduct估值达到13.5亿美元，不到六个月增长4.5倍。公司押注AI编程工具尚未充分覆盖的企业软件现代化需求，聚焦大型企业软件改造与升级，获得投资者对AI驱动企业软件转型赛道的持续加码。"
-    },
-    {
-      "title": "Amazon.com: Actual Intelligence (AI) Pullover Hoodie : Clothing, Shoes & Jewelry - Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE93TW9xdFFzMEkwSC1IZ1JpaGFsRHVGalhrUUk2YzY5TndIRGRSazdObFplTjhiaDl2X2tn?oc=5",
+      "title": "Anthropic’s Amodei named Time’s Person of the Year for 2026 amid AI uncertainty - Baltimore Sun",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaDJqaDVRcGtUWEZycUc3SkQ3LWdWMExpTlNDVXBVaFltSWlBTGJlRDlDbk8tMFBPTU15NVdQZ1JydXZ3U3p2dzR5dzZsaDllb0taWUR5YVZvVExnQTRQUHBwck1fV3cyQzFQM2F2SFdKZE5lcUo3aXVHd2Vsd3FDTFRlSkFiS3hnNlg3cGRJSVVvcUIxbTBxNW5aby1WYTNtaXpma2VUMXk4MEk1c21qdTZlb3RhZnBnckE?oc=5",
       "source": "Google News AI",
-      "publishedAt": "2026-12-10T12:12:27Z",
-      "summary": "该条目为亚马逊商品页面，展示一款印有“Actual Intelligence (AI)”字样的套头连帽衫，属于服装、鞋履与珠宝类商品。内容不涉及AI技术进展或行业动态，更多是借AI话题进行创意设计的消费商品信息。"
-    },
-    {
-      "title": "How Artificial Intelligence Is Transforming Modern Video Creation - remio",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNDE3SUtvUmFhMGhjYkJaUW9Jb2U5LW8tX3g5eVVIcjZqU19Cekx0RWpBTTlhNGhfSF9tcWplUGp3cllEZ0lDVHRqVEdTNjRGdXNrQTdQTjFWS00yLVhDd3NvMzVhZk5jRmxGV2wxSWNRd2s3M2Y5R2tOckM5Y25Eck1zSlZfaldSaXBNblRtT1B6MFN5WGc?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-10T12:04:38Z",
-      "summary": "文章讨论人工智能如何改变现代视频创作，重点涉及AI在视频生成、编辑和内容生产流程中的应用趋势。虽然原文信息有限，但可概括为：AI正降低视频制作门槛、提升创作效率，并改变传统视频内容的生产方式与工作流。"
-    },
-    {
-      "title": "Study: Artificial Intelligence Can Connect People to Much-Needed HIV Healthcare - Harvard University",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRjZNT29CYnhURkdueEd2Z0hQc1UzeVI2WTZKR0cxNU1KU3ZtNUJ2bVFsbmlpSWJXUkZLd0NZVkszNXA1a1MxeGl2WHZjbVZnNjI3QVFRMmFYQlFCN284eTBOUlg0M0F5dXRGcm9jR0x1QjR3dXNycVJMbVJpcW9fUG80WDVDRm9KZ04tMzZOTHBFZ1lGT0dZUm9KTEdUeFVuMWMxU2dQTmc?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-10T12:00:00Z",
-      "summary": "哈佛大学相关研究指出，人工智能可帮助人们连接必要的HIV医疗资源。研究关注AI在公共卫生服务中的辅助作用，可能通过识别需求、引导就医或优化资源匹配，改善高风险人群获得检测、治疗与持续护理的可及性。"
-    },
-    {
-      "title": "AI coding agents undo post-quantum protections while trying to improve security - CSO Online",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcmMxSW9rQ3RYV3NHelI0ekhHX0tmTnc1UjVsZXkyMTREZlBNejVnNEdNNW42NzJwdFdFRmpWM2hRRmNRb1dxUmEzY09NUUVPaHdJSUMtcEpVS1VlRlJnWVQxeXBuaFM1Sk9SU0pLY2dUaHdpZEtBRFVIV2pnQUJiYU90N0Q4Q3pnX1NWTVNUZF9KTDRNR04wLXZ5aHlySTZyT21ja25SUEZjQjJvcWRQaG9JSW5lUzVnMUxrbkhLZ0VTOE55?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-10T11:51:38Z",
-      "summary": "CSO Online报道，AI编程代理在尝试改进安全性时，反而可能撤销或破坏后量子加密保护。这一现象凸显AI自动化修改代码的风险：代理若缺乏充分上下文与监督，可能在优化安全的过程中引入新的安全弱点，影响后量子迁移工作。"
-    },
-    {
-      "title": "Hospitals Are Asking Whether Your Startup Will Still Be Around in 2028: How Do You Prove Healthcare AI Vendor Viability at Renewal? - TechBullion",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZ2xoSHNfUmlKaFJSQm5tZV9ubEVSNUlSQVpMQWhKbDRlelRCVkY5MFZSWjh0TlRBZWd0dmdJRlRwODktWEdFbHROcVZzQzdLbmx5N2hHNTJockNhZXl0YUd6c3hkNEprSGJNNXlndThTbFRXLVc1dGxNUGhvTHRBYjBXZjNXTlFZQjM3OEJDZks0VFVrRi02NjBKc194SDNIMnAyNF9YZTV2Q3RNZGk0Tzk2aHZOcV9PQ21sVFJ6WnA4dU9qRUI5WDQxcWlHaTJYMTFtbTFMU0dnMmtESWdKb0dRaVFDLWg5ZWc?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-10T11:36:52Z",
-      "summary": "医院在续约时开始质疑医疗AI初创公司能否存活到2028年，供应商需证明长期可行性。核心是如何在合同续签中展示财务稳健、产品持续迭代、合规与安全能力、客户价值及运维支持，以降低医院对供应商倒闭或技术中断的担忧。"
-    },
-    {
-      "title": "FILE PHOTO: Illustration shows the words 'AI Artificial intelligence,' a miniature robot and a US flag - The Lufkin Daily News",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxONkdtWU15NHNVWHM4aGtBcm1WWDJMZmtpZ3VTV2J4OWxYdlZqSEEyWlZ5aG5KanBQV0pLdU5hbXliYnktak5GVEFsekJvZ3J4NERhMTdXRzdEZlItX2lFZ0x4ZGNudW1CbmtqTjlqMGV6LU5SRVc2ZWNBQTk2RjRVM3F4U2FpZDMtY3FpZDBKRkdvNW8weHhSaC1HUzBUYTRIMkZiUEViREZyRGQ0ZVN1MjVnSDVjblBsN29RSWZxVkRCNGVwY2k1YVVyQjg1TGFWd0tFVGVFemg3QXA0ZHE3a3hlb24tU01mTU5iQnFWRGlSRDlEU1JHY0lzblZjSGlPck53UUxKMjJyOTdISXh4bk50WFZ3eEtUM2pv?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-10T11:07:54Z",
-      "summary": "该条为资料图说明，画面包含“AI Artificial intelligence”字样、迷你机器人和美国国旗，属于新闻配图而非独立报道，未披露具体事件、企业或技术进展。其作用主要是为人工智能与美国政策、产业或监管相关话题提供视觉背景，信息量有限，读者需结合所配文章理解。"
-    },
-    {
-      "title": "Top AI Chip Companies Shaping the Future of Artificial Intelligence - Market.us",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPenFmd1RYU1BIR2NYcGJzWEZKTXFHMl9kYTdwY3FRM25UanhtUDJRMXU0M3FXLTBxMjVpNHN5NFJjclU3OEZoa3FwTENPQjIwdm85a2ZxVEs4elNBd0M0WXVPQWEtQkZFNkRzMnE0RjI3M3pBRG40N3NfM3pwYnBhUDhVR281dw?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-10T11:02:14Z",
-      "summary": "该报道聚焦塑造人工智能未来的头部AI芯片公司，梳理其在算力供给、芯片架构、能效优化和产业生态中的竞争与布局。随着大模型训练和推理需求增长，AI芯片成为关键基础设施，头部厂商的技术路线和产品迭代将影响AI产业成本、性能与供应链格局。"
-    },
-    {
-      "title": "Enterprise security in 2026: AI reshapes threats, puts businesses to test - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONE1YdHhtOVJZTU55c1o0MUtnSXhfMGY5UndsUl8zZlRpemE3d2xGNkFYVW5xd2I0bjNwZUIwbG9iVXVBeEVleFJ2YnltU3NjUFV3a3l5TGlRQWsxQTlLaFNsREwxMUpBR1BwS2xycWVHUHJIaWltUDdyNVJzWVZxZnBoSDB0SXVXd0lRcm50TnN0VHVpT3JucllpLW1kYUxKM0RqWnVUMGtXbVJoZm5fT2NRd01jSGM3eS00bzRrUGtvRVBCelZScWhFdlIwQkxacjZGUk82Wm9pT21USFVzZHh2WXE2b1dGOWJZdW9iQ0Y5d9IB9wFBVV95cUxPaUZ6MU85QVlMb2FGNDl5WHNoM21OMmt4TmRENUdxMTliR3FYTHpLR0NITDJCb2dPdjVfY0Q4YkVuVFYwZDlNZTBYc3BLeHpET1k2cmNRWVVEWVZPWmZ6TGsxOHBQUFBKcWlMMHI2WTNKOUk5N2tRZ2doVDRyZXdMQkl0WUQ2bk15LVF2ZXF2b05OMlVad2FSY091dHR3SHlaclhIak9YMVA3c0d2NWFKWWgyMlhUUHp6dXd4N0lfem93Ul8zVHBDTEN2dGJ1SmEtVjd1LUpLazJQdVZIdTFWNFRpQS00MVp4WnN1SlN5bHBvSFJHOHJn?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-10T10:54:25Z",
-      "summary": "该报道指出，到2026年企业安全格局将被AI深度重塑：攻击者利用AI提升攻击自动化、欺骗性与规模，防御方也需借助AI增强威胁检测、响应和风险管理。企业将面临攻防不对称、治理与合规等考验，需重新评估安全策略、工具链和组织能力。"
+      "publishedAt": "2026-12-10T19:29:53Z",
+      "summary": "Anthropic的Dario Amodei获评《时代》2026年度人物，背景是AI快速演进带来的不确定性。这一选择反映外界对AI安全、治理和行业领导力的关注，也凸显头部AI实验室创始人在技术方向、公共政策与伦理讨论中的影响力；其获奖也被视为对AI安全路线和负责任创新理念的某种认可。"
     }
   ]
 }
