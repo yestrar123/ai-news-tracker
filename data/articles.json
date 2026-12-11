@@ -1,6 +1,78 @@
 {
   "articles": [
     {
+      "id": "8625",
+      "title": "Anthropic's 219 Scenarios for Artificial Intelligence - KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaGlZREpnai1tVmR5MFdLQ0FfTGkyeE9BOC10aWxxbnhPYnBSN2hHX3FiV2EwXzN2aEtWejVnWnNRazBTXy1IbldCZXR5M2VMV3c0QzFEaHVPR1ZCNUJ3Um56Y18wOG5LeVhkLWNySEVNemZVcjBqcEZhdXpEV3EtQzRLUFNoc0JmeTIyT2hLUUFmMzR2MFVteG9DOGdIWXZFb29OSDcyUjYweVRaRFJsT3JTRU9wVDM0QzQ0SWZ3?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-11T21:00:44Z",
+      "summary": "Anthropic提出219个人工智能情景，围绕AI未来应用、风险与治理展开系统化设想，旨在帮助政策制定者、企业和研究机构评估不同发展路径。该框架采用情景规划方法，覆盖技术演进、社会影响、安全挑战与监管选择，强调在不确定性中提前识别风险并制定应对策略。由于公开细节有限，其具体情景分类和结论尚未完全披露，但整体体现从单一预测转向多情景治理的思路。",
+      "fetchDate": "2026-12-11"
+    },
+    {
+      "id": "8626",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-11T20:57:05Z",
+      "summary": "SpaceX正在其Colossus数据中心外围修建高64英尺的墙体，以回应周边居民关于噪音滋扰的投诉和相关诉讼。该数据中心是AI算力基础设施的重要组成部分，但密集运行带来的噪声、能耗和社区影响引发争议。高墙能否有效降低噪音、缓解邻避冲突仍有待观察。此事反映AI基础设施快速扩张与地方社区环境权益之间的紧张关系，也凸显数据中心选址和降噪设计的重要性。",
+      "fetchDate": "2026-12-11"
+    },
+    {
+      "id": "8627",
+      "title": "FDA clears AI software that flags incidental findings in chest CT imaging - Cardiovascular Business",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc3JzOWJtcE80U2thd1FkREp1MlFFNHNXRzhvWjF6T0I0OFNaY25HaWlNR3hyTDMzcnItdnhockVST1A1Ymo1R3NGYnFBdHQ5d3ZxWjllODRsRUJFUTNSU3BZTy0yYkVGb2ZqdzFBSUVDRl9nQ1BTb3RZM1JqQXV3YU9MYmprRHlGWllNUXF4ak9XMW5ISHdJQjFLaS02ZmtQcGVvc0FtWUlfZnh1VVdna3AtcEU1cjBnRmp1UWRnTVQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-11T20:01:53Z",
+      "summary": "美国FDA批准一款AI软件，用于在胸部CT影像中标注偶发发现，即在检查主要目标之外出现的异常征象。该工具可辅助放射科医生识别容易被忽略的病灶，提示进一步评估或随访，从而降低漏诊风险并提升影像判读效率。技术要点在于AI辅助检测与分诊，但临床应用中仍需医生复核，并关注假阳性、工作流整合和责任界定等问题。此次获批体现AI医疗器械在影像筛查中的持续落地。",
+      "fetchDate": "2026-12-11"
+    },
+    {
+      "id": "8628",
+      "title": "AI is about to bestow income inequality we’ve never seen before - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQkxkVmFSU0VfamFtYnRBZjB6Vm9ncUJIamUyeHdMbDVTd1dLS21XOGtISjBrVUtoRUxxYU5qT3dUX1lrN2tqdXk3QVVrVnUzS2dlOUhjQ3BIUTFiTGVSY1JuV2RRTHVOcVFqRmRmeWdmTFo3bzBIbUdmTUs5SU5TS0V3Z0FNZw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-11T19:11:00Z",
+      "summary": "《卫报》评论警告，AI可能带来前所未有的收入不平等。文章认为，AI会放大资本和少数高技能劳动者的回报，替代部分常规岗位，扩大技能溢价与财富集中，使收益流向掌握模型、算力和数据的少数主体。若缺乏有效政策干预，不平等可能进一步固化。作者呼吁通过再分配、教育培训、社会保障和竞争政策等工具，让AI收益更广泛共享，并提前评估劳动力市场冲击。",
+      "fetchDate": "2026-12-11"
+    },
+    {
+      "id": "8629",
+      "title": "Using AI for dating advice? You’re not alone in seeking tips from artificial intelligence - New York Post",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdzh1UDY4QldnQ2w3X2JRTjEtdUxaM3RtRVcyUHFHaTdUVFd5ZHNWYzRNbFZ1NHIyOFV1WExvcWpjMFpYUTlMdlo4X3R5dHExWmY3SGl6alFuY25hdkZXRmVTM0ZzQTFHRzd6QktjT0FDbVFQZ05xTGx2cnplWnZXa0l1V0hKbV9iVG1nMVl4NURxLVZ6SnZndDFoWQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-11T19:08:00Z",
+      "summary": "《纽约邮报》报道，越来越多的人向AI寻求约会建议，包括优化交友资料、构思聊天回复、分析关系互动等。生成式AI聊天机器人可提供低门槛、私密且随时可用的情感咨询，满足用户对即时建议的需求。但这也带来真实性、隐私泄露、算法偏见和过度依赖等问题，AI建议未必符合真实社交情境。该现象反映AI正从工作工具渗透到个人情感生活，相关伦理与使用边界值得关注。",
+      "fetchDate": "2026-12-11"
+    },
+    {
+      "id": "8630",
+      "title": "AI risks need checking before tech is deployed, not after | Letters - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeW5vNExSd3hYejlSbHlHRklBRmRETm5DVmNzOFBSUFc2Zi0yWncyenQyTDJJaTN2N0RTNUhNYkpweXEzQlhfSDRva1pZZ1ExbVlaeHVsTFBuN1dHNWlqQzJ0SjlKcnlWMHpTUjhpRGFETUt0Q0huUTRmaXlwRXhjRHFNcGNDaXVQSVNwWFVnS0E5bGRZcjllNHIzTm1ZYzlRejVMTkNQbWNCdnM?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-11T18:36:00Z",
+      "summary": "《卫报》读者来信主张，AI风险应在技术部署前进行审查，而不是等出现问题后再补救。文章强调，对高风险AI系统应建立事前评估、透明披露和持续监管机制，识别偏见、安全漏洞和不可逆社会影响。这种“预防式治理”思路与事后问责形成对比，要求开发者、部署者和监管方共同承担责任。其核心是避免以创新为名绕过安全审查，把风险管理前置到设计和上线环节。",
+      "fetchDate": "2026-12-11"
+    },
+    {
+      "id": "8631",
+      "title": "SpaceX vs. Tesla: If I Could Only Buy 1 Elon Musk Artificial Intelligence (AI) Stock in 2027, It Would Be This One - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNSkV2aGtRYldzRm9fSEJmRzBxRm9EemZUSWs5dUxqMG5BYzI5RG9rNkd3LWxIVlgxUndNSjFRc2F2dWlFN3MxQ1ZBS1hRbTV4X2tNTEI2OXBCb2N0bXNEU0hqcEwzR0tMTlRaNG9ER0RITmN2cUh2aS12aFRNYjVKRlBTRURYVWk0WXNVRUhsUUtQeEI1UWE3VWhSUkZDZmZmaENxV2s5YnQyUFY4b0dtZUdfcmpnQjFuSjQ4WF96UnVqZ0FfeUlQVkREb1dvVExvUDFDVXBJVXZEZ0hXc0ZTdmkwcnNjUmVfdUNZeXBWaTc1N2R4WkNtWnpBSDZTSExmUkc1UGdvVWFHaXJBaU9yVGg2ZnJMM3U1aC05RmMySQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-11T18:20:55Z",
+      "summary": "《环球邮报》投资分析文章比较SpaceX与Tesla，讨论若2027年只能买入一只与埃隆·马斯克相关的AI股票，应如何选择。文章可能从自动驾驶、机器人、卫星互联网、算力与数据等业务布局，以及估值、增长前景和风险因素进行比较。由于摘要信息有限，最终倾向和详细论证未完整披露。该文反映市场将马斯克旗下企业视为AI投资标的，并关注其跨领域协同与商业化潜力。",
+      "fetchDate": "2026-12-11"
+    },
+    {
+      "id": "8632",
+      "title": "What Pilots Learned from Autopilot Could Change How Doctors Use Artificial Intelligence - Beth Israel Deaconess Medical Center",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVTFUV284cnEzZVl0bW9yejdlWkxGNWdZR0JVTTN6SmY5Q0hFaGMxMVhDLXpXMTVCVFFkaTZBbVcyNlY5U2VUSTJXQXJFaVVkODd4UlNZcGRjeGt5QUI5bWxzby1GMXFHM2JMc2piTWtTYVQ2V25DUU9pTmtsemtxaldNUmliMzc2eDBUTTlzOWp2bVRQdENlMVJrSkxHZWZlTWxvUnpWWQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-11T17:32:21Z",
+      "summary": "贝斯以色列女执事医疗中心发文借鉴航空自动驾驶经验，探讨医生应如何更安全地使用AI。飞行员在自动化系统中重视情境意识、交叉检查、团队沟通和异常处置培训，这些原则可迁移到临床AI应用。文章强调医生需理解AI局限、保持最终判断和监督，机构应建立标准化流程、明确责任并加强人机协作培训。其核心是从“替代医生”转向“增强医生”，让AI在可控边界内提升医疗安全与效率。",
+      "fetchDate": "2026-12-11"
+    },
+    {
       "id": "8610",
       "title": "B.Tech in Artificial Intelligence and Machine Learning: Eligibility, Colleges & Career Options - PW",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSEJ5STJoV3RmcGdkM2V6Y1lXMDhoSjk0V0QycGVGS3U0SDM0UHVEN1pUQnRaeEdFc3JsbHlhQlo0VEpkX0tlbG80RmtMR1VDMENLbGNjWTlFcU9SVEIzcEJOQ3lORk1VdGVnNTN3UzViZkplVzFsTmwzU0V6Mk15WTJ4cG1SVDNuNXRMQ2hEbHZfZw?oc=5",
@@ -77608,5 +77680,5 @@
       "fetchDate": "2026-10-24"
     }
   ],
-  "total": 8623
+  "total": 8631
 }
