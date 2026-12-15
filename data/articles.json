@@ -1,6 +1,141 @@
 {
   "articles": [
     {
+      "id": "8679",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-15T15:11:14Z",
+      "summary": "据 TechCrunch AI 报道，英伟达已暂停向中国出货多款 AI 芯片，尽管依据现行美国出口管制法规，这些芯片在技术上属于可售范围。此举意味着英伟达在合规允许的情况下仍主动收紧对华供应，反映其在美中科技博弈与政策不确定性下的谨慎姿态，也可能影响中国客户的算力采购与交付节奏。报道未披露具体涉及的芯片型号、暂停期限及官方回应。",
+      "fetchDate": "2026-12-15"
+    },
+    {
+      "id": "8680",
+      "title": "Prudencia.ai arrives in Mexico with its legal artificial intelligence intelligence platform for lawyers and firms - Demócrata",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZWI1NVYzamhkc0FtRGxqenZ3cHphSFFJTllmSGVjUjdGMXRDQmFhNFl4RVBfdnpoZDJwcXpiOGFoeWpxc3IyNHNMM0J0WC14N3RKVVotSXNfYzkwSTIwV0NyUWZrZWRRRWlSbHI4T1RKSklBZEh5SVFhN1pFZFZmQk1TYVJld0FSTjNEdEZTZ1NyekhKaUd6ZS00OEVTdUJKWk54b0FNeXhnQlVwNXY3NTJlcjVyYktTSHFXb2xXdVRvMjFfZHVIcWdhelRLQ3d0THEzZVRGZTF6dEVuT1pBY0tybU56VHpzZEhKNUlIVzdYWHZySDFtMmI5Z9IBgAJBVV95cUxPS3pEb2Y5UVFrSjhEU1JaSkRwX0VsS3VFTHY1eFNPRkVNRHRWR2FoWDhuS1k0bS1LbENaUzhFVWVua0RmMzFIdjhBVTA5QWdBT1pqZmpQR3JVMEhQNHY5bkdLaGdRSWRnSTN2VTFvdFlid3g1ME9ZdUJYNVNIejNqYklFMWJnQXkxRXBiNldmRU9HOU9naDh2OE5pcF9YaDhzdHJpaW9BN1RZWUFESWdodzlUZ2ZBZnhvaVBVamZ3d0hFSDY5bnNBbjBPeHpyYkZ3UGRqVXVmNXh5ZEg0dURhMXl2VDNvRzV4UzQ0TkhnYzBEdERWbDFMU3ozQzdEcnQ2?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-15T14:56:40Z",
+      "summary": "法律 AI 平台 Prudencia.ai 宣布进入墨西哥市场，面向当地律师与律所提供人工智能法律智能服务。该平台主要帮助法律从业者进行案例检索、文书处理与法律分析，以提升办案效率、降低重复性工作负担。此次落地拉美第二大经济体，显示法律垂直领域 AI 应用正从欧美向新兴市场扩张，也为当地法律科技生态带来新的竞争者。",
+      "fetchDate": "2026-12-15"
+    },
+    {
+      "id": "8681",
+      "title": "AI in Pathology: Transforming Cancer Diagnosis and Precision Medicine - Oncodaily",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CMWJWMXhTRTdCendIMXN0NFpXaHNUUTN3eWpHRkMtcEhCUlV3STFDQlBDS203aGZqNEc2QThneU5qYnNhdHkwSU8yVjJKLV9DX1E?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-15T14:55:38Z",
+      "summary": "Oncodaily 刊文指出，人工智能正在重塑病理学的工作方式，推动癌症诊断与精准医疗发展。借助深度学习对病理切片进行图像识别，AI 可辅助识别肿瘤组织形态、分级与生物标志物，减少人工阅片的差异与漏诊风险，并提升通量。文章认为，AI 与病理医生协同而非替代，有望加快诊断速度、支撑个体化治疗方案选择，但数据质量、可解释性与监管仍是落地关键。",
+      "fetchDate": "2026-12-15"
+    },
+    {
+      "id": "8682",
+      "title": "OpenAI calls on the US to create a new agency to oversee artificial intelligence and limit its capabilities - Українські Національні Новини (УНН)",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSll1T0RhbjBleU9Bc3poR0RjYnV0d1VRcW5jbTlFVnVZMmNmU1pXcG91ZWN6WDZqVFNXQlZGcUpxVUk0dmtZQ2NtLXBBMDViakhIQnhlMHNlSnN3MHhfTl92UWdpbGpxSnBQeDN1eWNiX04yT2FMTjhWOXNwdmJDaG1hU21RMEdvLXV2LVpkMXhIanZxM19XQXMteWQ0ZmZFaGp1ZXQ3Q0NpWlFkXzN2WUU2Mml0cVItbWkwSEpzR0VIVExqZzNiVkNR0gHIAUFVX3lxTE80bXFiWGlOTnN1VG1MaW8yemNxWVhaeHZBRHdQYWF1VzJ4U0FGN3pzdGlhZGt6clJjME82UFZjV1NvYlo3c21aaXhubnBnWUlZWnZvMFNVdTFfMzRYVFFpaExDWHdka0tVUHVJLXk3MExDbWpGa0RqWXMxRW80MV9ES0JPMzJkdWs3RVBGbzdNMVJmWUMtdXBXd0M5QUF5X2FDZ2RodEp4Vmpmb1R6U3pUMlRMQ0VQN3VNc1k5S3VIa3c5UzU5SVRq?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-15T14:55:34Z",
+      "summary": "OpenAI 公开呼吁美国政府设立一个专门的人工智能监管机构，对 AI 能力进行监督与限制。报道称，该公司主张以新的政府机构承担前沿模型的安全评估、能力边界划定与合规审查职能。这一立场被视为 AI 头部企业主动寻求规则框架的信号，意在通过制度化监管换取行业可预期性，但具体权限范围、与其他监管机构的分工及立法路径仍有待讨论。",
+      "fetchDate": "2026-12-15"
+    },
+    {
+      "id": "8683",
+      "title": "Can Artificial Intelligence Make Education More Human? - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdTVsbk05QzMwRVF4LUtUX2FJcUpsb2dIMkJJSjI5S2otUjI3eWQ1LWN3VUNJR2ZfTEhZTUhDNGVqRG5nNUNram5ucHNwX2hjLUNMWWZLMldzNnVIeU84VTZCRF84VzhGVzhNZktwWUk2YWVWOGN4ZWJYUDc2Z2xBS09ucVFGakphUmRvSjRKWVNMRThlN3g2N1NmVVFZNU5zUFhZVEpCS1JmV1NJ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-15T14:15:00Z",
+      "summary": "《福布斯》撰文探讨人工智能能否让教育变得“更有人性”。文章围绕 AI 在课堂中的应用展开，讨论其如何通过个性化学习、即时反馈与教学辅助减轻教师事务负担，从而把更多时间还给师生互动与育人环节；同时也提出担忧，包括过度依赖技术、学生独立思考弱化与数据隐私问题。核心观点是，AI 的教育价值取决于使用方式与制度设计，而非技术本身。",
+      "fetchDate": "2026-12-15"
+    },
+    {
+      "id": "8684",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-15T14:00:00Z",
+      "summary": "Y Combinator 支持的初创公司 Freebuff 完成 1500 万美元融资。该公司主张以广告收入支撑免费 AI 工具的使用，目前称已拥有约 100 万用户，年化营收运行率达到 750 万美元。其模式试图以“免费 + 广告”替代订阅制，降低用户使用门槛，并验证广告变现能否覆盖模型推理成本。这一融资也反映出资本市场对 AI 消费级产品差异化商业模式的关注。",
+      "fetchDate": "2026-12-15"
+    },
+    {
+      "id": "8685",
+      "title": "Pope Leo warns world leaders against using AI in warfare - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OenVsdVBwbnVTajl4enhUZFJGcjNSR1pKNzVZRE9RbFUyZVZWd1BEMktIdV8ySnphOUlhSmFyLWVWQmp2OEh2MVlnNkZUSXhUQmo4ZHdORXJiaUNGOFJMa3NBTnBaZw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-15T13:44:21Z",
+      "summary": "据 CBS News 报道，教皇利奥（Pope Leo）向世界各国领导人发出警告，反对在战争与军事行动中使用人工智能。他强调 AI 用于武器系统与战场决策可能带来难以控制的伦理与人道风险，呼吁在致命性自主武器等问题上加强约束与对话。此次表态延续了宗教界对 AI 军事化的关切，也为国际社会推动相关治理与规范增添了道德层面的声音。",
+      "fetchDate": "2026-12-15"
+    },
+    {
+      "id": "8686",
+      "title": "Anthropic vs. Alphabet: Which Is the Better Artificial Intelligence (AI) Stock to Buy for 2027? - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNXkwZGQwNmlReXEtQXVwMjZOd01lN3NIUFBUSVhNWVZGWE9SSDF5Q1RaNmJobWNzRl9wR01sR2UzdTJVLXViQlFCbmRjWFhiRklPeW9SWmNWVFNsSHFCTWktcjA5OEd3U2Y0VG03ZGV4aGxxTE1tOG5UU3hFR05nTnNXRkVLaDREenQwRXh1bTUxcW5pR2NhQ0RaRVhta2xqN0hERElxUHF5TEVS?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-15T13:42:00Z",
+      "summary": "Nasdaq 刊文比较 Anthropic 与 Alphabet，探讨到 2027 年哪一个更值得作为 AI 投资标的买入。文章从两家公司在基础模型能力、算力与云基础设施、商业化路径、客户结构及估值等维度展开对比，分析各自的增长潜力与风险。需注意的是，Anthropic 目前并非公开上市交易的股票，普通投资者更多只能通过相关合作方或间接渠道参与其成长。",
+      "fetchDate": "2026-12-15"
+    },
+    {
+      "id": "8687",
+      "title": "4 Artificial Intelligence (AI) Stocks Billionaires Are Buying Heading Into 2027 - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZnU5TkNmdmlMQWtMeTlaY29sYjBhM0RtRDhzMnd1UWhYNDlrSXJWZlB0cnRCc1otWnIzejljR2F1cDZsR25wV1UzT0V2cFNpTUhPdFpzd3Q0SGYxMU4yRWFZenAtbzMwaFhWX21pZUs0eVA2NmRXY0ZReUdJc3d6MTVUV09Qa3M3WElaWEYybFBaT0s4aDZqM0tYaWRJVXFSMnhZ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-15T13:30:03Z",
+      "summary": "《The Motley Fool》梳理了亿万富翁投资者在迈向 2027 年之际正在买入的四只人工智能股票。文章从机构持仓变动出发，归纳这些标的多集中在算力基础设施、芯片、云服务与 AI 应用等环节，并分析其受青睐的原因，如营收增速、行业地位与长期需求可见度。文章同时提示，跟随名人持仓并非投资建议，估值高企与周期波动仍是主要风险。",
+      "fetchDate": "2026-12-15"
+    },
+    {
+      "id": "8688",
+      "title": "Whose Values Should Shape AI? Doha Debates Releases Town Hall on Faith and Artificial Intelligence - AFP.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSktXcFliTjcxbXRaQ2lvTnNtZldjSGZiN2RvYlVZa1pkMFFlOUxpamRuZzdGQUNZTXdfYW40TzMySU9MelMyczlLQ0p6Q0l4aFJNdHJUWkljZ1NnV1kyLVlWYWNKaFlXWV9MRENubF8yaDdQSllqWjZrMGM2RmJVSEJESzBuNXRRTFpWbTVGUEczSGtLZzFBSlZ0VDRkemlVSTl5cnRDeGtkaEVVWE1DbmMtMjVhNGpZ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-15T13:30:00Z",
+      "summary": "Doha Debates 发布一场关于信仰与人工智能的市政厅讨论节目，主题是“谁的价值观应当塑造 AI”。节目邀请宗教界、伦理学者与技术专家，围绕 AI 系统应嵌入何种道德与宗教价值、由谁决定这些价值、不同文化与信仰如何进行对话等议题展开辩论。讨论旨在推动 AI 治理从技术标准延伸到跨文化、跨信仰的价值共识层面，引发公众参与。",
+      "fetchDate": "2026-12-15"
+    },
+    {
+      "id": "8689",
+      "title": "Dangerous AI incident could be weeks away, warns PM - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zLTJyNWJvNldCNi0ydy1yQkV1S2VweXBSZVFuQ2thN3hMVndNNjh1SDdCekhIcEpGS3FZOUhVMEtfRllmWFhhcmpoYV9oSEVwd3E2d2pYVFpGX0U?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-15T13:21:46Z",
+      "summary": "英国首相警告称，危险的AI事件可能在数周内发生，凸显AI安全风险已进入需要政府高层介入的阶段。该表态反映欧美监管层对前沿模型能力快速提升、滥用可能性上升的紧迫担忧，意味着AI安全评估、事故报告与风险处置机制可能加速落地。目前公开信息未披露具体风险类型与触发场景，但从措辞看，重点指向能够造成现实危害的能力跃迁。",
+      "fetchDate": "2026-12-15"
+    },
+    {
+      "id": "8690",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-15T12:41:58Z",
+      "summary": "英国竞争与市场管理局（CMA）要求Meta在其调查结束前，必须允许第三方AI助手接入WhatsApp。此前WhatsApp以平台规则为由封堵了AI代理Instinct，CMA认为这可能限制AI助手市场的竞争。此举表明监管机构正把即时通讯平台视为AI代理的关键分发入口，要求其保持开放与互操作，防止头部平台通过准入控制挤压竞争对手。",
+      "fetchDate": "2026-12-15"
+    },
+    {
+      "id": "8691",
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-15T12:24:20Z",
+      "summary": "Anthropic为Claude新增自定义Widget功能，用户可在iOS和Android上创建设备端运行的迷你应用，无需提交应用商店审核。这类轻量交互组件让AI从对话界面延伸为可执行小工具，有利于提升使用黏性与场景覆盖，同时绕开应用商店分发限制，但也带来设备端权限、数据安全与生态治理方面的新问题。",
+      "fetchDate": "2026-12-15"
+    },
+    {
+      "id": "8692",
+      "title": "How to Direct Unrestricted AI Text-to-Video Scenes with Native Audio - TechBullion",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRHVMMG9xWi1uZ19aWGx1cldwOVBCSkZjVF9udjhXeDI1S243M0dpN1FSV2dfSTdtQjRxQ1NlS2JTRWN3bEJFUHFTN2RtUE9wRVR0SHFJZE5sSm1SeXIxbzRSaUg2SjE0Z1A3b000dUw2TzFJM1l5eTRFck5ueUhvd3NIVzZ2eGVnaC1CVGdMc0JHVmtlMGc4RA?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-15T12:23:07Z",
+      "summary": "该文介绍如何用AI文生视频工具生成不受内容限制的镜头，并同时输出与画面匹配的原生音频。文章强调通过提示词与镜头调度实现对场景、动作和声音的一体化控制，降低视频制作门槛。此类“无限制”生成能力虽提升创作效率，但也放大了深度伪造与违规内容的风险，对平台内容审核和溯源提出挑战。",
+      "fetchDate": "2026-12-15"
+    },
+    {
+      "id": "8693",
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-15T12:00:00Z",
+      "summary": "Neuralwatt称其软件可让现有数据中心在不新增发电容量的前提下，将推理吞吐提升一倍。其思路是通过优化算力调度与能耗管理，提高单位电力对应的推理效率，从而缓解AI扩张面临的供电与电网瓶颈。若规模化验证成立，该方案可降低算力成本、缩短部署周期，但实际效果仍待第三方测试确认。",
+      "fetchDate": "2026-12-15"
+    },
+    {
       "id": "8666",
       "title": "A.I. Artificial Intelligence Is the Pick of the Week - Cinema Sentries",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMUpMY0ZXN25LeGNBeE1lX3FIbEJ4eFRnVWF3clczVU9yN0tXZlgxZ3dnT0M5M29zTkxJMUxKWUhoQnFVWjFFbHFGSWN6NnN3cmxZMmM5cy1kN0N0aHZmdHFRNGN2R2tSMXBERFVqbUxHUVJWcVoyemFzMV93RTNxUnhOSTdPdw?oc=5",
@@ -78094,5 +78229,5 @@
       "fetchDate": "2026-10-24"
     }
   ],
-  "total": 8677
+  "total": 8692
 }
