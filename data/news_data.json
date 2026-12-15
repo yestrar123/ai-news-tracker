@@ -1,111 +1,90 @@
 {
-  "updatedAt": "2026-12-15 17:28:54 UTC",
-  "totalArticles": 15,
+  "updatedAt": "2026-12-15 20:59:32 UTC",
+  "totalArticles": 12,
   "articles": [
+    {
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-15T20:49:47Z",
+      "summary": "安全研究人员披露一种针对编程智能体的新型网络攻击：攻击者通过篡改目标项目的配置文件实施感染，而这类文件会在AI智能体每次启动会话时被自动读取，从而在无需用户交互的情况下持续影响智能体行为。该手法凸显了智能体工程化落地中的配置层安全风险，提示开发者需对配置来源、权限与完整性校验加强防护。"
+    },
+    {
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-15T20:28:45Z",
+      "summary": "机器人初创公司Tuesday Labs押注“可爱化”路线，认为外形亲切、易于产生情感联结的家用机器人，将比类人形的“终结者”式产品更快进入家庭市场。其思路是降低用户对实体AI的心理门槛与安全顾虑，以陪伴和轻量交互场景切入，从而加速具身智能在消费端的普及与商业验证。"
+    },
+    {
+      "title": "AI agents are running into a busywork problem",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-15T19:48:51Z",
+      "summary": "随着多智能体协作（agent swarm）规模扩大，业界开始遭遇“忙碌工作”困境：智能体群体虽能完成令人瞩目的任务，但其实际产出难以量化和核查，大量调用与交互可能只是空转。这暴露出多智能体系统在任务拆解、进度可观测性、结果验证与成本效率方面的短板，需要更完善的评测与治理机制。"
+    },
+    {
+      "title": "The 10 Biggest AI Stories in Hollywood of 2026 - Variety",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yUDBOcnVZZUFqQ1ZFelQwT1RWMjJGNlZOdEVGaWhoYjl6NzVGVXNISExPYlJXeXhOZFhTVTVMMzkwejE5YWVFajFYZkYyandvZXJ3NFpscy1FVHpadS1RUkZfdEYyOFpvcGh6WA?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-15T19:45:00Z",
+      "summary": "Variety盘点2026年好莱坞十大AI相关事件，聚焦生成式AI对影视工业的持续冲击：从剧本创作、视觉特效、配音与数字演员，到版权授权、工会协议与片厂AI战略布局。报道显示，AI已从试验性工具转向制片流程中的常态化环节，相关争议与商业机会同步升温，成为行业年度关注焦点。"
+    },
+    {
+      "title": "Steven Spielberg’s A.I. ARTIFICIAL INTELLIGENCE - Available TODAY on Limited Edition 4K UHD Steelbook - Why So Blu?",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORGQxRjhkNENwaG1TVkh3ZjI3dDRnMUtmWDE2OTZhc0gwUnpRb1dyTVFJQ1VuRG90RGhhcXlhSEVWZE1YbWFUdmJMQkxjd0RZWnQ3OU4wb01zbi1ZY3hfRVk4UVg5NXFlQ1ZVZkZCaUk4aWh5TWxUY1otZ3RNaDhHR2lkUEZUcUVRRjhGYWhVanVhUzRubzR0eFpLbElySXZpOTVDYzY4d1RYaE1wYk00d243UGF6VmdrQVhN?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-15T18:35:04Z",
+      "summary": "斯皮尔伯格执导的科幻经典《人工智能》（A.I. Artificial Intelligence）推出限量版4K UHD钢书盒，即日起发售。影片以未来世界中人造孩童大卫追寻母爱为主线，探讨AI的情感、伦理与人类身份边界，此次高规格重制让这部二十余年前的AI题材代表作以更佳画质再现。"
+    },
+    {
+      "title": "Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX1dEcl92R2JfZlV1Z0tjanV2Q3NSN1BXb3lIdlFGbXJzamF4QmVyVUhQb0Q4NWRnZmZ5SWk4Rk4yai1QaWxNWVdRVUJGdGhoYnQ1WEp3TXFFZnd2c2x1QXVqQTBFbUloZFY2WnVqRTRlWEVWUVgzUW54RGxjNUJvS1ZJay14WlNTTW44LUwxSXBNUDlJQUc3dXBsZHRqOHdCN0hfc2o5YzV5VmF5QkJHWFZCeHdCY1AtaDZFdUprandxbnFjclpReF95SmhsNVRqbmF4TUFRS29leHVFRkc4ZFZmNXV5RWZ2WG5RUzgycXBIZms2dzRJb25vWVlydw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-15T18:15:01Z",
+      "summary": "《愚人街》一篇投资分析提出一个观点：若只能长期持有一只AI芯片股至2030年，其选择既非英伟达，也非博通。文章认为，AI算力产业链的长期价值不只在GPU与网络芯片，还在被市场低估的其他环节，并据此论证该标的在AI基础设施扩张周期中的成长空间与估值优势。"
+    },
+    {
+      "title": "Trump rejects global overregulation of AI, says open to guardrails talks with China - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaXdLaXJlZGFiM2gzUnRpYlJMaGVFeFlOdGNIazlGRFdRSVRib1I0RURiVUI2LWdraUlBcUlFNVhKUmVvWWpsUDdId0N2Q1Q5SDdfRU95Qi02eEJrSFE4RFBFQThqZE5oOERKdzY0eTk3OGNlQnkxNmNLRnpPNVNuc1hxaXdKMVg4bW54UUZralpmeHM5UUdaU3hPMzZ5b2RrNXoyRUotVWp0ZlFnSnk1LVAzdnZVdlhfSVJoc3hwWDhzeEZKVEJDVHRUeU5oWWM?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-15T17:37:00Z",
+      "summary": "特朗普公开反对对人工智能实施全球性过度监管，认为层层规则会削弱创新与产业竞争力，同时表示对与中国就AI安全护栏展开对话持开放态度。此番表态延续其强调美国AI主导权、偏好双边或自愿性框架的立场，也令全球AI治理路径的不确定性进一步上升。"
+    },
+    {
+      "title": "AI agents at Anthropic now outnumber employees 8 to 1 — company's 43,000-agent workforce finishes multi-year projects in months and generates 99% of internal messages - Tom's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQVzVpWXJDb1VPbTVmLUZfU0V3WWxZNXJEN0ZSTGdSNm9VTHBDcVNzb0lHWVREZ2xpd2JJZDB0WmthY2w1ZU0tZjRxRWozUFpZb3JZakRnbnJoalRFeEpvaDZCaDI2S05pR2QwUnlhWjdFejhqZ1MtSlBOZm1LRWNxWURrYWxLS2VZeE8weXh0VjQ0VnhnV1gyQzhHbHpuYklCWEJyc0N1TXE4elRoRWFLc3RYRHN4SlJDUlM1TU1CYlBKdUM3Sm5KX2NGN2psaHVJRVd0ZmEtTm5YdnJoZHFnM0JtMnFETVpGSzYyX19Sa2c1aEtIeE5rNm1OVElzOC1zamFwTjdic2t3dzRmUHk1MHNkU05oanE0STVNZFJzUWZOZTJ5ZkZVX0hGNHI4MEtoczkzdTZ6dXpYWEZJbEJ4RmxtNjFqbHE4WUN0UUIzVjZRV2lBVFBQNw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-15T17:05:00Z",
+      "summary": "Anthropic披露，公司内部AI智能体数量已达员工的约8倍，规模约4.3万个；这些智能体将原本需数年的项目压缩至数月完成，并生成公司99%的内部消息。该数据被视为多智能体大规模部署的标志性案例，说明AI正从辅助工具演变为组织内的主要执行与沟通主体，同时也引出权限、审计与人力角色重构等问题。"
+    },
+    {
+      "title": "OpenAI gives major warning about a new threat from artificial intelligence - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa2lsY1hFa29uZFdxdlBnMnVJM183T0s0SjBnRUx1endMTWcwRjBtWE10YVdrOGZacW5DQ0Z3RzZQSC1Jbl9QdkNjSDJCSWl6ckpXdlpVeEhJUmw2LV9YXzJEMXNUYnhkOF80VllhNzdsOGJLcXdjOThUREVHS3cyV2FjVXluY0ZEdXhya1NLeWc0NjJrb1ZhUWZuOURyck0?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-15T16:31:00Z",
+      "summary": "OpenAI就人工智能带来的新型威胁发出警告，提示随着模型能力提升与智能体自主性增强，新型滥用与安全风险正在出现，需要行业与监管方提前建立防护与响应机制。报道未展开具体细节，但反映出头部实验室对AI能力扩散过快、恶意使用门槛下降的持续担忧。"
+    },
+    {
+      "title": "New Jersey Bills Would Bar Defendants From Claiming AI Acted Autonomously to Cause Harm - The National Law Review",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVTJEX1pfZzBsU3dMMlU2b0tOTzg4cXBNRmx6WmFJQzZkMkRiaEE1YVFRMGkzV21GNm1LUmxpZzA5bkcwd28teXBWOThIRllCc0c4VUp0VUZsZEtJRlBaVWtnYTB3ZEY2UjM5TVNwWmdCZVowZ0pDeDFXNWpJaVhST0FHejFBLUk1Q21vQ3NkS3VjZVMtVm8tRGlXM00yWFV4MXhqc3B0bElXaUtQM3BUWXNn0gG3AUFVX3lxTE1NMHUzblUtU2ZoQnF6a1BlTWg0bTA5TFFCdk10Z0pGcFU1c1k2Ml9QanNkWGthRzF4MXRHTXhFZGpLaWgxQUo4dEZzQl9jc1dfcW5oZlFJUTBUaHQteVZ5Q3pMVUlGeXBwZ3pHWDZXd01Ua3FpQzh4OGVFb0JMSjVPTFc4UDk4YkhfWllySkpjQjJ3U2dHdV9aZ2NLLXNHVGtuT3JrWVJUOGFRdXRSVFBETE9TTXVIVQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-15T15:29:40Z",
+      "summary": "新泽西州提出法案，拟禁止被告以“AI自主行动造成损害”为由主张免责，即不得把责任推给系统的自主决策。此举意在应对智能体普及后企业以算法不可控为抗辩的倾向，强化部署方与使用方的责任归属，为AI侵权与产品责任案件提供更清晰的法律依据，并可能影响其他州的立法方向。"
+    },
     {
       "title": "Nvidia reportedly pauses AI chip shipments to China",
       "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-15T15:11:14Z",
-      "summary": "据 TechCrunch AI 报道，英伟达已暂停向中国出货多款 AI 芯片，尽管依据现行美国出口管制法规，这些芯片在技术上属于可售范围。此举意味着英伟达在合规允许的情况下仍主动收紧对华供应，反映其在美中科技博弈与政策不确定性下的谨慎姿态，也可能影响中国客户的算力采购与交付节奏。报道未披露具体涉及的芯片型号、暂停期限及官方回应。"
+      "summary": "据TechCrunch AI报道，英伟达已暂停向中国发运多款AI芯片。值得注意的是，在美国现行出口管制规则下，这些芯片在技术上仍属允许销售范围。此举反映出英伟达在监管不确定性下的审慎态度：主动收紧出货，可能是在等待政策明确、避免触碰合规风险，也可能是为后续审批预留缓冲。中国市场是英伟达的重要营收来源，暂停发运将影响其在华渠道与客户供应节奏，并可能波及本地AI算力部署进度；同时，中方也可能对此作出相应反应。"
     },
     {
-      "title": "Prudencia.ai arrives in Mexico with its legal artificial intelligence intelligence platform for lawyers and firms - Demócrata",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZWI1NVYzamhkc0FtRGxqenZ3cHphSFFJTllmSGVjUjdGMXRDQmFhNFl4RVBfdnpoZDJwcXpiOGFoeWpxc3IyNHNMM0J0WC14N3RKVVotSXNfYzkwSTIwV0NyUWZrZWRRRWlSbHI4T1RKSklBZEh5SVFhN1pFZFZmQk1TYVJld0FSTjNEdEZTZ1NyekhKaUd6ZS00OEVTdUJKWk54b0FNeXhnQlVwNXY3NTJlcjVyYktTSHFXb2xXdVRvMjFfZHVIcWdhelRLQ3d0THEzZVRGZTF6dEVuT1pBY0tybU56VHpzZEhKNUlIVzdYWHZySDFtMmI5Z9IBgAJBVV95cUxPS3pEb2Y5UVFrSjhEU1JaSkRwX0VsS3VFTHY1eFNPRkVNRHRWR2FoWDhuS1k0bS1LbENaUzhFVWVua0RmMzFIdjhBVTA5QWdBT1pqZmpQR3JVMEhQNHY5bkdLaGdRSWRnSTN2VTFvdFlid3g1ME9ZdUJYNVNIejNqYklFMWJnQXkxRXBiNldmRU9HOU9naDh2OE5pcF9YaDhzdHJpaW9BN1RZWUFESWdodzlUZ2ZBZnhvaVBVamZ3d0hFSDY5bnNBbjBPeHpyYkZ3UGRqVXVmNXh5ZEg0dURhMXl2VDNvRzV4UzQ0TkhnYzBEdERWbDFMU3ozQzdEcnQ2?oc=5",
+      "title": "Hobbyist cracks predicting Russian Cold War-era Doomsday Radio using AI — LLMs absorbed 3,759 logged messages, and 1986 Soviet manual, but message meanings remain obscured - Tom's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPOVlBRXVtQ0hKQVBTZ0dBYXJpTmpHa002X29VYTliSzN2cUxCSXVsb3hfRFVqaWQwSmlkUTNCWVBNQVFieVhRQkJwTjNoVy0yN3JxZUdZNlFraXh4ZXpRNEVlWm1ib1ZORlNZX0FjdTYteGV2YkpxQWE3dm5oNEd1TmF5RUF1REV3cGQtUWVVSzBmQTJtTXNkRk5KejdyQ0FGSFhLRUcwcnN3Ukk0S0FaTEFXTnFrNF9fbHBEMVdXVzR3d0lReWJzRkV1QWdFeHg3dkduOTBNazk0OGJaT01TN3dMLU5YQXdySXZQaVVCYVV4amJfZnUwbVNUYnNzV280SjgtVXZVaXpob0M0dExEYjlGd256TGxleVJ5dzlHbXQ4RlMtQjhabXBLbzNZTHRqTW52dWxZQkNjcGthLTJQbEd1TmgwNk1tcGNQamlKdmN1UjJh?oc=5",
       "source": "Google News AI",
-      "publishedAt": "2026-12-15T14:56:40Z",
-      "summary": "法律 AI 平台 Prudencia.ai 宣布进入墨西哥市场，面向当地律师与律所提供人工智能法律智能服务。该平台主要帮助法律从业者进行案例检索、文书处理与法律分析，以提升办案效率、降低重复性工作负担。此次落地拉美第二大经济体，显示法律垂直领域 AI 应用正从欧美向新兴市场扩张，也为当地法律科技生态带来新的竞争者。"
-    },
-    {
-      "title": "AI in Pathology: Transforming Cancer Diagnosis and Precision Medicine - Oncodaily",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CMWJWMXhTRTdCendIMXN0NFpXaHNUUTN3eWpHRkMtcEhCUlV3STFDQlBDS203aGZqNEc2QThneU5qYnNhdHkwSU8yVjJKLV9DX1E?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-15T14:55:38Z",
-      "summary": "Oncodaily 刊文指出，人工智能正在重塑病理学的工作方式，推动癌症诊断与精准医疗发展。借助深度学习对病理切片进行图像识别，AI 可辅助识别肿瘤组织形态、分级与生物标志物，减少人工阅片的差异与漏诊风险，并提升通量。文章认为，AI 与病理医生协同而非替代，有望加快诊断速度、支撑个体化治疗方案选择，但数据质量、可解释性与监管仍是落地关键。"
-    },
-    {
-      "title": "OpenAI calls on the US to create a new agency to oversee artificial intelligence and limit its capabilities - Українські Національні Новини (УНН)",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSll1T0RhbjBleU9Bc3poR0RjYnV0d1VRcW5jbTlFVnVZMmNmU1pXcG91ZWN6WDZqVFNXQlZGcUpxVUk0dmtZQ2NtLXBBMDViakhIQnhlMHNlSnN3MHhfTl92UWdpbGpxSnBQeDN1eWNiX04yT2FMTjhWOXNwdmJDaG1hU21RMEdvLXV2LVpkMXhIanZxM19XQXMteWQ0ZmZFaGp1ZXQ3Q0NpWlFkXzN2WUU2Mml0cVItbWkwSEpzR0VIVExqZzNiVkNR0gHIAUFVX3lxTE80bXFiWGlOTnN1VG1MaW8yemNxWVhaeHZBRHdQYWF1VzJ4U0FGN3pzdGlhZGt6clJjME82UFZjV1NvYlo3c21aaXhubnBnWUlZWnZvMFNVdTFfMzRYVFFpaExDWHdka0tVUHVJLXk3MExDbWpGa0RqWXMxRW80MV9ES0JPMzJkdWs3RVBGbzdNMVJmWUMtdXBXd0M5QUF5X2FDZ2RodEp4Vmpmb1R6U3pUMlRMQ0VQN3VNc1k5S3VIa3c5UzU5SVRq?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-15T14:55:34Z",
-      "summary": "OpenAI 公开呼吁美国政府设立一个专门的人工智能监管机构，对 AI 能力进行监督与限制。报道称，该公司主张以新的政府机构承担前沿模型的安全评估、能力边界划定与合规审查职能。这一立场被视为 AI 头部企业主动寻求规则框架的信号，意在通过制度化监管换取行业可预期性，但具体权限范围、与其他监管机构的分工及立法路径仍有待讨论。"
-    },
-    {
-      "title": "Can Artificial Intelligence Make Education More Human? - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdTVsbk05QzMwRVF4LUtUX2FJcUpsb2dIMkJJSjI5S2otUjI3eWQ1LWN3VUNJR2ZfTEhZTUhDNGVqRG5nNUNram5ucHNwX2hjLUNMWWZLMldzNnVIeU84VTZCRF84VzhGVzhNZktwWUk2YWVWOGN4ZWJYUDc2Z2xBS09ucVFGakphUmRvSjRKWVNMRThlN3g2N1NmVVFZNU5zUFhZVEpCS1JmV1NJ?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-15T14:15:00Z",
-      "summary": "《福布斯》撰文探讨人工智能能否让教育变得“更有人性”。文章围绕 AI 在课堂中的应用展开，讨论其如何通过个性化学习、即时反馈与教学辅助减轻教师事务负担，从而把更多时间还给师生互动与育人环节；同时也提出担忧，包括过度依赖技术、学生独立思考弱化与数据隐私问题。核心观点是，AI 的教育价值取决于使用方式与制度设计，而非技术本身。"
-    },
-    {
-      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-15T14:00:00Z",
-      "summary": "Y Combinator 支持的初创公司 Freebuff 完成 1500 万美元融资。该公司主张以广告收入支撑免费 AI 工具的使用，目前称已拥有约 100 万用户，年化营收运行率达到 750 万美元。其模式试图以“免费 + 广告”替代订阅制，降低用户使用门槛，并验证广告变现能否覆盖模型推理成本。这一融资也反映出资本市场对 AI 消费级产品差异化商业模式的关注。"
-    },
-    {
-      "title": "Pope Leo warns world leaders against using AI in warfare - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OenVsdVBwbnVTajl4enhUZFJGcjNSR1pKNzVZRE9RbFUyZVZWd1BEMktIdV8ySnphOUlhSmFyLWVWQmp2OEh2MVlnNkZUSXhUQmo4ZHdORXJiaUNGOFJMa3NBTnBaZw?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-15T13:44:21Z",
-      "summary": "据 CBS News 报道，教皇利奥（Pope Leo）向世界各国领导人发出警告，反对在战争与军事行动中使用人工智能。他强调 AI 用于武器系统与战场决策可能带来难以控制的伦理与人道风险，呼吁在致命性自主武器等问题上加强约束与对话。此次表态延续了宗教界对 AI 军事化的关切，也为国际社会推动相关治理与规范增添了道德层面的声音。"
-    },
-    {
-      "title": "Anthropic vs. Alphabet: Which Is the Better Artificial Intelligence (AI) Stock to Buy for 2027? - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNXkwZGQwNmlReXEtQXVwMjZOd01lN3NIUFBUSVhNWVZGWE9SSDF5Q1RaNmJobWNzRl9wR01sR2UzdTJVLXViQlFCbmRjWFhiRklPeW9SWmNWVFNsSHFCTWktcjA5OEd3U2Y0VG03ZGV4aGxxTE1tOG5UU3hFR05nTnNXRkVLaDREenQwRXh1bTUxcW5pR2NhQ0RaRVhta2xqN0hERElxUHF5TEVS?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-15T13:42:00Z",
-      "summary": "Nasdaq 刊文比较 Anthropic 与 Alphabet，探讨到 2027 年哪一个更值得作为 AI 投资标的买入。文章从两家公司在基础模型能力、算力与云基础设施、商业化路径、客户结构及估值等维度展开对比，分析各自的增长潜力与风险。需注意的是，Anthropic 目前并非公开上市交易的股票，普通投资者更多只能通过相关合作方或间接渠道参与其成长。"
-    },
-    {
-      "title": "4 Artificial Intelligence (AI) Stocks Billionaires Are Buying Heading Into 2027 - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZnU5TkNmdmlMQWtMeTlaY29sYjBhM0RtRDhzMnd1UWhYNDlrSXJWZlB0cnRCc1otWnIzejljR2F1cDZsR25wV1UzT0V2cFNpTUhPdFpzd3Q0SGYxMU4yRWFZenAtbzMwaFhWX21pZUs0eVA2NmRXY0ZReUdJc3d6MTVUV09Qa3M3WElaWEYybFBaT0s4aDZqM0tYaWRJVXFSMnhZ?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-15T13:30:03Z",
-      "summary": "《The Motley Fool》梳理了亿万富翁投资者在迈向 2027 年之际正在买入的四只人工智能股票。文章从机构持仓变动出发，归纳这些标的多集中在算力基础设施、芯片、云服务与 AI 应用等环节，并分析其受青睐的原因，如营收增速、行业地位与长期需求可见度。文章同时提示，跟随名人持仓并非投资建议，估值高企与周期波动仍是主要风险。"
-    },
-    {
-      "title": "Whose Values Should Shape AI? Doha Debates Releases Town Hall on Faith and Artificial Intelligence - AFP.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSktXcFliTjcxbXRaQ2lvTnNtZldjSGZiN2RvYlVZa1pkMFFlOUxpamRuZzdGQUNZTXdfYW40TzMySU9MelMyczlLQ0p6Q0l4aFJNdHJUWkljZ1NnV1kyLVlWYWNKaFlXWV9MRENubF8yaDdQSllqWjZrMGM2RmJVSEJESzBuNXRRTFpWbTVGUEczSGtLZzFBSlZ0VDRkemlVSTl5cnRDeGtkaEVVWE1DbmMtMjVhNGpZ?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-15T13:30:00Z",
-      "summary": "Doha Debates 发布一场关于信仰与人工智能的市政厅讨论节目，主题是“谁的价值观应当塑造 AI”。节目邀请宗教界、伦理学者与技术专家，围绕 AI 系统应嵌入何种道德与宗教价值、由谁决定这些价值、不同文化与信仰如何进行对话等议题展开辩论。讨论旨在推动 AI 治理从技术标准延伸到跨文化、跨信仰的价值共识层面，引发公众参与。"
-    },
-    {
-      "title": "Dangerous AI incident could be weeks away, warns PM - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zLTJyNWJvNldCNi0ydy1yQkV1S2VweXBSZVFuQ2thN3hMVndNNjh1SDdCekhIcEpGS3FZOUhVMEtfRllmWFhhcmpoYV9oSEVwd3E2d2pYVFpGX0U?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-15T13:21:46Z",
-      "summary": "英国首相警告称，危险的AI事件可能在数周内发生，凸显AI安全风险已进入需要政府高层介入的阶段。该表态反映欧美监管层对前沿模型能力快速提升、滥用可能性上升的紧迫担忧，意味着AI安全评估、事故报告与风险处置机制可能加速落地。目前公开信息未披露具体风险类型与触发场景，但从措辞看，重点指向能够造成现实危害的能力跃迁。"
-    },
-    {
-      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-15T12:41:58Z",
-      "summary": "英国竞争与市场管理局（CMA）要求Meta在其调查结束前，必须允许第三方AI助手接入WhatsApp。此前WhatsApp以平台规则为由封堵了AI代理Instinct，CMA认为这可能限制AI助手市场的竞争。此举表明监管机构正把即时通讯平台视为AI代理的关键分发入口，要求其保持开放与互操作，防止头部平台通过准入控制挤压竞争对手。"
-    },
-    {
-      "title": "Claude now lets you create widgets on iOS and Android",
-      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-15T12:24:20Z",
-      "summary": "Anthropic为Claude新增自定义Widget功能，用户可在iOS和Android上创建设备端运行的迷你应用，无需提交应用商店审核。这类轻量交互组件让AI从对话界面延伸为可执行小工具，有利于提升使用黏性与场景覆盖，同时绕开应用商店分发限制，但也带来设备端权限、数据安全与生态治理方面的新问题。"
-    },
-    {
-      "title": "How to Direct Unrestricted AI Text-to-Video Scenes with Native Audio - TechBullion",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRHVMMG9xWi1uZ19aWGx1cldwOVBCSkZjVF9udjhXeDI1S243M0dpN1FSV2dfSTdtQjRxQ1NlS2JTRWN3bEJFUHFTN2RtUE9wRVR0SHFJZE5sSm1SeXIxbzRSaUg2SjE0Z1A3b000dUw2TzFJM1l5eTRFck5ueUhvd3NIVzZ2eGVnaC1CVGdMc0JHVmtlMGc4RA?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-15T12:23:07Z",
-      "summary": "该文介绍如何用AI文生视频工具生成不受内容限制的镜头，并同时输出与画面匹配的原生音频。文章强调通过提示词与镜头调度实现对场景、动作和声音的一体化控制，降低视频制作门槛。此类“无限制”生成能力虽提升创作效率，但也放大了深度伪造与违规内容的风险，对平台内容审核和溯源提出挑战。"
-    },
-    {
-      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-15T12:00:00Z",
-      "summary": "Neuralwatt称其软件可让现有数据中心在不新增发电容量的前提下，将推理吞吐提升一倍。其思路是通过优化算力调度与能耗管理，提高单位电力对应的推理效率，从而缓解AI扩张面临的供电与电网瓶颈。若规模化验证成立，该方案可降低算力成本、缩短部署周期，但实际效果仍待第三方测试确认。"
+      "publishedAt": "2026-12-15T15:03:14Z",
+      "summary": "据Tom's Hardware报道，一名爱好者利用大语言模型破解冷战时期俄罗斯“末日电台”的预测问题。该模型学习了3,759条已记录的历史播报消息，以及一份1986年的苏联手册，据称已能对电台后续播报进行一定程度的推测与预测。不过，这些消息的具体含义仍未破解，显示出AI在模式识别与语义解读之间的局限：即便能捕捉广播出现的时间与文本规律，缺乏密钥与语境信息仍难以还原其真实内容。"
     }
   ]
 }

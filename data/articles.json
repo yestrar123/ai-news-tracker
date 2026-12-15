@@ -1,12 +1,111 @@
 {
   "articles": [
     {
+      "id": "8694",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-15T20:49:47Z",
+      "summary": "安全研究人员披露一种针对编程智能体的新型网络攻击：攻击者通过篡改目标项目的配置文件实施感染，而这类文件会在AI智能体每次启动会话时被自动读取，从而在无需用户交互的情况下持续影响智能体行为。该手法凸显了智能体工程化落地中的配置层安全风险，提示开发者需对配置来源、权限与完整性校验加强防护。",
+      "fetchDate": "2026-12-15"
+    },
+    {
+      "id": "8695",
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-15T20:28:45Z",
+      "summary": "机器人初创公司Tuesday Labs押注“可爱化”路线，认为外形亲切、易于产生情感联结的家用机器人，将比类人形的“终结者”式产品更快进入家庭市场。其思路是降低用户对实体AI的心理门槛与安全顾虑，以陪伴和轻量交互场景切入，从而加速具身智能在消费端的普及与商业验证。",
+      "fetchDate": "2026-12-15"
+    },
+    {
+      "id": "8696",
+      "title": "AI agents are running into a busywork problem",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-15T19:48:51Z",
+      "summary": "随着多智能体协作（agent swarm）规模扩大，业界开始遭遇“忙碌工作”困境：智能体群体虽能完成令人瞩目的任务，但其实际产出难以量化和核查，大量调用与交互可能只是空转。这暴露出多智能体系统在任务拆解、进度可观测性、结果验证与成本效率方面的短板，需要更完善的评测与治理机制。",
+      "fetchDate": "2026-12-15"
+    },
+    {
+      "id": "8697",
+      "title": "The 10 Biggest AI Stories in Hollywood of 2026 - Variety",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yUDBOcnVZZUFqQ1ZFelQwT1RWMjJGNlZOdEVGaWhoYjl6NzVGVXNISExPYlJXeXhOZFhTVTVMMzkwejE5YWVFajFYZkYyandvZXJ3NFpscy1FVHpadS1RUkZfdEYyOFpvcGh6WA?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-15T19:45:00Z",
+      "summary": "Variety盘点2026年好莱坞十大AI相关事件，聚焦生成式AI对影视工业的持续冲击：从剧本创作、视觉特效、配音与数字演员，到版权授权、工会协议与片厂AI战略布局。报道显示，AI已从试验性工具转向制片流程中的常态化环节，相关争议与商业机会同步升温，成为行业年度关注焦点。",
+      "fetchDate": "2026-12-15"
+    },
+    {
+      "id": "8698",
+      "title": "Steven Spielberg’s A.I. ARTIFICIAL INTELLIGENCE - Available TODAY on Limited Edition 4K UHD Steelbook - Why So Blu?",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORGQxRjhkNENwaG1TVkh3ZjI3dDRnMUtmWDE2OTZhc0gwUnpRb1dyTVFJQ1VuRG90RGhhcXlhSEVWZE1YbWFUdmJMQkxjd0RZWnQ3OU4wb01zbi1ZY3hfRVk4UVg5NXFlQ1ZVZkZCaUk4aWh5TWxUY1otZ3RNaDhHR2lkUEZUcUVRRjhGYWhVanVhUzRubzR0eFpLbElySXZpOTVDYzY4d1RYaE1wYk00d243UGF6VmdrQVhN?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-15T18:35:04Z",
+      "summary": "斯皮尔伯格执导的科幻经典《人工智能》（A.I. Artificial Intelligence）推出限量版4K UHD钢书盒，即日起发售。影片以未来世界中人造孩童大卫追寻母爱为主线，探讨AI的情感、伦理与人类身份边界，此次高规格重制让这部二十余年前的AI题材代表作以更佳画质再现。",
+      "fetchDate": "2026-12-15"
+    },
+    {
+      "id": "8699",
+      "title": "Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX1dEcl92R2JfZlV1Z0tjanV2Q3NSN1BXb3lIdlFGbXJzamF4QmVyVUhQb0Q4NWRnZmZ5SWk4Rk4yai1QaWxNWVdRVUJGdGhoYnQ1WEp3TXFFZnd2c2x1QXVqQTBFbUloZFY2WnVqRTRlWEVWUVgzUW54RGxjNUJvS1ZJay14WlNTTW44LUwxSXBNUDlJQUc3dXBsZHRqOHdCN0hfc2o5YzV5VmF5QkJHWFZCeHdCY1AtaDZFdUprandxbnFjclpReF95SmhsNVRqbmF4TUFRS29leHVFRkc4ZFZmNXV5RWZ2WG5RUzgycXBIZms2dzRJb25vWVlydw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-15T18:15:01Z",
+      "summary": "《愚人街》一篇投资分析提出一个观点：若只能长期持有一只AI芯片股至2030年，其选择既非英伟达，也非博通。文章认为，AI算力产业链的长期价值不只在GPU与网络芯片，还在被市场低估的其他环节，并据此论证该标的在AI基础设施扩张周期中的成长空间与估值优势。",
+      "fetchDate": "2026-12-15"
+    },
+    {
+      "id": "8700",
+      "title": "Trump rejects global overregulation of AI, says open to guardrails talks with China - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaXdLaXJlZGFiM2gzUnRpYlJMaGVFeFlOdGNIazlGRFdRSVRib1I0RURiVUI2LWdraUlBcUlFNVhKUmVvWWpsUDdId0N2Q1Q5SDdfRU95Qi02eEJrSFE4RFBFQThqZE5oOERKdzY0eTk3OGNlQnkxNmNLRnpPNVNuc1hxaXdKMVg4bW54UUZralpmeHM5UUdaU3hPMzZ5b2RrNXoyRUotVWp0ZlFnSnk1LVAzdnZVdlhfSVJoc3hwWDhzeEZKVEJDVHRUeU5oWWM?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-15T17:37:00Z",
+      "summary": "特朗普公开反对对人工智能实施全球性过度监管，认为层层规则会削弱创新与产业竞争力，同时表示对与中国就AI安全护栏展开对话持开放态度。此番表态延续其强调美国AI主导权、偏好双边或自愿性框架的立场，也令全球AI治理路径的不确定性进一步上升。",
+      "fetchDate": "2026-12-15"
+    },
+    {
+      "id": "8701",
+      "title": "AI agents at Anthropic now outnumber employees 8 to 1 — company's 43,000-agent workforce finishes multi-year projects in months and generates 99% of internal messages - Tom's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQVzVpWXJDb1VPbTVmLUZfU0V3WWxZNXJEN0ZSTGdSNm9VTHBDcVNzb0lHWVREZ2xpd2JJZDB0WmthY2w1ZU0tZjRxRWozUFpZb3JZakRnbnJoalRFeEpvaDZCaDI2S05pR2QwUnlhWjdFejhqZ1MtSlBOZm1LRWNxWURrYWxLS2VZeE8weXh0VjQ0VnhnV1gyQzhHbHpuYklCWEJyc0N1TXE4elRoRWFLc3RYRHN4SlJDUlM1TU1CYlBKdUM3Sm5KX2NGN2psaHVJRVd0ZmEtTm5YdnJoZHFnM0JtMnFETVpGSzYyX19Sa2c1aEtIeE5rNm1OVElzOC1zamFwTjdic2t3dzRmUHk1MHNkU05oanE0STVNZFJzUWZOZTJ5ZkZVX0hGNHI4MEtoczkzdTZ6dXpYWEZJbEJ4RmxtNjFqbHE4WUN0UUIzVjZRV2lBVFBQNw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-15T17:05:00Z",
+      "summary": "Anthropic披露，公司内部AI智能体数量已达员工的约8倍，规模约4.3万个；这些智能体将原本需数年的项目压缩至数月完成，并生成公司99%的内部消息。该数据被视为多智能体大规模部署的标志性案例，说明AI正从辅助工具演变为组织内的主要执行与沟通主体，同时也引出权限、审计与人力角色重构等问题。",
+      "fetchDate": "2026-12-15"
+    },
+    {
+      "id": "8702",
+      "title": "OpenAI gives major warning about a new threat from artificial intelligence - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa2lsY1hFa29uZFdxdlBnMnVJM183T0s0SjBnRUx1endMTWcwRjBtWE10YVdrOGZacW5DQ0Z3RzZQSC1Jbl9QdkNjSDJCSWl6ckpXdlpVeEhJUmw2LV9YXzJEMXNUYnhkOF80VllhNzdsOGJLcXdjOThUREVHS3cyV2FjVXluY0ZEdXhya1NLeWc0NjJrb1ZhUWZuOURyck0?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-15T16:31:00Z",
+      "summary": "OpenAI就人工智能带来的新型威胁发出警告，提示随着模型能力提升与智能体自主性增强，新型滥用与安全风险正在出现，需要行业与监管方提前建立防护与响应机制。报道未展开具体细节，但反映出头部实验室对AI能力扩散过快、恶意使用门槛下降的持续担忧。",
+      "fetchDate": "2026-12-15"
+    },
+    {
+      "id": "8703",
+      "title": "New Jersey Bills Would Bar Defendants From Claiming AI Acted Autonomously to Cause Harm - The National Law Review",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVTJEX1pfZzBsU3dMMlU2b0tOTzg4cXBNRmx6WmFJQzZkMkRiaEE1YVFRMGkzV21GNm1LUmxpZzA5bkcwd28teXBWOThIRllCc0c4VUp0VUZsZEtJRlBaVWtnYTB3ZEY2UjM5TVNwWmdCZVowZ0pDeDFXNWpJaVhST0FHejFBLUk1Q21vQ3NkS3VjZVMtVm8tRGlXM00yWFV4MXhqc3B0bElXaUtQM3BUWXNn0gG3AUFVX3lxTE1NMHUzblUtU2ZoQnF6a1BlTWg0bTA5TFFCdk10Z0pGcFU1c1k2Ml9QanNkWGthRzF4MXRHTXhFZGpLaWgxQUo4dEZzQl9jc1dfcW5oZlFJUTBUaHQteVZ5Q3pMVUlGeXBwZ3pHWDZXd01Ua3FpQzh4OGVFb0JMSjVPTFc4UDk4YkhfWllySkpjQjJ3U2dHdV9aZ2NLLXNHVGtuT3JrWVJUOGFRdXRSVFBETE9TTXVIVQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-15T15:29:40Z",
+      "summary": "新泽西州提出法案，拟禁止被告以“AI自主行动造成损害”为由主张免责，即不得把责任推给系统的自主决策。此举意在应对智能体普及后企业以算法不可控为抗辩的倾向，强化部署方与使用方的责任归属，为AI侵权与产品责任案件提供更清晰的法律依据，并可能影响其他州的立法方向。",
+      "fetchDate": "2026-12-15"
+    },
+    {
       "id": "8679",
       "title": "Nvidia reportedly pauses AI chip shipments to China",
       "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-15T15:11:14Z",
       "summary": "据 TechCrunch AI 报道，英伟达已暂停向中国出货多款 AI 芯片，尽管依据现行美国出口管制法规，这些芯片在技术上属于可售范围。此举意味着英伟达在合规允许的情况下仍主动收紧对华供应，反映其在美中科技博弈与政策不确定性下的谨慎姿态，也可能影响中国客户的算力采购与交付节奏。报道未披露具体涉及的芯片型号、暂停期限及官方回应。",
+      "fetchDate": "2026-12-15"
+    },
+    {
+      "id": "8704",
+      "title": "Hobbyist cracks predicting Russian Cold War-era Doomsday Radio using AI — LLMs absorbed 3,759 logged messages, and 1986 Soviet manual, but message meanings remain obscured - Tom's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPOVlBRXVtQ0hKQVBTZ0dBYXJpTmpHa002X29VYTliSzN2cUxCSXVsb3hfRFVqaWQwSmlkUTNCWVBNQVFieVhRQkJwTjNoVy0yN3JxZUdZNlFraXh4ZXpRNEVlWm1ib1ZORlNZX0FjdTYteGV2YkpxQWE3dm5oNEd1TmF5RUF1REV3cGQtUWVVSzBmQTJtTXNkRk5KejdyQ0FGSFhLRUcwcnN3Ukk0S0FaTEFXTnFrNF9fbHBEMVdXVzR3d0lReWJzRkV1QWdFeHg3dkduOTBNazk0OGJaT01TN3dMLU5YQXdySXZQaVVCYVV4amJfZnUwbVNUYnNzV280SjgtVXZVaXpob0M0dExEYjlGd256TGxleVJ5dzlHbXQ4RlMtQjhabXBLbzNZTHRqTW52dWxZQkNjcGthLTJQbEd1TmgwNk1tcGNQamlKdmN1UjJh?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-15T15:03:14Z",
+      "summary": "据Tom's Hardware报道，一名爱好者利用大语言模型破解冷战时期俄罗斯“末日电台”的预测问题。该模型学习了3,759条已记录的历史播报消息，以及一份1986年的苏联手册，据称已能对电台后续播报进行一定程度的推测与预测。不过，这些消息的具体含义仍未破解，显示出AI在模式识别与语义解读之间的局限：即便能捕捉广播出现的时间与文本规律，缺乏密钥与语境信息仍难以还原其真实内容。",
       "fetchDate": "2026-12-15"
     },
     {
@@ -78229,5 +78328,5 @@
       "fetchDate": "2026-10-24"
     }
   ],
-  "total": 8692
+  "total": 8703
 }
