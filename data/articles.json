@@ -1,6 +1,141 @@
 {
   "articles": [
     {
+      "id": "8721",
+      "title": "Five US states sue American, Chinese AI giants, demand independent safety oversight - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-16T12:51:30Z",
+      "summary": "据路透社报道，美国五个州联合对多家人工智能企业提起诉讼，被告既包括美国本土AI巨头，也涉及中国AI公司，核心诉求是要求对AI模型实施独立的安全监管与第三方审查。诉讼凸显州级政府对现有联邦监管框架的不满，也反映出各方对前沿AI系统潜在风险的警惕。案件可能推动各州层面的AI安全立法与合规要求，对模型开发者的安全评估、透明度报告和披露义务提出更高标准。",
+      "fetchDate": "2026-12-16"
+    },
+    {
+      "id": "8722",
+      "title": "What does Trump's new power over the Copyright Office mean for AI? - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM3JqbVBCZWlxLUlVcm9iMjZqaV82dXZ3ZlRKRUVzZzdueHpnQnpTWldsanltWklKRGVLNktTQ1pkTVl0UHQzN3lLVGVSc214emc2UzhTNlR0Q1BlTGxKQUFhbjg1RjhyWVVJU3lkWGwzcXJxb2dtc212SmlUa0xTRlF2TFFUOGg1TW9TcUd3UHBWLTRGakt4bVByZFh0NFNrMVBFdnN5NW5jVUhQbWc?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-16T12:00:09Z",
+      "summary": "路透社分析特朗普政府获得对美国版权局新的控制权后对AI产业的可能影响。版权局在AI训练数据是否构成合理使用、AI生成内容的可版权性以及登记政策等方面具有关键话语权。行政权力介入或使相关规则走向更具政治性，可能影响模型开发者使用受版权保护语料的法律风险，并改变创作者与AI企业之间的利益平衡。业界正密切关注后续人事与政策调整。",
+      "fetchDate": "2026-12-16"
+    },
+    {
+      "id": "8723",
+      "title": "Boston Schools will filter out Google's AI summaries on student accounts - WBUR",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdG9Camd5QU9ZUV9SM2s2TFlJZFRjMGV6MkxiSGZrVWFMaFpnVlZQWFU3LUlVajhUVHJIdGV6ZjFWU1BvMTNPSzVwbEQ5MFZtek1WbHRoLVF6N3lfdXF5dlpINGt4SXBtRld1WFBFVlRiSnhCWU0wT1U5c1F6aEg1VTVsQUFpMHRBb2U4VHNB?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-16T11:31:31Z",
+      "summary": "据WBUR报道，波士顿公立学校系统将在学生账号中屏蔽谷歌搜索的AI摘要功能。学区方面认为，AI生成的摘要可能包含不准确信息，且会削弱学生检索原始资料、核实信源的能力，同时存在隐私与学术诚信方面的顾虑。此举属于教育机构对生成式AI进课堂的审慎管理，也反映出学校在鼓励技术应用与保护学习过程之间的权衡，预计会有更多学区跟进类似政策。",
+      "fetchDate": "2026-12-16"
+    },
+    {
+      "id": "8724",
+      "title": "Claude Maker Now Has Eight AI Workers For Every Human Employee - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaWxXNVhxT214MmowckpDTS1aZG4xS05kRTRvSFFrMzhrdUxwTms5UmZhTEtJenFzdWhFYktEdmhuWHFMZVRucW16V0t2eFdPaGJZOGs5c21vc0hkVHMtV1ZMRXZRd0h0Vk0tZFF6alZBX3hZQjdZQWlXUW1kcDAxckEwdHV3MWhGQzBTUnhqaUxhanNJRGJOOFRha0FsZFNTNlpMY3RoSEhXNnZQUHNIbm43WmNqcFnSAb8BQVVfeXFMTnZUaGJzaVBSaHpCOTFxQ25abC1oLWVBSGdFcFVMS0hnY3AzUDA4RUlpcFd2MGx5RnRGcFNmeWxYMGtFVG1tdEVDWHZDNFdURWZzRUtpMkhiWXpILWJBQ3A0eVRkdHBJdGRDamJrMk5haEtpZl9yajVmbzlVSzA1ZDFaN1h3cmZUVTk5bmszYzd0Y2dXNmU1dDIyQTR5RGJhMnBMVnhJSjVEWmRIdUhZVmc2SVF2WXVIcXdGVFhtdk0?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-16T11:26:42Z",
+      "summary": "据NDTV报道，Claude开发商Anthropic内部已实现高度自动化，平均每位人类员工对应约八个AI“数字员工”，用于编程、行政和内部流程等任务。这一比例被视为AI原生公司组织形态的样本，显示AI代理正从辅助工具转变为企业内部的常规生产力单元。若该模式被广泛复制，将对岗位结构、管理方式和企业人力成本模型产生深远影响，也引发关于就业替代的讨论。",
+      "fetchDate": "2026-12-16"
+    },
+    {
+      "id": "8725",
+      "title": "The Creative Side of Self-Discovery: Exploring Personal Style with Free AI Image Editor - TechBullion",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR3N1ZVNmSTNJVlRTUGxxZDBuNXBRZVg3OF9xdUxCVFlkWjZBdTNVM0VjMG5mcjV3czFmMjRfRW80WTVyQ2p6elJNRVI4WmExUV90S0dRTVc0aG10S3QxWXdKazN6elJYZWc4UFFRcEt6QU1zM2QyeDRCdm5TTnp6MG1lR1ZMRktZOXAwak5Cd1dNblVQYkRBalVSUVp2R0Vka3VxX0xrOEl3V1VvSGs0WQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-16T11:06:39Z",
+      "summary": "TechBullion刊文介绍免费AI图像编辑工具在个人风格探索与自我表达中的应用。文章强调，借助AI修图、风格迁移和生成式编辑能力，普通用户无需专业设计技能即可尝试不同视觉风格，完成自我呈现与创意实验。此类消费级工具降低了内容创作门槛，推动AI图像编辑向大众市场普及，但同时也涉及肖像、版权与内容真实性等需关注的合规议题。",
+      "fetchDate": "2026-12-16"
+    },
+    {
+      "id": "8726",
+      "title": "India has world's largest AI talent pool with 729,100 professionals: CBRE - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcGJYM2F0ZjBzcV9vYzV1Tm94ay1YUnlMd0pCbjk2dnQydDFlbHJCbk9zWkt1MFVJMkdVY3kyY1RBRTJvVVItcFRPWlJGbXhsdmx0UU92Z3VTZ1VjS0REb3pXeGVoTDlHbWVTeFVxanFTX0RlZFhoYnlVd1RqbWFqek5uZktRUFVOTWNRM2g1OVFpLWlyXzFPZjg2OVhQSGU4R3BpLVpMVTN0UVFTdFJNX1R2bWVoX3R3T2w2bEIwd2ZXWFRIWjNiT2tRdWppSlB4X3hqWXdGanU3MnF4bGtfbUxEZGREZ9IB6wFBVV95cUxOenNQelJrUXBBd0h5MVFLVEt5ODJGeHdEWmozVjhMd0hGQlhEQzJ3UkxaQ2VBV3FpUl9MTmxXQXBOMzZ6a19MMEVPWDNWWTRkZExaSmZ1VVZZaGhQeXlobzlvN3k3YVI4YzUtelF6dW9SZDJibTc2THRJay00LTJpRFlhcFVQLUphYjNmZEhDOXo4NzVzWklmYll4OFpMTGQ5b0k3emJBNjR4MVV1LUdZWHlSQXJUVnNrYzctZEQzTjBnLWtiTnVfdnBkYjVObTA0X09wWmRPbjdibjJ1UG1tVUp2dkhuUjdmaEpr?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-16T10:40:41Z",
+      "summary": "据Business Standard援引CBRE报告，印度拥有全球规模最大的AI人才池，相关专业人员约72.91万人。报告认为，印度凭借庞大工程人才基础、成本优势和持续的技能培训体系，在全球AI人力供给中占据领先地位，成为跨国企业设立研发与交付中心的重要目的地。人才优势能否转化为核心算法与产品创新能力，仍取决于高端研究人才储备、产业生态与本地算力基础设施的完善程度。",
+      "fetchDate": "2026-12-16"
+    },
+    {
+      "id": "8727",
+      "title": "India tops AI talent pool rankings among 15 nations, beats US, China: CBRE - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSUNaZzFOdk93RlF2eGpYMUk0UllNS3U3dlBQZkthaXV4VFFkYUNvTExFMlRDNjlkVjU0bHhhc3Z5TUFDd3F5SmZQY2tfWE0yc2p5MGxYb2JVaUZEelBpWl9oUGVQZWVTMkhpQ2U4cDRna1B4TzJIbENsdFNFME1CU0QzS0dxZkotcFBTNWNQaGg0ejREbGtrRUlOYUstdFVicERWVTAxYURYQXNHQ2plQzk3Mkw2WDltdW1UTVRsSUV6ZE5aaHdtMnlITmxwX0tYWnNUaTRFNjJuWXREYjRwR1Y3cGNUU0FSVHNSd1Y3WHhWd9IB9wFBVV95cUxNVUV2R3RlNTlfTURGUDZWd0pJNFZMeF81Xy1HLURUTC1QUm1JTzV4WXRwX2ppWWxrS294b2UtX3JOZl9XQlNWekg3Z2RTbkVZdmhtYUJNdDZiTUs0emF3R08xeDBLOWhSNy1BOEV2N09QZk9RV2hIOXFJZWVrTmtBT3QyQWdlOURNeURVcm5oSl9KcGJJUTYzOHJVZVJJd0sxTkM4c3ViUzhYZi1vYThxWTFMblhWajlsWFJfMXQ0UHZLdndZYzcwME9IbXh6NTFCTkVSOFNBVVJPVFl3SmpZR251emhxYU16NE4yQjItSTdEYUNLTkVZ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-16T10:19:51Z",
+      "summary": "Business Standard报道，CBRE在15个国家的对比评估中将印度列为AI人才池排名第一，超过美国和中国。该评估综合了AI专业人才规模与相关产业支撑条件。印度以约72.91万名AI专业人员位居榜首，显示其在全球AI人才供应链中的枢纽角色。分析认为，这将增强印度吸引外资研发中心和AI服务外包的竞争力，但高端模型研发与商业化落地能力仍需进一步验证。",
+      "fetchDate": "2026-12-16"
+    },
+    {
+      "id": "8728",
+      "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM3UzNURBQVhORFpuV2VpNlpRMmMzb3dNNmhHQTREMW9YOWZWRGFwZllqZzJSbVYtZnZ1WTBRSVZiYV9SclpyRHloVFBXeVFob0xOdkpMaFJzZ0ZBeE54QTZXTWZ5aTVmSzFpbjd1NHBMbVpOdmtqbWFLZzRCU1R5b0N4M0w2bEHSAYwBQVVfeXFMT05zZUUtaFZwak93al9HczJhZmlTYkhjTlZsc0RfdlZnZkM1TTVpZ2RNcVhvZXpNdEhZRGlSUVhFRnhDd1BOQkdDSEFwX2YxNlM1T1JMWENlU29IcVN6OE1MaG1uejBCdldpOE5SN3Zldk9YQlJEa0U3bnhyZXJxZEhqbnh6d2pXUkc5UjI?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-16T10:08:15Z",
+      "summary": "据CNBC报道，G20峰会宣言纳入了特朗普政府常用的AI相关表述，但在文本中未涉及乌克兰战争与气候变化议题。这显示美方在AI治理话语上的影响力上升，宣言更侧重技术创新、供应链与产业发展等议题。分析指出，AI措辞进入G20成果文件，意味着主要经济体在AI治理方向上存在一定共识空间，但安全监管、数据跨境与地缘竞争等分歧仍待后续机制协调。",
+      "fetchDate": "2026-12-16"
+    },
+    {
+      "id": "8729",
+      "title": "#WATCH | Italian Prime Minister Giorgia Meloni highlighted the importance of keeping humans at the centre of technological progress, saying artificial intelligence cannot replicate human emotions. Speaking at the G20 Summit, Meloni stressed that as AI conti - LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcmxNVC1HaXFsSk5FTXNTQXNLeTFGSzRWaEs5Z0tHS2wzVFJYU1FpZ09mNWFRVzhaOHNfZEFFSDE0QWZtbk5WVFQ5b2l0MUFYMXlwcEY4TDZKOEh6OWJOOE5yeFlQZmFXTTJ6dFYzajBscTQ4SC00Q2ZsV2NjYVAyTURIS3VZT2N5MkpKRjVqc1NHc2FxbEM2Z2tTWHhGSlZ0dDAwRzk5STNpS29UU1JWd3ZjRzdnNjUyY3ZKYg?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-16T10:05:51Z",
+      "summary": "意大利总理梅洛尼在G20峰会上强调，技术进步必须坚持以人为中心，人工智能无法复制人类情感。她指出，随着AI能力持续扩展，政策制定者应确保技术服务于人而非取代人的判断与情感价值。该表态代表了欧洲在AI治理上的价值导向立场，与欧盟强调的人类监督、透明度和基本权利框架相呼应，为G20层面讨论AI伦理与监管提供了欧洲视角。",
+      "fetchDate": "2026-12-16"
+    },
+    {
+      "id": "8730",
+      "title": "AI to reshape banking competition, weaken customer loyalty over next five years: Bain - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSUJoMnMzT3NaVGZVM1JZSTlOY0NVOTlJdmtMZzlIcWE4TkFMX1ZaYnhEQ2dPU010MG1BLXgtbjJUYmJrWktlSGcyYkhwWVVFSnJBdlhIdFBfT1BENTJDSEw0b0MwZ2dNby1RbWtRZ19LUHp0V1ktOXdnSUo2SS1PakM5SHgzZ3R1MGlVVFp6b3ZvMHlhSndQT25EUGluM0V1M3BDVkRNdWtaMUNoMi1qNnloV0M5WnRzMm5IdllTck91ME1CaEItc3BrVFN2aThX?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-16T09:26:00Z",
+      "summary": "贝恩咨询公司发布报告预测，未来五年人工智能将重塑银行业竞争格局，并显著削弱客户忠诚度。AI技术使银行能够更精准地分析客户行为、提供个性化产品，从而降低客户因转换成本而产生的粘性；同时，新进入者借助AI降低服务门槛，加剧同业竞争。报告建议银行主动布局AI能力，重构客户关系管理策略，以应对忠诚度下降带来的挑战。",
+      "fetchDate": "2026-12-16"
+    },
+    {
+      "id": "8731",
+      "title": "AI hiring: India sees 20% surge as IT recruitment falls and fresher jobs remain flat - Firstpost",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZk9SVmc4S1NvaGp5aW5McVdhdU1LaGdGZWx1WVlyVlJaRUZPQmFJaTlaUDRGNmp2Z1M0bWp5aElVVDk1cGo3T05BS2N6bmNwcXRIaGFfUUx3bl9ySFBmcE52cXlfSXB0X3hfdGhhUDVNeUtKbTdqbGpxcUNzdV9VblhYMkpxdksxUTA0T2dFT1M2VUtWT0tLU0xoby1Lcnc1V3VjelJWRExLdTdTYVJ3MTZSVkNJc0JDQlcyUGpJYWZDQ1VoUGfSAcsBQVVfeXFMTTB4czdEX3diVXdUeUg1VU9JdUd5T3FlXzRKNS04NDJkT3I1cUpXb3VrdzBPR016aEFQTWRzN0piRnJ4U1VhaFhWN3A3M3BIel95cm1fYTJZNUxqT2hwNzJ2cVZIUlU5WmZ1NGFTVnp1Zm9Ea18zQnZadzVNMDlqU2xlYjVzdGNaQ3k2dEpaMnRGclpCMlI4SHRJbTJqYUc0aEZGUF83V0VUQktqeFViZ2FoVGluQm44Q1phd3hqZ0I0Y0VUTHV3bmk0TEk?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-16T09:07:52Z",
+      "summary": "印度AI相关岗位招聘量同比增长约20%，成为就业市场的亮点，但同期IT行业整体招聘规模下滑，应届生岗位数量基本持平。这一分化反映出企业正将招聘重心从传统IT开发转向AI应用、数据与模型相关技能，初级岗位需求相对疲软。分析认为，AI人才需求上升与传统IT岗位收缩并存，求职者需加快技能转型以适应结构性变化。",
+      "fetchDate": "2026-12-16"
+    },
+    {
+      "id": "8732",
+      "title": "Before deploying agentic AI, every enterprise needs a ‘Bezos memo’ - CIO",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWkRNWGthaE5oQ2ZHbW5adlV1S3ExaEUtUHRCaTU2Y3pDZXRuTV9kWjBTTUpVZ1MzeGRRcW9rWml1U2kxTU41SkI3aTNZdk1sbXZ6UVRuakVmTnhPS1BkdWExblNCUkFNUUhRWmNXbGxiVzUxOVVDM3p0ZVF4SXpuMnFmam5JVnQ0OHdWTFpCRF9abEp3WHlfeWFZNmF3R1BTbUVUOUtDcw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-16T09:03:09Z",
+      "summary": "CIO刊文指出，企业在部署智能体AI（Agentic AI）之前，应先撰写一份类似亚马逊“贝佐斯备忘录”的清晰文档，明确目标、边界与预期成果。文章认为，自主决策的AI代理会带来责任归属、权限控制与风险治理等新问题，缺乏充分论证便仓促上线容易失控。备忘录机制有助于对齐业务与技术团队，在投入前厘清场景价值、成功指标和退出条件。",
+      "fetchDate": "2026-12-16"
+    },
+    {
+      "id": "8733",
+      "title": "AI agents move into BI’s ad hoc query queue - TechTarget",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNazV4dFNBMzZhcmk1MjlBdkJiZ2JvSURBTmpKN2VIdGRESjgyRU9OTGNUcWFHRDBfV3dZTnNueU9rSXhPZ2ZidjlIT1lsNFBHTl96QUFNSGdCV0VoSnUxUUdZeVFuZG5MVGd6amFxSzVDZXNVd2JmaDlzZ3ItSVNnRGJCRGQyRGk1d1E?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-16T09:00:00Z",
+      "summary": "TechTarget报道，AI代理正逐步进入商业智能（BI）的即席查询队列，用户可以用自然语言提出分析需求，由AI代理自动生成查询、调取数据并解释结果。这一趋势降低了BI工具的使用门槛，让非技术人员也能完成数据探索，但也对数据治理、指标口径一致性和查询结果的可信度提出更高要求。厂商正围绕语义层和权限控制展开竞争。",
+      "fetchDate": "2026-12-16"
+    },
+    {
+      "id": "8734",
+      "title": "Hyundai Motor spin-off Dtonic eyes wider market for high-speed AI data processing - KED Global",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92cjJBZERyVDJmT2RTcGE2bTZCeGlCeWJscWpGM3FIdzY5NzRHc2liWVFVM0I0ZzFta0hVMEFOQnpndEN1ekxWNGhtdGgtaTRTMTktOWhaeEhWdU9XYXBwek1PcklGTDdwdl9jQnZzQ1JJQlhYQllMNm9McVdyU3M?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-16T08:16:00Z",
+      "summary": "现代汽车分拆出来的芯片公司Dtonic表示，将面向更广泛市场推广其高速AI数据处理技术。Dtonic专注于内存处理等高性能计算架构，旨在缓解AI运算中的数据搬运瓶颈，提升处理效率并降低功耗。公司希望从汽车电子领域拓展至数据中心、边缘计算等场景，在AI算力需求快速增长的背景下寻求更大商业空间。",
+      "fetchDate": "2026-12-16"
+    },
+    {
+      "id": "8735",
+      "title": "From Software Engineering to Enterprise AI: Afsar Khan's Two Decades of Technology Leadership - TechBullion",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSmxMSHFNdmlySkdLdTF3RHBmckM3ZTNYQk53OUVkbmRRM1g4aWxqUktWUWtlMFhxZ201ZGx1NHZqVm5URE9rUFlvVDZTVFFqWjhDZG9OcVZiSTFmS3VMdm9yWDVMV1EzM3dDRC1PdVc5R2NTNWRSVUo5aGFtSENQUmpmZnZ2YV9FQjNkTkhaNnZEeEhsZC1MUEVNOXBGRHllNzhlMWtXU21BRGlQQVJVRTkxVGowQWs?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-16T07:49:34Z",
+      "summary": "TechBullion刊文介绍技术管理者Afsar Khan近二十年的职业经历：从软件工程起步，逐步转向企业级AI领域的技术领导工作。文章梳理其在系统架构、团队建设和AI落地方面的经验，强调企业AI成功的关键在于把技术能力与业务场景结合，并重视工程规范、可扩展性与组织协作，为技术人员的职业转型提供参考。",
+      "fetchDate": "2026-12-16"
+    },
+    {
       "id": "8705",
       "title": "More AI agents than employees? Anthropic says artificial intelligence is outnumbering human employees by 8 - The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOai1qRmhmWWZDaFBGZXNzQ3pvOW5kN2ZjM2piS3VwenJXazhzMERxaGFld3FMZktzZG9uRzc0UWIwdUtHVkR2dGpkcHFKNEdjZjFQUlZsX2h6YzlaaS1LaDZYYjB4SU5YckFTdHRMV2tqbXRRRnZuVS1xb2NvZWJDcFVMRzFScTZfX0tjZTFqT01pZzhuRk93dDlCRWpnQTM4UUg3TjlBcFNYbnV6a1YxWm1tejNqZ1p3UjM2U3FmTnZFcVc0ZVFhclQzWUhWQjd6ZmxPZFozZlF5akVzWGUzaHpKNWo1UlNPUHUtaXRSN3A0SC1xMkVxN3FSc2dka0tZS01zbnF0TlA5Z1dMQmZyN1lBbWJXUktNQlHSAZ8CQVVfeXFMTmc3bVF2ZjB5YUQ5RTQ5OXV6VjlqQ2tjSmZtdi1NeE5GT2YwNG5nRk1MYUgwYjB0cjdqVzBRYi1mMFVvQzY4QlZSU3EzX25lOVZVZWs3OG1XRmtkOHNvMVZxei1VLUFCSzhzZmxDUTVRSVFGUU5rYV9CdTdnMUdsN3dzSUpZbFlHNF8wOWdsQ250TklaQncyRFdIM3lHMzJyUlNlNDFNT2l1OHVBd0V5TGx1NU1oQWxYbGtaaHBZUVFJclR4cHZHVXFtZFJVWTg2azFyWWlCcGNpN2IyNXRSTjJYV29TampCRjhNTWJEUjQ0eUk3Sktwbkt0QVVVcHczSFh5X3JXSGROUmIwTWRkNFJpTTRhUXRiTEFFWmVlM2s?oc=5",
@@ -78472,5 +78607,5 @@
       "fetchDate": "2026-10-24"
     }
   ],
-  "total": 8719
+  "total": 8734
 }
