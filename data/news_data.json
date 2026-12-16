@@ -1,90 +1,118 @@
 {
-  "updatedAt": "2026-12-15 20:59:32 UTC",
-  "totalArticles": 12,
+  "updatedAt": "2026-12-16 08:14:00 UTC",
+  "totalArticles": 16,
   "articles": [
     {
-      "title": "A new kind of cyberattack is targeting coding agents",
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "title": "More AI agents than employees? Anthropic says artificial intelligence is outnumbering human employees by 8 - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOai1qRmhmWWZDaFBGZXNzQ3pvOW5kN2ZjM2piS3VwenJXazhzMERxaGFld3FMZktzZG9uRzc0UWIwdUtHVkR2dGpkcHFKNEdjZjFQUlZsX2h6YzlaaS1LaDZYYjB4SU5YckFTdHRMV2tqbXRRRnZuVS1xb2NvZWJDcFVMRzFScTZfX0tjZTFqT01pZzhuRk93dDlCRWpnQTM4UUg3TjlBcFNYbnV6a1YxWm1tejNqZ1p3UjM2U3FmTnZFcVc0ZVFhclQzWUhWQjd6ZmxPZFozZlF5akVzWGUzaHpKNWo1UlNPUHUtaXRSN3A0SC1xMkVxN3FSc2dka0tZS01zbnF0TlA5Z1dMQmZyN1lBbWJXUktNQlHSAZ8CQVVfeXFMTmc3bVF2ZjB5YUQ5RTQ5OXV6VjlqQ2tjSmZtdi1NeE5GT2YwNG5nRk1MYUgwYjB0cjdqVzBRYi1mMFVvQzY4QlZSU3EzX25lOVZVZWs3OG1XRmtkOHNvMVZxei1VLUFCSzhzZmxDUTVRSVFGUU5rYV9CdTdnMUdsN3dzSUpZbFlHNF8wOWdsQ250TklaQncyRFdIM3lHMzJyUlNlNDFNT2l1OHVBd0V5TGx1NU1oQWxYbGtaaHBZUVFJclR4cHZHVXFtZFJVWTg2azFyWWlCcGNpN2IyNXRSTjJYV29TampCRjhNTWJEUjQ0eUk3Sktwbkt0QVVVcHczSFh5X3JXSGROUmIwTWRkNFJpTTRhUXRiTEFFWmVlM2s?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-16T07:42:54Z",
+      "summary": "Anthropic披露，其内部部署的AI智能体数量已约为人类员工的8倍，显示AI代理在企业运营中的规模化应用正在加速。该比例说明多智能体协作已广泛用于代码开发、研究与管理流程，引发外界对组织形态重构、生产力衡量方式和就业结构变化的讨论。业界认为，随着智能体可靠性与成本效率提升，企业将更多依靠AI代理承担可自动化任务，人类员工转向监督、决策与创意环节。"
+    },
+    {
+      "title": "Beyond Data Engineering: How Muskaan Mahindrakar Is Exploring AI Through Research in Smart Transportation and Healthcare - TechBullion",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWnQ1cVVPWGx6ZmF2MllsSGhQQUhHcWVYNGoyWVdXMVhYT2RQdUhueV9sQm5KRTN4R1BhZEdYZ1BxcGt3RGM3S1I1a2ZRS1JzczV0bUcyV3dubGlrQ0h5YVZhc1ZsbU5LUWdZbmdteXFQS0o5ZC1ybzMySDRHX25XZ3A4bUZBNTZGX2stYmsybld1aDJ4NW12ZFVaY0RoQVE3aUEtMC01Sno2NzZpMlZuMW1scWZodjVVeTlmU3MzeXc5dnluV1ViMW13SGtpcHg3YzNpYmZsbC11RWJJ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-16T07:41:32Z",
+      "summary": "TechBullion报道介绍数据工程背景的研究者Muskaan Mahindrakar，她将AI研究与智能交通、医疗健康场景结合。她主张超越单纯的数据管道建设，把数据工程能力延伸到模型研究和应用验证，在交通调度优化、医疗数据分析等方向探索可实施的方案。文章强调跨学科方法和真实场景数据质量的重要性，认为工程实践与学术研究结合，是推动AI在公共领域产生实际价值的关键路径。"
+    },
+    {
+      "title": "Mohamed bin Zayed University of Artificial Intelligence opens applications for Global AI Leadership Program - مكتب أبوظبي الإعلامي",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUmpUem1FR3I2WVppcFp6M1NVc2FaMkpKXzRiNGt6TFUzSTJaTGc5MnREaG4tZTlHbGtNQ180WkNFVlZhT2o2UEs1c05fSGRrcnNkMnNPOHpZams4Y0YxQTlNNGxrck10eDBBc3BONXRKWU9JakZEdGdyQURyLU14cVZWdkYyeEJhTF9leTJTa3hIa2F0ZDFNOTM2d0RIUUl4NHdxaWVQMFVWZGlzVFFVY18teFlVSVUzT1JfSDJabXluSWlKZzhIMWtvYXRSd204SmFLcnAtdXdFekxnVUlLRVRIeWR0dnRGeHc?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-16T07:02:50Z",
+      "summary": "阿布扎比穆罕默德·本·扎耶德人工智能大学（MBZUAI）宣布开放“全球AI领导力项目”申请。该项目面向政府、企业和公共机构管理者，培养兼具技术理解力与战略决策能力的AI领导者，课程覆盖AI政策治理、技术趋势研判和产业实施等。此举体现阿联酋通过人才培养巩固区域AI枢纽地位的布局，也反映全球对既懂技术又懂治理的复合型管理人才需求上升。"
+    },
+    {
+      "title": "Could South Africa’s AI regulation stifle innovation? - https://explain.co.za/",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc2xXNHdUNUU1U0ZTRVVOaGhnOGJBLS1iaUZqWUtuXy1TUEpSSnNoTnNBeGh0cHpMbWV0QThSejRhUHJmVERSV2pUalVMRm9SeXNHS3Exb19NRXFoVzU3U3dzNjZ0ZFlzMUlPMGpIbWF3N0xtLVVDSHp5N041UncwN0FaVWdnU2NyeDVTdHd5OU1PWi1IU25jRVZfb0t6cHNqekZv?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-16T07:01:23Z",
+      "summary": "南非媒体explain.co.za发表文章，讨论该国AI监管框架是否会抑制创新。文章审视监管在数据保护、算法透明度、隐私与风险治理方面的要求，指出合规成本可能给初创企业和中小企业带来负担，但也会带来投资确定性与用户信任。作者建议监管采用风险分级、监管沙盒与灵活调整的方式，在防范危害和鼓励试验之间取得平衡，避免在技术尚未成熟阶段过度约束本土创新。"
+    },
+    {
+      "title": "AI vs Super Intelligence: The Key Difference Explained - HuffPost UK",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ25zc1ZSZWdySmRqZkxTdXR5cnZCUmwyVVhNbDVOR3lWanVfanE2Ykdnc1NBZ2ktVWpyZHk0bGVEb1lpVVo1ZEFtc05qaVN5eDRtOVd6b1NxRlU5UFNNRUVVRFozMTdMbW9CalFtck1md2xORDVJSFc0QTVSWXM0X2ZaVE5lQXVWU3Q3QndGc2M3NV9SV2J5NkwzWWVhSXV6?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-16T07:00:17Z",
+      "summary": "英国《赫芬顿邮报》刊文解析人工智能与“超级智能”的关键区别。文章指出，当前AI多属特定任务或通用能力的窄域或大模型系统，依赖训练数据和算力，不具备自主目标；超级智能则指在绝大多数认知领域全面超越人类、并可能具备自我改进能力的假想系统。混淆两者会放大焦虑或低估风险，文章呼吁在讨论安全、对齐与治理时区分现有能力与未来假设，以更理性评估政策与技术路线。"
+    },
+    {
+      "title": "Brookfield shrugs off AI bubble fears, forecasts prolonged supply crunch - KED Global",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4WHlBc1NwZVFLV1ZCSWhQTVhQVUVzQ1dyWHRBTnhGbmxSMEhVbHRQYU9qM1dPdnJ3aEFyc2ZINWZYSFM2X3dxd1JPVloxelA5MS1lRUZRVkFObVBwSGdIcU82UzdTRW1LVEZhOEJkb2ctaE9oOHAxcUd1Y3lkZlk?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-16T06:50:10Z",
+      "summary": "据韩国经济媒体KED Global报道，资产管理巨头Brookfield表示不认同AI泡沫论，并预计算力与基础设施供应紧张将长期持续。公司认为数据中心、电力与相关重资产的供需缺口短期内难以缓解，仍是长期资本部署机会，因此继续加码相关基础设施投资。该表态反映部分机构把AI投资视为结构性需求，而非短期炒作，与市场对估值过高的担忧形成对照。"
+    },
+    {
+      "title": "Europeans willing to trade AI performance for national control, report shows - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdkg0TDR5aGdTcFIxamRVY2RQY3F1WUtGbjI2azJPZzJxY2dOVGJKLTQyY0dWcXNZNmY2bFcwZFM3VktzaEVxcmk0T1lqSjNvWkJGMlVsSWN5LXpNT3dpSjV1WXlaQ0F4Wk9iZkpXSG5sME05R1NGekdPT3I5U0pkSF9UXzN6aVRNMkFuX0JlbkVtdjMteW9WdG1TZl9DX0xaTUlweGF4TlZnTGR5b3hMRi1vYVphQkU?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-16T06:31:23Z",
+      "summary": "路透社报道的一项报告显示，欧洲民众愿意为“国家掌控”牺牲部分AI产品性能。调查表明，受访者更看重数据主权、本土供应链与监管透明度，即使这意味着使用体验或模型能力有所折中。这一偏好将影响欧洲AI政策与产业路径，推动本土模型、主权云和合规基础设施发展，也对以性能和规模取胜的全球厂商构成竞争压力，意味着市场可能因信任与主权诉求而分化。"
+    },
+    {
+      "title": "'Deepfake' among 100 new AI terms developed for BSL users - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pa1VMOU1GX1FpbFRwU21FTTgtcDlBUDBwMFkzZzIybW5TTVdpV0J2bjcxMjVqSjFQNVo5d2lnRVpOV2tQYjRDcEhWTExGNFJGWDBhT0NJQ1R0M00?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-16T06:21:05Z",
+      "summary": "BBC报道，为英国手语（BSL）使用者开发了100个新的AI相关术语，其中包括“深度伪造”（deepfake）等词。该项目由听障社区与语言专家合作，通过手语创制与标准化，使复杂AI概念能被准确表达，填补技术与无障碍沟通之间的空白。相关术语将用于教育、媒体与公共服务场景，帮助听障群体平等获取AI信息并参与技术讨论，也强调AI普及中的语言包容性。"
+    },
+    {
+      "title": "Britain’s AI Ambition Will Be Won in the Mine, Argues Daniel Seal - TechBullion",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOGhsQ0V3bzV3ZUtVS3ZSS3dKMEdMR2JKLXQwdkdmbVV3bmFWRENRWU5OVXNmLVI3SkdQNXRwTEU1UkNteTQwY1lpdEZ4QVNfcjZ2TzAwcFZ1SHFWV0ZvWjNGdXlCMXNpQUhpWmZQcWZ1ME5pUm4zR1FaRXRyb1J3bnBTWHgtMEltTTdzRl9qV1l3QQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-16T06:01:59Z",
+      "summary": "TechBullion刊文，Daniel Seal认为英国AI雄心最终取决于矿业与关键矿产供应。文章指出，AI发展依赖算力与数据中心，而算力背后是铜、锂、稀土等原材料以及电力与电网建设；若无本土或可靠合作的采矿、精炼与回收能力，英国在AI基础设施上将持续受制于外部供应链。作者主张把矿业与材料战略纳入AI产业政策，强调上游资源安全是维持技术竞争力的基础。"
+    },
+    {
+      "title": "Morning Bid: Santa rally? Don't think he got the memo - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwRTE3bU1HeEFjTThHLXdCZVR1SzgxUC1HUEJLallLTWVpTllyd1R6Q20ySjlUUU5zX19wUDZFZVFJUkM1cWFsQzR1eGRUc1BRTjhnT1VlQVZSNms5OUJYQll0cXhBckJvN2hYbEFQbXhRdV9qSUgwWGRvRm1nTU0?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-16T05:36:24Z",
+      "summary": "路透社市场专栏Morning Bid以“圣诞行情？恐怕没收到通知”为题评述年末市场情绪。文章指出，在利率预期反复、流动性偏薄与获利了结压力下，传统的年末上涨行情迟迟未现，AI相关科技股的高估值与资本开支担忧成为市场波动的重要来源。作者提示投资者关注宏观数据与政策信号，并指出AI交易仍主导风险偏好，任何预期变化都可能放大跨资产波动。"
+    },
+    {
+      "title": "Nvidia vs. Micron: Which Artificial Intelligence (AI) Stock Is the Better Buy Right Now? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPa1VZWmRIcFRpSXBrcTEwNXF4dldjdVZ1cE13VDFQN3JjRXlfNTRYc2hHeFpkQ1lxMnp0TEM4V29KTWdQUkhLbXJ3QjVtTTYyeEdGNm81ckEzYTVxNTVNUkYxbmlKVDFMS3FXMW5uVFd4enVIQXloc1FVNEFpdzVhVlExVEd6MTJFTGVsMzZUTHFhVDVXNHo3MklIVHNSWXZ4b0l1OXk0R2JvaGRKLVRmVmhqSDNNNk1sZllPTHlVVGdwQTdabV9MTldTb2M0RzkzUXJ5T3MxaWxCaWJtQVY1aWdyazN6bERxM3BvVmFVcUZvOVdhWXpFcTdQU25XZw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-16T05:22:11Z",
+      "summary": "《环球邮报》刊文比较英伟达与美光两只AI概念股的当前投资价值。文章围绕两家公司的业务定位展开：英伟达是AI算力核心供应商，凭借GPU与CUDA生态在数据中心市场占据主导；美光则是存储芯片厂商，受益于AI服务器对高带宽内存（HBM）的旺盛需求。分析从增长动能、估值水平、盈利确定性等维度权衡二者谁更值得买入，反映出市场在算力龙头与存储受益股之间的配置分歧。"
+    },
+    {
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
       "source": "TechCrunch AI",
-      "publishedAt": "2026-12-15T20:49:47Z",
-      "summary": "安全研究人员披露一种针对编程智能体的新型网络攻击：攻击者通过篡改目标项目的配置文件实施感染，而这类文件会在AI智能体每次启动会话时被自动读取，从而在无需用户交互的情况下持续影响智能体行为。该手法凸显了智能体工程化落地中的配置层安全风险，提示开发者需对配置来源、权限与完整性校验加强防护。"
+      "publishedAt": "2026-12-16T03:42:00Z",
+      "summary": "TechCrunch报道，Meta在将Instinct从WhatsApp平台移除后，把旗下Muse应用引入印度市场。报道指出，Muse在印度上线初期仅提供iOS版本，暂未覆盖安卓用户。此举被视为Meta在印度这一全球最大移动用户市场推进AI产品布局、抢占用户入口的举措，而WhatsApp作为其十亿级用户的超级应用渠道，相关应用调整也凸显了内部产品与平台策略的取舍。"
     },
     {
-      "title": "Will a cuter robot get physical AI into homes faster?",
-      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-15T20:28:45Z",
-      "summary": "机器人初创公司Tuesday Labs押注“可爱化”路线，认为外形亲切、易于产生情感联结的家用机器人，将比类人形的“终结者”式产品更快进入家庭市场。其思路是降低用户对实体AI的心理门槛与安全顾虑，以陪伴和轻量交互场景切入，从而加速具身智能在消费端的普及与商业验证。"
-    },
-    {
-      "title": "AI agents are running into a busywork problem",
-      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-15T19:48:51Z",
-      "summary": "随着多智能体协作（agent swarm）规模扩大，业界开始遭遇“忙碌工作”困境：智能体群体虽能完成令人瞩目的任务，但其实际产出难以量化和核查，大量调用与交互可能只是空转。这暴露出多智能体系统在任务拆解、进度可观测性、结果验证与成本效率方面的短板，需要更完善的评测与治理机制。"
-    },
-    {
-      "title": "The 10 Biggest AI Stories in Hollywood of 2026 - Variety",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yUDBOcnVZZUFqQ1ZFelQwT1RWMjJGNlZOdEVGaWhoYjl6NzVGVXNISExPYlJXeXhOZFhTVTVMMzkwejE5YWVFajFYZkYyandvZXJ3NFpscy1FVHpadS1RUkZfdEYyOFpvcGh6WA?oc=5",
+      "title": "A.I. Artificial Intelligence 4K UHD Review: A New Look for a Sci-Fi Classic - - Nuke The Fridge",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOelBBNFo0aVZONjg3OFFZUGxJZE4tMlRiNGp1dzdoRGFoQVlRTk5HdF9ldlVZbWx3bElVTXdRZnpBakItWGFuTi1yNlhHVnNlYXgzZHVwTWtnWDFZTEU5U3ZnQmVURjJoSlR5NFdKQjNjaWV3ejM1cU1UWlZlX2Q2MkhTc3REQm9wME9pakZrQldBb1Jmd3ZMamdXTlg1UTRs?oc=5",
       "source": "Google News AI",
-      "publishedAt": "2026-12-15T19:45:00Z",
-      "summary": "Variety盘点2026年好莱坞十大AI相关事件，聚焦生成式AI对影视工业的持续冲击：从剧本创作、视觉特效、配音与数字演员，到版权授权、工会协议与片厂AI战略布局。报道显示，AI已从试验性工具转向制片流程中的常态化环节，相关争议与商业机会同步升温，成为行业年度关注焦点。"
+      "publishedAt": "2026-12-16T03:08:01Z",
+      "summary": "Nuke The Fridge发布影评，评述斯皮尔伯格2001年科幻经典《人工智能》（A.I. Artificial Intelligence）的4K UHD发行版。该片由库布里克生前酝酿、斯皮尔伯格执导，讲述机器男孩大卫追寻母爱与身份认同的故事，被视为探讨AI伦理与人性的标志性作品。评论关注此次4K修复在画面分辨率、色彩与音效上的提升，认为新版本为这部科幻经典带来了更契合当代视听标准的观感。"
     },
     {
-      "title": "Steven Spielberg’s A.I. ARTIFICIAL INTELLIGENCE - Available TODAY on Limited Edition 4K UHD Steelbook - Why So Blu?",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORGQxRjhkNENwaG1TVkh3ZjI3dDRnMUtmWDE2OTZhc0gwUnpRb1dyTVFJQ1VuRG90RGhhcXlhSEVWZE1YbWFUdmJMQkxjd0RZWnQ3OU4wb01zbi1ZY3hfRVk4UVg5NXFlQ1ZVZkZCaUk4aWh5TWxUY1otZ3RNaDhHR2lkUEZUcUVRRjhGYWhVanVhUzRubzR0eFpLbElySXZpOTVDYzY4d1RYaE1wYk00d243UGF6VmdrQVhN?oc=5",
+      "title": "Trump, Xi and Europeans differ over global AI rules - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5",
       "source": "Google News AI",
-      "publishedAt": "2026-12-15T18:35:04Z",
-      "summary": "斯皮尔伯格执导的科幻经典《人工智能》（A.I. Artificial Intelligence）推出限量版4K UHD钢书盒，即日起发售。影片以未来世界中人造孩童大卫追寻母爱为主线，探讨AI的情感、伦理与人类身份边界，此次高规格重制让这部二十余年前的AI题材代表作以更佳画质再现。"
+      "publishedAt": "2026-12-16T03:05:47Z",
+      "summary": "路透社报道，美国、中国与欧洲各方在全球人工智能规则制定上存在明显分歧。特朗普政府、中国领导人习近平与欧洲方面在AI监管路径、安全标准与治理框架等问题上立场不一，反映出围绕技术主导权、数据与产业利益的博弈。报道凸显当前国际社会在AI规则协调上面临挑战，各方更倾向于各自推进治理方案，全球统一标准的形成仍存较大不确定性。"
     },
     {
-      "title": "Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX1dEcl92R2JfZlV1Z0tjanV2Q3NSN1BXb3lIdlFGbXJzamF4QmVyVUhQb0Q4NWRnZmZ5SWk4Rk4yai1QaWxNWVdRVUJGdGhoYnQ1WEp3TXFFZnd2c2x1QXVqQTBFbUloZFY2WnVqRTRlWEVWUVgzUW54RGxjNUJvS1ZJay14WlNTTW44LUwxSXBNUDlJQUc3dXBsZHRqOHdCN0hfc2o5YzV5VmF5QkJHWFZCeHdCY1AtaDZFdUprandxbnFjclpReF95SmhsNVRqbmF4TUFRS29leHVFRkc4ZFZmNXV5RWZ2WG5RUzgycXBIZms2dzRJb25vWVlydw?oc=5",
+      "title": "G20 declaration calls AI \"Super Intelligence\" out of \"respect for US presidency\" - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSm5DZDZlOXNrbW8zT0lEdWIxNks3ZUdadUxQVkVBYTMwYkQ0WG1XR2dtUWtyd2NrS1JMQ1FHWnhLdll1QUlreEQwMlhodTNSeHU1RGVpRmF6TWRVWE9mTDl0UXpBSWw4NXlwMXhLdUVpMDk2R2hOT1dMdUZTZlVWVER3Yk1yblZ4ZktCdGJlYjdnSVc5V0wxQnBZdEdoSGVhQUNsZFB2NHFfUmtGSkJiUjB6aGJtOGp4bC10WHY5VjZRSkRqZkY4?oc=5",
       "source": "Google News AI",
-      "publishedAt": "2026-12-15T18:15:01Z",
-      "summary": "《愚人街》一篇投资分析提出一个观点：若只能长期持有一只AI芯片股至2030年，其选择既非英伟达，也非博通。文章认为，AI算力产业链的长期价值不只在GPU与网络芯片，还在被市场低估的其他环节，并据此论证该标的在AI基础设施扩张周期中的成长空间与估值优势。"
+      "publishedAt": "2026-12-16T02:41:00Z",
+      "summary": "ANI News报道，G20宣言将人工智能表述为“超级智能”（Super Intelligence），并称这一措辞是出于对美国轮值主席国身份的尊重。该表述引发外界关注，因为它偏离了国际文件中通常使用的“人工智能”或“先进AI”等中性提法。报道指出，这一用词选择体现了外交文件在措辞上兼顾各方立场、照顾主办方关切的特点，也折射出AI议题在高层政治沟通中的话语敏感性。"
     },
     {
-      "title": "Trump rejects global overregulation of AI, says open to guardrails talks with China - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaXdLaXJlZGFiM2gzUnRpYlJMaGVFeFlOdGNIazlGRFdRSVRib1I0RURiVUI2LWdraUlBcUlFNVhKUmVvWWpsUDdId0N2Q1Q5SDdfRU95Qi02eEJrSFE4RFBFQThqZE5oOERKdzY0eTk3OGNlQnkxNmNLRnpPNVNuc1hxaXdKMVg4bW54UUZralpmeHM5UUdaU3hPMzZ5b2RrNXoyRUotVWp0ZlFnSnk1LVAzdnZVdlhfSVJoc3hwWDhzeEZKVEJDVHRUeU5oWWM?oc=5",
+      "title": "AINext Awards & Conference Las Vegas 2027: Where AI Leaders, Innovators and Decision-Makers Shape the Future of Artificial Intelligence - Cryptopolitan",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMElCRHNORFktdGUxMkJMWkV0VHpsV2VwZll2SWFjSHpPa2hTdmZJbUhtdnJZcXJjcVdMNmR3aHI5TE1BX2JJQWV4LW8yRHFRaEVvLVU3YkpwbWVhUXl0QlB0RElQUmJxOGQ4X0RhZU03dy1sZXp2RXNUZ3Z6X3VXbkdCN2gzQ1RhT3E5ZkF4MWVLbENjdlBoY1EzXzYtU3dxN1hQbGJ0WnBJMERkOXdlNHhnOVo1cmV5QS1kTlItTnpmUDB4cEtQY1VaZUlfRlRSX0xnc0xaQTR0MHVoNUhybm5VMGlhMV9kM08wSVZjckRkU1FM?oc=5",
       "source": "Google News AI",
-      "publishedAt": "2026-12-15T17:37:00Z",
-      "summary": "特朗普公开反对对人工智能实施全球性过度监管，认为层层规则会削弱创新与产业竞争力，同时表示对与中国就AI安全护栏展开对话持开放态度。此番表态延续其强调美国AI主导权、偏好双边或自愿性框架的立场，也令全球AI治理路径的不确定性进一步上升。"
-    },
-    {
-      "title": "AI agents at Anthropic now outnumber employees 8 to 1 — company's 43,000-agent workforce finishes multi-year projects in months and generates 99% of internal messages - Tom's Hardware",
-      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQVzVpWXJDb1VPbTVmLUZfU0V3WWxZNXJEN0ZSTGdSNm9VTHBDcVNzb0lHWVREZ2xpd2JJZDB0WmthY2w1ZU0tZjRxRWozUFpZb3JZakRnbnJoalRFeEpvaDZCaDI2S05pR2QwUnlhWjdFejhqZ1MtSlBOZm1LRWNxWURrYWxLS2VZeE8weXh0VjQ0VnhnV1gyQzhHbHpuYklCWEJyc0N1TXE4elRoRWFLc3RYRHN4SlJDUlM1TU1CYlBKdUM3Sm5KX2NGN2psaHVJRVd0ZmEtTm5YdnJoZHFnM0JtMnFETVpGSzYyX19Sa2c1aEtIeE5rNm1OVElzOC1zamFwTjdic2t3dzRmUHk1MHNkU05oanE0STVNZFJzUWZOZTJ5ZkZVX0hGNHI4MEtoczkzdTZ6dXpYWEZJbEJ4RmxtNjFqbHE4WUN0UUIzVjZRV2lBVFBQNw?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-15T17:05:00Z",
-      "summary": "Anthropic披露，公司内部AI智能体数量已达员工的约8倍，规模约4.3万个；这些智能体将原本需数年的项目压缩至数月完成，并生成公司99%的内部消息。该数据被视为多智能体大规模部署的标志性案例，说明AI正从辅助工具演变为组织内的主要执行与沟通主体，同时也引出权限、审计与人力角色重构等问题。"
-    },
-    {
-      "title": "OpenAI gives major warning about a new threat from artificial intelligence - The Independent",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa2lsY1hFa29uZFdxdlBnMnVJM183T0s0SjBnRUx1endMTWcwRjBtWE10YVdrOGZacW5DQ0Z3RzZQSC1Jbl9QdkNjSDJCSWl6ckpXdlpVeEhJUmw2LV9YXzJEMXNUYnhkOF80VllhNzdsOGJLcXdjOThUREVHS3cyV2FjVXluY0ZEdXhya1NLeWc0NjJrb1ZhUWZuOURyck0?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-15T16:31:00Z",
-      "summary": "OpenAI就人工智能带来的新型威胁发出警告，提示随着模型能力提升与智能体自主性增强，新型滥用与安全风险正在出现，需要行业与监管方提前建立防护与响应机制。报道未展开具体细节，但反映出头部实验室对AI能力扩散过快、恶意使用门槛下降的持续担忧。"
-    },
-    {
-      "title": "New Jersey Bills Would Bar Defendants From Claiming AI Acted Autonomously to Cause Harm - The National Law Review",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVTJEX1pfZzBsU3dMMlU2b0tOTzg4cXBNRmx6WmFJQzZkMkRiaEE1YVFRMGkzV21GNm1LUmxpZzA5bkcwd28teXBWOThIRllCc0c4VUp0VUZsZEtJRlBaVWtnYTB3ZEY2UjM5TVNwWmdCZVowZ0pDeDFXNWpJaVhST0FHejFBLUk1Q21vQ3NkS3VjZVMtVm8tRGlXM00yWFV4MXhqc3B0bElXaUtQM3BUWXNn0gG3AUFVX3lxTE1NMHUzblUtU2ZoQnF6a1BlTWg0bTA5TFFCdk10Z0pGcFU1c1k2Ml9QanNkWGthRzF4MXRHTXhFZGpLaWgxQUo4dEZzQl9jc1dfcW5oZlFJUTBUaHQteVZ5Q3pMVUlGeXBwZ3pHWDZXd01Ua3FpQzh4OGVFb0JMSjVPTFc4UDk4YkhfWllySkpjQjJ3U2dHdV9aZ2NLLXNHVGtuT3JrWVJUOGFRdXRSVFBETE9TTXVIVQ?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-15T15:29:40Z",
-      "summary": "新泽西州提出法案，拟禁止被告以“AI自主行动造成损害”为由主张免责，即不得把责任推给系统的自主决策。此举意在应对智能体普及后企业以算法不可控为抗辩的倾向，强化部署方与使用方的责任归属，为AI侵权与产品责任案件提供更清晰的法律依据，并可能影响其他州的立法方向。"
-    },
-    {
-      "title": "Nvidia reportedly pauses AI chip shipments to China",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-15T15:11:14Z",
-      "summary": "据TechCrunch AI报道，英伟达已暂停向中国发运多款AI芯片。值得注意的是，在美国现行出口管制规则下，这些芯片在技术上仍属允许销售范围。此举反映出英伟达在监管不确定性下的审慎态度：主动收紧出货，可能是在等待政策明确、避免触碰合规风险，也可能是为后续审批预留缓冲。中国市场是英伟达的重要营收来源，暂停发运将影响其在华渠道与客户供应节奏，并可能波及本地AI算力部署进度；同时，中方也可能对此作出相应反应。"
-    },
-    {
-      "title": "Hobbyist cracks predicting Russian Cold War-era Doomsday Radio using AI — LLMs absorbed 3,759 logged messages, and 1986 Soviet manual, but message meanings remain obscured - Tom's Hardware",
-      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPOVlBRXVtQ0hKQVBTZ0dBYXJpTmpHa002X29VYTliSzN2cUxCSXVsb3hfRFVqaWQwSmlkUTNCWVBNQVFieVhRQkJwTjNoVy0yN3JxZUdZNlFraXh4ZXpRNEVlWm1ib1ZORlNZX0FjdTYteGV2YkpxQWE3dm5oNEd1TmF5RUF1REV3cGQtUWVVSzBmQTJtTXNkRk5KejdyQ0FGSFhLRUcwcnN3Ukk0S0FaTEFXTnFrNF9fbHBEMVdXVzR3d0lReWJzRkV1QWdFeHg3dkduOTBNazk0OGJaT01TN3dMLU5YQXdySXZQaVVCYVV4amJfZnUwbVNUYnNzV280SjgtVXZVaXpob0M0dExEYjlGd256TGxleVJ5dzlHbXQ4RlMtQjhabXBLbzNZTHRqTW52dWxZQkNjcGthLTJQbEd1TmgwNk1tcGNQamlKdmN1UjJh?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-15T15:03:14Z",
-      "summary": "据Tom's Hardware报道，一名爱好者利用大语言模型破解冷战时期俄罗斯“末日电台”的预测问题。该模型学习了3,759条已记录的历史播报消息，以及一份1986年的苏联手册，据称已能对电台后续播报进行一定程度的推测与预测。不过，这些消息的具体含义仍未破解，显示出AI在模式识别与语义解读之间的局限：即便能捕捉广播出现的时间与文本规律，缺乏密钥与语境信息仍难以还原其真实内容。"
+      "publishedAt": "2026-12-16T02:36:50Z",
+      "summary": "Cryptopolitan报道，AINext Awards & Conference将于2027年在拉斯维加斯举办，定位为汇聚AI领域领导者、创新者与决策者的行业盛会。活动预告显示，大会将围绕人工智能未来发展方向展开，涵盖奖项评选与会议交流，旨在搭建技术展示、产业合作与趋势研判的平台。报道将其描述为AI从业者与投资决策者的重要聚集场合，凸显行业对线下高端交流与生态对接的需求。"
     }
   ]
 }
