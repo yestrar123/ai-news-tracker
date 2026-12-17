@@ -1,83 +1,97 @@
 {
-  "updatedAt": "2026-12-17 03:49:24 UTC",
-  "totalArticles": 11,
+  "updatedAt": "2026-12-17 07:55:45 UTC",
+  "totalArticles": 13,
   "articles": [
+    {
+      "title": "Child-safe AI explained: 7 things every student and parent should know about artificial intelligence - Education Times",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQM0J3ZTE5cUtlRzdFNVVLSS1oYlZuaEw4Y1NLeHNpWEw3RXlLUlZZUlljbjR6ajlFT0dNVjVlTlY0MVNrUV9iaDhsQVBKRXNrXzZUMXp3OXV6amdJZ21xWjJtWFItaUxEZGtoQjVZR1NUNnJDV0pGT3lGUmNtZGZSM3ZPY0JTRy1yUkpaZFZ1Rnc1ZDZXU2RvQlVnTEFRMHdsOTJ3VmtNSG1mREdjXzlPVEx4Z1RWSUFpQ3JRSld6Y1RmRE5Yano4OE5tendYVF95S1prTjhFQ1NyTFJIM1I4dHBEdTRQbFQtUHRGWnh0YmhCQkJkNWhPd9IB_gFBVV95cUxNalZRWlktbEQ0MWx4ZnM1MDZjS2pud2Z0RE5aU09YVHVhMjR3b3A2N3lVMHNjZ2pEWWM5azZsWEVNcXpMbHEzTmlTZXJ5amFFVGx0b3UtUjBSV1lVVmdBWFgyMHFqbV95LW1oSERfSVVjd2N6UFFqaTJMUWFkUWZVZE5wMUNTd3hWTGVNUVhYZ1lnV282cFpfelpoSUhMVWJadEExOXl5UkJnOUFkOUVyWEkyYW9BXzEybF9DaHVaMUtOYnBRTG5rdm1MXzNEVFE0Z3RySmdvOUlPdUpybTF4M1Z2Zm9vVk81cVAydk04aFl2eDhlT2RtYi1lcTJEQQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-17T07:38:00Z",
+      "summary": "印度《教育时报》面向学生和家长梳理了使用人工智能时应注意的七项要点，核心包括：未成年人接触生成式AI时需关注隐私与数据保护、识别虚假信息与幻觉内容、避免过度依赖影响独立思考，以及家长和学校应通过适龄引导、使用规则和内容过滤进行管理。文章强调，儿童安全AI不仅是技术过滤问题，还需家庭、学校与平台共同建立透明、可解释的防护机制。"
+    },
+    {
+      "title": "Abu Dhabi rolls out AI-powered hotel check-in system, cutting identity verification time to under two minutes - Gulf Business",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSl9iZzRNdkdoanZGTWRPVmJMRW1YakNpTlZlVG9VMDJIU1FsLTVGUEl6OGF1NkZOVmxCVF84NWtWWmRTS3BBdi1KdkRrODVnVnNhTGt6RFZSNGVQbzQ1UC1Ub0ZCUkhPMW5ua1hscmw4R3h3TVd3MU5qaTQtQ1kzSW5EWVNJNWtjTXhCbWliTkNfNDZYV08waDM4Vi1QejdtOFh6bFlQOE1FYzF5VzlFSDkxbnZRTjF4c0pNbmR5SUFtbC1pZm5vMVdfSk1aeUc2b0JrajFLVERGQl82ZHFyZ0NwbVJSdk84QXVyR0hRSkFJRjB5WklTY2FR?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-17T06:56:54Z",
+      "summary": "阿布扎比正式推出AI驱动的酒店自助入住系统，通过人脸识别与证件信息自动比对完成身份核验，将入住登记时间压缩至两分钟以内。该系统旨在减少前台排队、提升旅客体验，并与当地身份认证基础设施对接，兼顾安全与效率。此举被视为阿布扎比推动智慧旅游和公共数字服务升级的一部分，也为酒店业规模化部署生物识别验证提供了参考样本。"
+    },
+    {
+      "title": "Gemini Live Duplex 1: Google's New AI Is Like Iron Man's Jarvis, Can See, Hear And Talk - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQXhDcjRoWUZxMU8zanRJZVo5OGFEV3NhQzJOcExoOS12QktUWFBQOHpKX1UzQTZLem52N0UzSXp1U0M4aDdaTUFGR3I5QmthS2cwNFpkMVNkWWthcmo0MnR5MjA1enl4VmlBV2dvWkFvVjlGV05IcEpodnRlSUtkRGNUcGVrSGlxNG52b0IteFJlNFQ1d2J2aDJNcVFNQ2c0VW1aZXNwQUc2X0NFdTd0STNPRnRWa1gwcHhKOEJIa3ExYzQxdjRMakxiOHo5VnQ2OFE?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-17T06:24:38Z",
+      "summary": "谷歌推出Gemini Live Duplex 1，被媒体形容为“钢铁侠中的贾维斯”：它具备实时视觉、听觉与语音交互能力，可同时理解摄像头画面和环境声音，并以自然对话方式回应，实现多模态的连续交流。相比传统语音助手，其端到端实时处理能力更强调低延迟和拟人化交互，预示着AI助手从问答工具向可感知环境的伴随式智能体演进。"
+    },
+    {
+      "title": "AI is about to take down banks – Artificial Intelligence pioneer - Blueprint Newspapers",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZVZFRmtrV3BqZlJBYV9ySE1OYzFIN1U4VFEyUXVZWk54QVMxa1UzLVkwSlh4eEtvSmJUamRfMTBTZTZpWmtzVmtMN3JGaEpQWkN6ZFlnTEk5eGZWanV4LVVXbzJxRFR2SWV0Tm1yQVplazk5QXMwcmxEMUVrZkdMcWw2RkJ6clpna2RFUQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-17T05:52:45Z",
+      "summary": "一位人工智能先驱公开警告，AI技术即将对银行业构成冲击，可能重塑支付、信贷、风控和客户服务等核心环节。其观点认为，具备自主决策与实时数据处理能力的AI系统将削弱传统银行的中介地位，降低金融服务门槛，同时带来模型风险、监管滞后与安全漏洞等新挑战。银行业需加快技术转型并重建合规与风控体系，以应对潜在的结构性变革。"
+    },
+    {
+      "title": "BohemiaX AI Announces Focus on Business Artificial Intelligence, Automation and Digital Transformation - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR3g3bFI2b0NzQ3UxTXE4d2xmQkowMjNHUnVzc2pDR3d6VVk0YmY2OUU3TG5sWG94bjFWUFVFUDVWaFNBdjBpV2ZMYTkwZ19QRndZNW1WSXdrRlN6X3hLZEE1VjFFUlhWU0FINFVlOXQxOGZMaFFKMm1wczJIQnNubVBOenc3cmpIcENsU2hsUUZhZ0JLeHlnUnVFLWNsSm9QWnl0YkpHZUR6cDZZaVM1eDRYOWFXMmdiVm9OTENSM1lROGFpZUVnSzd5THVZTE82MXlEdXNLUQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-17T05:50:11Z",
+      "summary": "BohemiaX AI宣布将业务重心转向企业级人工智能、自动化与数字化转型，面向商业客户提供AI驱动的流程优化和数字化解决方案。公司表示，将围绕业务自动化、数据分析与智能化运营构建产品与服务，帮助企业降低人工成本、提升决策效率。此举反映出AI创业公司正从通用工具转向垂直行业落地，以企业级场景作为主要增长方向。"
+    },
+    {
+      "title": "16 Top Artificial Intelligence Companies in Chicago - Built In Chicago",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zY1RZSjBXdUZuWUJsbEhrdTBDbjU5S19wVkFTM1RvNkQ0MDdtMXczUV9zQUJhRUMzZl9GV1JiRnpHLW5oRWZzc21FTHA0UW1Tb2Z5UDZmd1hHVzRjOEZvLVFHTnVzb0xEaGdBQg?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-17T05:49:30Z",
+      "summary": "Built In Chicago发布芝加哥16家顶尖人工智能公司榜单，涵盖企业AI应用、数据分析、自动化、机器学习平台等方向，展示当地AI创业生态的多元布局。榜单旨在帮助求职者和企业了解芝加哥AI产业的人才需求与技术分布，也反映出除硅谷之外，美国中部城市正依托制造业、金融和物流基础，形成面向行业落地的AI产业集群。"
+    },
+    {
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17T04:53:24Z",
+      "summary": "TechCrunch报道AI视频初创公司Higgsfield的快速增长路径，其联合创始人介绍了推动公司扩张的核心因素，以及在竞争激烈的AI视频生成赛道保持领先的策略。文章聚焦该公司如何围绕视频生成模型构建产品与商业化能力，应对算力成本、内容版权和同质化竞争等挑战，为观察AI视频从技术演示走向规模化商业应用提供了案例。"
+    },
+    {
+      "title": "Google rolls out Gemini Titanium as AI-driven cyber threats raise security concerns - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd1NYRzUwXzltLV9kb0wzdFd0cFU4STBpLVY3RGZoTmgyTTVXcElBUkFsMjc0ZC05WTBkYVJ2aTN3VWRCXzc4NVhqT0xuVjRmUER2R0N1a216aVdqZUJyVWN6c0xud1FPbGVmRDU3cDJaSElGTnVTc2Zjak9BOVpvSHNjRVpmelN3emFOWWRVWXVVc2x3SE8yMGJ6X0J3aXdrMXdDSzZzbmtBdzdaLVJjRUs0TVhoTk1yVzVsdFo0bHIyNFdQbVpRaGNIeFAtUXhU?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-17T04:27:00Z",
+      "summary": "在AI驱动网络攻击日益增多的安全背景下，谷歌推出Gemini Titanium，强化面向网络安全场景的AI能力。该产品据称可辅助威胁检测、攻击分析与安全运营，帮助企业应对自动化、规模化的高级网络威胁。报道指出，随着攻击者利用大模型提升钓鱼、漏洞利用和恶意代码生成效率，安全厂商正将AI同时作为防御工具和新的风险来源加以布局。"
+    },
+    {
+      "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-17T03:10:51Z",
+      "summary": "美国多个州对OpenAI及其他AI公司提起诉讼，指控其在推出相关技术时存在风险披露不足、产品设计对未成年人保护不力等问题，认为这些“危险技术”在缺乏充分安全保障的情况下进入市场。案件反映出监管与司法层面对生成式AI责任的关注正在上升，可能对未来AI产品的发布流程、安全评估与合规义务产生重要影响。"
+    },
     {
       "title": "Character.AI gets court approval to sell its business for $25 million - The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQUVPTnQySnhldzU0a2VscTluNjB2OHAxZlp1Mjh5Zi1yMUtTaV9fOFFaNWozblYxczZ6amxWcXEzVVpiNGZ5ejBOTGFHcTVaUldJRXR1bTdERExVVWIwZFo3MW1TUWJJMUNLanlSZWtfUkxUT3M0ZnRaYmxoQW9naUFBU05CemJjYjFtc0ctb3ZJaXJBeFpJTWFxNkNxc28zLXRZNFJNQ0FYcHA3NVRWRktBeVNLczZRTE9qbXNKVjhtS0tMcGZDZFhLTXEzOEpaY2FmbzdxVkk2UXdHZ19PRVJ6NUhIQdIB6wFBVV95cUxQTnMtdHQ3Q1dicGRxYjFsdzlVaUlZS3o5QTV1ajZJVVJxdkRvLTVKNUtXZGwtMVRYRW4tRHNxeHg2OTNvdkw5b0VHYUFrMk9VYXNJdlZnRUY5dXhDdUdVTVdELWtlRDIwcDk4WXYwQ1A2NGRXdHBBODd1WkI2Tm9vVGlmYlpfRDFFYUY1YktiZjBRTU9SSDBuN1ZvcXQ2bEJiUjhtNDNzanNtUnh2ZDJHUW05QTNtVGtBV2F2eldycTZrNFlya3RKMHJrZzZrM25QYnlIZHBsTkFiaDMwZzM2OFJGd2hyUkhYb0k4?oc=5",
       "source": "Google News AI",
       "publishedAt": "2026-12-17T03:08:15Z",
-      "summary": "据《经济时报》报道，AI角色对话平台Character.AI已获法院批准，以2500万美元出售其业务。此举被视为公司在监管审查与诉讼压力下推进资产重组的关键一步。交易获批后，其对话产品与用户资产将转移至新的持有主体，为观察AI陪伴类应用的商业模式可持续性与合规风险提供了重要案例。报道未披露买方身份及具体交易条款。"
+      "summary": "据《经济时报》报道，Character.AI获得法院批准，以2500万美元出售其业务。该交易标志着这家以AI角色对话著称的初创公司在经历用户增长、版权与内容安全争议以及商业模式调整后进入资产处置阶段。法院批准为交易推进提供法律保障，也引发外界对陪伴型AI产品商业化前景、未成年人保护责任和行业整合趋势的关注。"
     },
     {
       "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US - The Standard (HK)",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQXk5NWFUZzlUUEhzc0RISWhfZ2t4VkxPeFFjbWdXSFhpRkRfcVlRTXc2SXUwbTJEcU5fRmlIMmNmUFFSN1Q5dldURVBqV0JuN014NlBPRVZWWmVKaXduTWMtYVZiX3FxS2ZJX2l6NHB6OHRoSHc2NTBROTZfTndCMGlybzFoQ1dkc0tyZldHYlFJOFdMQ0RfSlFvc21HOGt4RHdveTBrMk5USTBzRGl6eXhaZHNYOHBMdU1jelp6dFc5c0FHa09kSWtBcXU?oc=5",
       "source": "Google News AI",
       "publishedAt": "2026-12-17T02:45:28Z",
-      "summary": "香港《The Standard》报道，中国企业正千方百计获取英伟达等高端AI芯片，与美国出口管制展开“猫鼠游戏”。企业通过第三国转口、灰色渠道、海外算力租赁等方式规避限制，美方则持续收紧规则并追查违规行为。这凸显先进算力仍是中美AI竞争的核心瓶颈，也推动国产芯片替代加速，同时抬升了相关企业的合规风险。"
+      "summary": "据《The Standard》（香港）报道，中国科技企业正与美国出口管制展开“猫鼠博弈”，通过各种渠道寻求获取先进AI芯片。在美国持续收紧对高端GPU及相关设备的出口限制背景下，中国企业转向第三国转运、海外租用算力、囤货等变通方式，并加快推动国产AI芯片替代。这一动态凸显AI算力已成为中美科技竞争的焦点：美方试图以管制延缓中国前沿模型训练能力，中方企业与产业则围绕合规边界与供应链韧性不断调整策略。"
     },
     {
       "title": "Beyond The AI Hype In The Workplace – Analysis - Eurasia Review",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM2tZVWJoNklSTmFTeTNmVGVOUWNhVjJ4eFpmQ1NhOHlKb0t3MEJuMUpIZGFwSXBWRjVYMk9iR1BubHZ4Wm5KSlFpUEdlX3NVeUt5bFp2MkJ1NzU0TndGMEg3c2NPT2laWkptVkpaeWVndERNVEFEcjBPVFY3aGxqVWZUcGd4NXN3R0tCSg?oc=5",
       "source": "Google News AI",
       "publishedAt": "2026-12-17T02:33:45Z",
-      "summary": "Eurasia Review刊文分析，职场AI热潮需要回归理性。文章指出，不少企业把生成式AI当作万能方案，但实际落地受制于数据质量、流程整合、员工技能与治理机制，投资回报参差不齐。作者主张从具体业务场景切入，重视人机协作与员工再培训，并建立效果评估与问责框架，避免为“用AI而用AI”。"
+      "summary": "《Eurasia Review》刊文对职场AI热潮进行冷静审视。文章认为，企业对AI提升效率的预期往往高于实际落地效果，许多项目停留在试点阶段，受限于数据质量、流程整合、员工技能与组织成本等因素。文中的核心观点是，AI应用应超越宣传叙事，转向可量化的生产力评估和更务实的人机协作设计，同时重视岗位结构调整、技能再培训与治理规范，避免盲目部署带来的资源浪费和员工抵触。"
     },
     {
-      "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5",
+      "title": "House Democrats unveil an ‘AI Bill of Rights’ - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQelZ5cXNFbDlCRWFVbXBOY3hFSzdDMm5WTDRvUkswSGwxdUVRa2JpdFl0ZWh1ZkpBNVh6OEM2YlhSSk9HeTBVaC1IMnE1WXJKYXQ5ZWs2LWN0RlF1bWltc2xnUzN3MC1JVXFIT0lhSVZDZkxRVTBXTzJiT3hIRlVKOFZEV0wzMzNIOG1vME5PRDUtbEV3cDBB?oc=5",
       "source": "Google News AI",
-      "publishedAt": "2026-12-17T02:32:38Z",
-      "summary": "《华盛顿邮报》报道，美国多州联合对OpenAI及其他AI公司提起诉讼，指控其推出“危险技术”。诉状称相关企业在产品安全、未成年人保护、数据使用与风险披露等方面存在失职，导致用户受到伤害。此案凸显州级监管机构对生成式AI的审查明显趋严，可能对未来模型发布节奏、内容审核机制与责任划分产生深远影响。"
-    },
-    {
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17T01:09:22Z",
-      "summary": "TechCrunch报道，Meta的Muse智能体现已支持图像与视频生成，用户生成内容后可直接在Meta旗下多款社交应用间分享。这意味着Meta把生成式内容能力深度嵌入社交产品链条，同时也引发外界担忧：节假日期间AI生成的粗制内容（“AI slop”）可能大量涌现，深度伪造识别与内容标识机制面临更大压力。"
-    },
-    {
-      "title": "16 Top Artificial Intelligence Companies in Chicago - Built In Chicago",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zY1RZSjBXdUZuWUJsbEhrdTBDbjU5S19wVkFTM1RvNkQ0MDdtMXczUV9zQUJhRUMzZl9GV1JiRnpHLW5oRWZzc21FTHA0UW1Tb2Z5UDZmd1hHVzRjOEZvLVFHTnVzb0xEaGdBQg?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-17T00:32:38Z",
-      "summary": "Built In Chicago梳理了芝加哥16家值得关注的AI企业，展现出该市AI生态以企业级软件、医疗健康、制造与物流等垂直应用为主的特点，依托本地高校与产业资源成长。文章为求职者与投资者提供了各公司业务方向、规模与招聘信息的概览，也说明AI创新正从硅谷向美国中西部扩散。"
-    },
-    {
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17T00:21:58Z",
-      "summary": "TechCrunch报道，多名前OpenAI与Anthropic研究人员以宣誓陈述形式指控，两家公司在商业竞争压力下放宽了安全标准。陈述指出，商业利益、员工财务激励与激烈竞争可能削弱企业自我监督AI安全实践的能力。这一指控加剧了外界对“自我监管”模式有效性的质疑，并可能推动更严格的外部审计与监管要求。"
-    },
-    {
-      "title": "How Is Artificial Intelligence Changing My Classroom as a Teacher? - Notre Dame de Namur University",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWs2cndrSEI1bXR5YlE1aEJXUERKajVtamdYemhqWWM1Y2Q2RXlfM3BaY3JuQVhVN2JkRTJKV2FLWGhZS1hEeGtrXzRQVS1HN3NxWHQtX25zU182d24zZE9GcEg0cHF2VFlhZ0licGF5dUlDS2NDand4bHVrX2JkMTlsbw?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-16T23:36:50Z",
-      "summary": "Notre Dame de Namur大学刊文，从教师视角探讨AI如何改变课堂。文章指出，AI在备课、生成教学材料、差异化辅导与作业评估等环节提升了效率，但也带来学术诚信、学生过度依赖与数据隐私等挑战。作者建议教师明确AI使用边界，设计能体现思维过程的学习任务，并培养学生批判性使用AI的能力。"
-    },
-    {
-      "title": "AI advantage is architected, not acquired - CIO",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYkhqT2RCeUNsYllPMEhkWjBfdndzZ2JvWEpxZ0pfdVB4TTJ4MjQtTWsyVHZDRWZIOVhiR1lPRGNLeU40Rlk4S2xkakplUG1wWm1oZ004TC11UF9DTEF6RUVaVXpBRktNaDk5dWhCZ0xGY1R0ekwyc2xzYzNYTFFOTTI3WXVqaXZl?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-16T22:12:19Z",
-      "summary": "CIO刊文指出，AI竞争优势并非靠采购工具获得，而是通过架构设计构建。企业需在数据治理、模型集成、算力与安全架构、业务流程再造和组织能力上系统布局，将AI嵌入核心工作流并形成可度量的价值。单纯堆叠供应商方案难以形成差异化，架构能力才是长期壁垒。"
-    },
-    {
-      "title": "There’s a cheaper way for business to find and fix AI hacks - AFR",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbDk0RnJBUHhVbG1wc0FObnFMX0RGaDRWYXA4bWpxZ2xLbnA2VXlfOFhXWlNhTTBHSi1JU1BBYnQwazd4ZFRjc2w4bzBzOGN3OGxLTHFkVVEtQzMwMTdmM2xsUXlIZXlabVJaR1l4NDgySWVZYVlfbUg1NU9KZFJMVnc2bmlZZEUyNVFrbjNQVXRhZUJvcFZqR3ZVLXRwNTFTRlhVYzc4WFdwUQ?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-16T22:06:00Z",
-      "summary": "《澳大利亚金融评论》报道，企业可以用成本更低的方式发现并修复AI系统遭攻击的问题。文章建议采用持续红队测试、自动化漏洞扫描、模型与提示词安全评估，以及最小权限和日志审计等手段，替代昂贵的全面安全改造。在AI应用快速普及的背景下，分层、按风险配置的防御策略更具性价比。"
-    },
-    {
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-16T22:01:11Z",
-      "summary": "谷歌推出其首个专门面向网络安全的“前沿”模型Titanium。据谷歌介绍，该模型能力显著，已被用于协助研究人员在关键系统中发现零日漏洞，即此前未被察觉、可被攻击者利用的安全缺陷。这标志着谷歌开始将前沿AI能力专门引入网络安全与攻防领域。"
+      "publishedAt": "2026-12-17T02:14:32Z",
+      "summary": "据《华盛顿邮报》报道，美国众议院民主党人公布了一份“AI权利法案”，提出应对人工智能技术风险的立法框架。该提案聚焦公民在AI系统中的基本权利，涵盖知情与透明度、隐私保护、算法歧视防范以及人工监督与救济渠道等要点。此举意在为快速发展的AI产业设定权利底线，回应自动化决策对就业、消费者权益与公共服务的冲击，预计将成为美国国会围绕AI监管立法博弈的重要起点。"
     }
   ]
 }
