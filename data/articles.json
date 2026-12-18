@@ -1,6 +1,78 @@
 {
   "articles": [
     {
+      "id": "8817",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-18T16:00:00Z",
+      "summary": "OpenAI宣布为ChatGPT新增实时视频对话功能，该功能由名为GPT-Live-1.2的新模型驱动。这意味着ChatGPT从文本和语音交互进一步迈向实时多模态：用户可与模型进行带有视觉输入的即时对话。实时视频对模型在低延迟推理和流式多模态理解方面提出了更高要求，也体现出OpenAI正在持续推进多模态产品的落地，这或将使它与谷歌Gemini等竞争对手在实时交互场景中的竞争更加激烈。",
+      "fetchDate": "2026-12-18"
+    },
+    {
+      "id": "8818",
+      "title": "Artificial Intelligence Reaches 25% of Energy Work Tasks - Environment+Energy Leader",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVGd5NjhPRDZRdW9DdHhYanUycmNYOXczaFBKSUdhbHRwREtadVVTZTNwWG5BLUxFczA3NUVwek5YdXhDQzRaanJjZVhLWVF0eEIxNE1GMHluWmUxcm40ZU82bUxON2VJWGQ4U0xMS01xbGs5bzlNTGd2aWo1WUNvZENBY0dfVnRrZkpZTzVKMEYxS2lzRHpPd2otTmtjR3d2SXkzeQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-18T15:00:59Z",
+      "summary": "据Environment+Energy Leader报道，人工智能已应用于能源行业约25%的工作任务，涉及勘探、电网运维、设备预测性维护与交易调度等环节。这一比例说明AI在能源领域已从试点阶段走向规模化应用，但也带来数据质量、安全合规与人员技能转型方面的挑战。业内关注的重点正从能否使用AI转向如何量化AI投资的回报，并在提升效率与保障能源系统可靠性之间取得平衡。",
+      "fetchDate": "2026-12-18"
+    },
+    {
+      "id": "8819",
+      "title": "AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream - Boston Herald",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12c2NYM2drUGh1OUxfWmlydHRURXZWUHFTcmhnQy15dGNNLWtudWhfOFNGNHdOX1k1ZVdxdk15dmE3STV1cXNvOHVfa19kYmFkOXJaMVVwM2ZHOEppbnJrVkZnNTFrcFhSem04TDVCc1ZaSXYyMHFpUkhR?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-18T13:01:39Z",
+      "summary": "据波士顿先驱报（Boston Herald）报道，长期在硅谷内部流传的AI末日论在2026年进入主流公共讨论。此前，关于失控风险、就业冲击和生存性威胁的讨论多局限于研究人员与创业者圈子，如今已进入公众、政策制定者和媒体的日常议程。这一转变正在重塑AI企业的沟通策略与监管环境，并促使更多公司主动公开安全测试与风险治理措施，以回应外界对前沿模型能力快速提升的担忧。",
+      "fetchDate": "2026-12-18"
+    },
+    {
+      "id": "8820",
+      "title": "AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream - The Press Democrat",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBOR0ExNzZfYTlBQS1tUXZEQ1dkTmFuRzZxNzlZYkdGbldWc01ZbFpReHVMUHlUOWFYa3hicTZ4WU1LbFdleTRPOU1mcmpTN1JtYTFpLXNrU2VpMkxOaEtFVTdoR3JtNXo4R092czNWclBRUDFvMmpsM1lWbw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-18T13:01:04Z",
+      "summary": "The Press Democrat（《新闻民主党报》）刊文指出，对AI末日的担忧在2026年已从硅谷的小众话题演变为主流社会议题。文章认为，随着前沿模型能力持续提升，公众对失控风险、深度伪造与大规模岗位替代的焦虑明显上升，相关讨论已开始影响立法和行业自律。这一趋势意味着AI企业在加快产品迭代的同时，需要更加重视可解释性、安全评估与透明沟通，才能维持公众信任。",
+      "fetchDate": "2026-12-18"
+    },
+    {
+      "id": "8821",
+      "title": "KENYA: Conference Warns Against Chasing Artificial Intelligence for Prestige - AMECEA",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWDlKZ3BNSHdEZmg3OWhuVXlsa2h3NFpUVXI0WmJsc3hrQ25sM0N4TkxraGdNREQyRHZYODNLa1JMTkJCal9kVkRSNWlZZXhuS1kybWo4Y2NlQlpqTVBoWjhmdUt0Yy11UTdLa2JfQnlPLVl1OE5GYkxCemtwcXlzTTVvemh2U0JHVHVXWFJpTkRkY3lPem5LUUZvZ3k5S0dGMXlDNmo5SDJZaDlaYkxKT294NXpDREVKRGpIMjdVSlZ1R0tnNnUwMktoZw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-18T12:55:44Z",
+      "summary": "AMECEA（东非和马拉维天主教主教会议协会）报道，肯尼亚一场会议警告非洲国家不要在人工智能浪潮中为了追求声望而盲目跟风。与会者指出，如果仅因政绩或声望考虑而采购AI系统，却缺乏本地数据基础、人才储备和治理框架，就容易造成资源浪费与项目中止。会议呼吁各国把AI与农业、医疗、教育等实际民生需求结合起来，优先建设基础设施、技能培训与伦理规范，走务实、可持续的数字化路径。",
+      "fetchDate": "2026-12-18"
+    },
+    {
+      "id": "8822",
+      "title": "Can Democrats, Trump find common ground on artificial intelligence regulation? - Baltimore Sun",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV0otVEdYa2txYWs2UVZLT0NNcWJCMWY2anl5cTlpMFZCSmxPcnpDQWFDX05kTzRCcGhEVm1LRXFjWE5nZ0g2TXB6N1Jad0Fab1VuYWdHS0V1NmotM0NEbm1UcU1Gb3JoWG1LcEU5R3V0VUIwMVY2OEN4U2piR0ZfeHVSVXVTLXF3VFpQSjZQMl9qSkJOajlMNzVtcF9wOHg2YTkyM1hjcGZmeHpVRXI2Sml1NFgtNk1U?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-18T12:38:49Z",
+      "summary": "《巴尔的摩太阳报》（Baltimore Sun）探讨民主党与特朗普阵营能否在AI监管上找到共同点。文章认为，两党在安全审查、儿童保护与透明度等方面存在潜在交集，但在监管力度、联邦与州权划分以及产业扶持方式上分歧明显。随着AI快速嵌入经济与选举议题，监管走向将直接影响企业合规成本与创新节奏，能否形成跨党派的共识，是观察美国AI政策的关键变量。",
+      "fetchDate": "2026-12-18"
+    },
+    {
+      "id": "8823",
+      "title": "Researchers use AI to piece together a millennia-old Babylonian text — 120 recovered lines suggest the epic may be propaganda - Tom's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOWndYOUJtTXp6eC1pNWdGQW9ObGtWaWVoSzNSM1VCZUZlSUFCaTRRTEYyNXR1b2dBUDg4OWVHVHJuVUJKVWZIdHVTeVJsLVpLQ0FqLXltckV3eC12MWlvT3VoLUk0WDZpNFg1bzF4VkV1VEVScW9ZeXMtbk1RU1FDZlRUZDA0ekFaNnAwTEIzTTZsenhUR1JTZzU3X2dGT1UyOXdFdUt6dHlLc1dQZVcweUFmbE9KNEJCcG9qOHNURk1xdzVyMzZSTlZxZ0t0ekJxaGxSRkx2SXFnbUxBQkh1UWc1RHp2YkdPMWowd0p0eEN6enJqY1VpVVNLTHVpZGtoVFNFek9jU1B3dzNvbjRkNDZFWHIwdFg3X3c?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-18T12:30:00Z",
+      "summary": "据Tom's Hardware报道，研究人员利用AI辅助拼接一段距今数千年的巴比伦文本，成功复原约120行内容。分析显示，这部史诗的叙述可能带有政治宣传色彩，这为理解古代美索不达米亚的意识形态与文学传播提供了新线索。该成果展示了机器学习在残片匹配、字符识别和文本复原方面的潜力，也说明AI正成为考古学与古典文献研究的重要工具。",
+      "fetchDate": "2026-12-18"
+    },
+    {
+      "id": "8824",
+      "title": "Artificial intelligence scaling competes with the clean energy transition for critical minerals - Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16WlNCUU1oY1lMODVJc1VkaU1vOGRPZHI3X2dOQnJmSktJZ3FJX3JTVkxFRUdqNlhjR25iRFVRRmltOVNSQlFnQ1Z0bGM1R05NbVVDbTA3VHMzMFBDeTdF?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-18T11:38:49Z",
+      "summary": "《自然》（Nature）刊文指出，人工智能规模扩张正与清洁能源转型争夺关键矿产。数据中心、算力基础设施和芯片制造需要消耗大量锂、铜、稀土等资源，而电动车、电网、风电和光伏同样需要这些资源，两者需求叠加竞争，可能推高价格并加剧供应链压力。文章提示，政策制定者需评估AI算力增长对矿产需求的长期影响，并通过回收利用、材料替代以及跨行业协调，避免AI扩张拖慢能源转型进程。",
+      "fetchDate": "2026-12-18"
+    },
+    {
       "id": "8806",
       "title": "Cybersecurity expert explains ARTEX – hackers' new AI‑powered tool - 1News",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRW55NHFCeUVCakFDT0ZHaklsZEpTdDY4MXRrZFhoVzVaR1VwN3djZXhTR3dwUGFxYmFoekF5OHdPVHV2Rmpial92VEdrWWpEaXZMSmhWY2pfVkVpbnhCWjVSZEFfYnFITW5Pbmp1Z21HcTZCSk9BaTJiR2s4UWxPTVpsU2lVV0VnVElhcmc3NW9FVGRpSVd2WEgzSGhNWDA?oc=5",
@@ -79336,5 +79408,5 @@
       "fetchDate": "2026-10-24"
     }
   ],
-  "total": 8815
+  "total": 8823
 }
