@@ -1,62 +1,111 @@
 {
-  "updatedAt": "2026-12-18 17:02:35 UTC",
-  "totalArticles": 8,
+  "updatedAt": "2026-12-18 21:24:21 UTC",
+  "totalArticles": 15,
   "articles": [
+    {
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-18T20:48:26Z",
+      "summary": "Anthropic主张为前沿AI开发设定节奏并加强安全约束，但华尔街对其商业化前景高度乐观，预测其营收规模可达万亿美元。报道呈现了资本加速预期与安全研究者、立法者呼吁放慢更强模型开发之间的张力，反映AI治理与产业投资节奏的分歧。"
+    },
+    {
+      "title": "Major US retailers pull AI toys after tests yield sex talk, dangerous advice - 1News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVmI1akRZT2F0Z1NsbnN1YkthZlVUWFhVT3NMcDVBU0dPR2l1ZXFFSi1QRmRCZHJPU3dvU0VOd2JPWVl3TFZKMkRXaHh6bHRoVHNsci1wLTNOa1ZhcDlYUGdEbnh6ZjRmb3VlQnJWQ0pHLXpfRXZJU1Q5Y0YzbVhKWEU4eFJHRWZGU3ZOQnRrejRYeG5ZYVF2cXRySHR0ZzZncmlmeEVaQ0FvVTg0Y1lWSg?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-18T20:27:22Z",
+      "summary": "美国多家大型零售商下架部分AI玩具，原因是测试发现这些产品可能输出性暗示内容或给出危险建议。事件凸显面向儿童的AI硬件在内容安全、年龄适配和风险过滤上的不足，也促使零售渠道加强上市前审查与下架机制。"
+    },
+    {
+      "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDlLeE5pcXFvZ0NlbzB6NFBVVXhLRGlhTWs4Nl9VS0xKSHktdzgyS0pNRkNCb01ZVjJnT3Y3NTBDejdZemF2MERicy0tRXlUb1RwV1c1MmE2a1RsdXRNNGxBdXppenUwbjlhUWNVLXVpMS1ZaWpkMDJPaVFBekk3ZWF2UGZGNlBZazFhQVJYVlItZw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-18T20:21:00Z",
+      "summary": "一名谷歌资深AI研究员辞职并发出警告，以“AI切尔诺贝利”形容失控风险，呼吁放缓前沿AI开发速度。报道反映业内安全派担忧：能力快速提升与治理滞后可能带来系统性风险，需要更严格的安全评估、透明度与开发节奏约束。"
+    },
+    {
+      "title": "Schools That Invest in AI Tools for Teachers See Gains in Student Achievement - Governing",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUWdhVzh4QVNLUmNhODlYWlg5ZHp2b1h6QjcxVERmdlpkTi0wdWNwb2t2QnZzX19fQkFBRnc5QURHZFphSzY3N0FfZzZFVXBqY3cwSjNoZ0hVU3Z2UUoyejRWbVBZVEIteC0wOVFmRGtjdGhnSTIxb3RSSTZrYWVjMnY3SnlnY3pQMkd0ZnZfRVpPTkRnS2loSU45ZE5tblpRY2JBTC1TWS05R2pqejl3Rlo0LTl0anZleWVWclhQZFEzeE9CbFE?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-18T19:48:15Z",
+      "summary": "报道显示，投资教师端AI工具的学校在学生学业表现上获得提升。相关工具可能用于备课、差异化教学和反馈等环节，帮助教师节省时间并精准支持学生；但成效仍取决于培训、使用方式和数据治理，不能简单归因于技术本身。"
+    },
+    {
+      "title": "Artificial Intelligence Falls 37% as AI Coding Agents Jump 448%, According to the Tech Topic Index - HackerNoon",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRHZHVVFOTlZDcVVVZkh3V3dFWEpPeGN3YTNXaGdYdUhpSUNvaDlVSzZtdDBQODhmVWJ4Mk9RaU5jY1JsQ2xpZWdiZW5Xc3ZPTWlwUEhwZHQ1anZlSHFWOUhsbTZ5bTB1bE9HeE42U3MxV2pXLUlVX3M5MEFFMjBVY3ZSbDJDWV82UTlhbXdDY0xpdF94dERHWnNLbFl3WXlVV2RQTWE1YTg5dENzZ05ScXpDQm5CcVBTSW9WR3Q4ZXpTaUx5Q3F4Q1lSc3hIQQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-18T19:45:45Z",
+      "summary": "据Tech Topic Index数据，AI整体热度下降37%，而AI编程智能体相关关注度激增448%。这一分化表明市场叙事正从泛化AI概念转向可落地的编码代理：开发者更关注能自动写代码、调试和协作的智能体，而非笼统的AI标签。"
+    },
+    {
+      "title": "AI makes it cheaper to go global. Politics makes it harder - Tech Xplore",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGTTFyaTNSMkt5RjdZN2JsbWNUdkw0YkFjNW5SblVsN3lEMkE4ZzU2X3NEdTJlVnN1SEh1TkF5eTJRei1YNGkyenkxUThtWXhlN2dIRE5ZRnlIc0VBc2dPZjU2SFdKci1IV0FoT1NFWHhFR0E5b1pIRi1yeGRqNmM?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-18T19:20:13Z",
+      "summary": "Tech Xplore指出，AI降低了企业拓展海外市场的成本，使翻译、客服、营销和本地化更易实现；但地缘政治、贸易壁垒、数据跨境和监管差异又提高了合规难度。技术红利与政治摩擦并存，企业全球化需在效率与合规风险间权衡。"
+    },
+    {
+      "title": "Set numeric targets in Amazon SageMaker AI inference recommendations | Amazon Web Services - Amazon Web Services",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONXM5aEM0dWRQcm1Dc0RzSWVfa3l4alZGYm9iNHdUZEZOTVFIZ0FHNFdDWThfUlhSVmlPVG9YVWVnRmFVS3NWdjk2NjlFLTVVSWFFVV9XTjYwbHRkcXVxTnQxOGs1LVlfcHdfN1dlaUw0bFdRbHRjVzItcmRpaDFRTHJuS181QzFtNGc1MGw4R05ZWkpDN2tpQmk2anoxM2JEVEVKdzM1NVBZckxjV3pYcmJNQzRPZw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-18T18:44:55Z",
+      "summary": "AWS发布Amazon SageMaker AI推理推荐功能更新，支持用户设置数值目标，用于在成本、延迟或吞吐等指标间进行优化。该能力让推理部署建议更可量化，帮助团队按业务SLA选择实例与配置，提升推理资源规划的透明度和可控性。"
+    },
+    {
+      "title": "House Judiciary Panel Weighs Federal Artificial Intelligence Rules - Legis1",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xdmhobWtYUkhfUWllVnpER1FOQXR2Sm0yQklJbzM2TVpwYm5VOUIzSm5ZNkVOVUIxdjRRcGJ5WUtweE5BMlNpMVR2U3FFUEl6N2NPclBJcTI4a2Nmam1TVGk0c2xWcThWR0dCT3FuNTRxMjV2N2I5NQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-18T17:42:08Z",
+      "summary": "美国众议院司法委员会审议联邦层面AI规则，讨论方向涉及AI监管框架、创新与安全平衡以及联邦与州权边界。此举反映立法者正推动形成统一规则，减少各州分散立法带来的合规不确定性，但具体条款和监管力度仍待明确。"
+    },
+    {
+      "title": "A.I. Artificial Intelligence 4K UHD Review - DoBlu.com",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbGpyRzdTTS13T2VYR2xhRTdaYzJWc0hDVWV6eXpBVUJkMW5jV0Q5blRLeXZKRWVJR1FQQlVySTRfVUdxRjlaWGh0MVRuSGhBbFVqNTJBV2p4aWlabmRqa01iSFBDZUhrSUFaclgtMUNLSkNHZmlqMUlWZWdpN042dQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-18T17:36:10Z",
+      "summary": "DoBlu.com发布电影《人工智能》4K UHD碟评，评价其画质、音轨与特别收录等家庭影院表现。该片由斯皮尔伯格执导，探讨人工智能、情感与人类伦理；此次4K修复为影迷提供更高清观看选择，属影视发行评论而非AI产业新闻。"
+    },
+    {
+      "title": "If 2026 Was the Year People Woke Up to AI, Will 2027 Be the Year We Rein It In? - Zeteo | Substack",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxT0l6U25SUWlYTGg0ODZPM2NCOHRVU0JZUG1CVGFGcGJ4ZWhSNGZBVEtUb2VtZlBpS1gtQ0MwUGRUcFhRYVZuRzBsbS01TFZtSTlrSVNrUXBLWF9zYXkwZGhJVlFIY1hPcmhYZ3pGSy0wblBfVFJSNg?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-18T17:15:21Z",
+      "summary": "Zeteo文章提出，2026年可能是公众真正“觉醒”并重视AI影响的一年，2027年则可能转向对AI的约束与纠偏。文章关注AI对就业、信息生态、权力集中和民主治理的冲击，讨论社会是否会在经历冲击后形成更强的监管、问责与伦理边界。"
+    },
+    {
+      "title": "Better Artificial Intelligence Stock for 2027: Cerebras Systems vs. Innodata - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV19iYkdWenNPSnFacVNNQkhZS09TTUpWMUU5OUs5cEYxRFpoQnBDNkkzbGo0cWZWSUtzOHhLVjZkTlJUaExlcDBHQVFiTHgzWG9kTFp6MDNldlI5eGpfRnZnSGJzNlpvbDJqVjllSWZqaDBXYUNHZ3NheWt0LXhlMTBzdHkxX2ZWWi1UMWFqME9lWVZQTzZta1NVc3d5SmRxaEM2aU5xcVEwUDE4RWxSNURXM202LWtoRmJGNWkzb09ad2wyVUE?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-18T17:09:09Z",
+      "summary": "The Motley Fool 对比分析 Cerebras Systems 与 Innodata 两只人工智能概念股，评估哪一只更具 2027 年投资价值。Cerebras 主要研发晶圆级 AI 芯片，在模型推理算力端有硬件竞争优势；Innodata 则提供 AI 训练数据标注与工程服务，属于 AI 产业链的数据服务端。文章分别分析两家公司的商业模式、增长潜力和估值风险，提醒投资者关注算力硬件与数据服务两种不同投资逻辑，以下哪种更符合长期趋势。"
+    },
+    {
+      "title": "The AI accountability gap: The hidden sustainability cost of missing context - CIO",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdUlvb2cyQkxQY2dEd25XSEIySGNSdFRBRl90VkEyWEN1dXVEX2lzOUV6bWJnaUt4WDVJN1J6LWRJTTR1MFJERHVzellDYnNzZ2hPVDJZVFdSSFMxMndlbkVNTXZyNFRtM1Q0QmpNc2FKU1c0SzFaeDFrUmlEdC10YVgwckl0cXZabVRMbHlEYkVHblBmNkhOckRYbk9PVnloSW9Wdk56UGs3bFFhelpCdzRpaVE1Mm8?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-18T16:52:30Z",
+      "summary": "CIO 刊文指出，企业在推进 AI 应用时普遍存在“问责缺口”：由于缺少对业务语境、使用场景和数据来源的完整理解，AI 部署带来的隐性可持续性成本被低估，包括能源消耗、数据治理负担以及决策不透明引发的合规风险。文章建议组织建立跨部门责任机制，将上下文与可解释性纳入 AI 生命周期管理，以避免短期的效率提升转化为长期的治理与环保代价。"
+    },
+    {
+      "title": "Georgetown Releases New Principles Inspired by Jesuit Values To Help Navigate Artificial Intelligence - Georgetown University",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTlE0M2ZnWno0SzExRk1HOURxVTNvaDhLWW5CNzdZaWdZSjhFZDkzczZuZGVZNURoNTZsS0V0UkNJdFF1RXhKblQ2Ull5WS0yQThkTlJTM0d3UDU1YnJBbllyRjlBRndrT2d0ai1CeFZIUTRsWFdReGtjaUx6RHM4NnJ2dVViSTB6cTd2Mzl4cWZFS0xfTGNoN2VRYk5kSzJRWXE2bnB5Q0cxSS1ZUE9mUXRsa0dfNG41UklZSnd1MXdlVnI1LTU0cHVZTFdsc1E?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-18T16:32:19Z",
+      "summary": "乔治城大学发布一套受耶稣会价值观启发的人工智能原则，用于指导学校在 AI 教育、科研与管理中的应用。该原则强调人的尊严、伦理责任、公平正义与公共善，要求师生在使用 AI 时保持透明、审慎与问责，并为学术诚信、数据隐私及弱势群体保护提供指引，体现该校把伦理教育融入技术治理的思路。"
+    },
+    {
+      "title": "AI's turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia's scandal - The Korea Times",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcjNFaUlJZGJQZDRldkNUWjAzNGxZTFFfUUVsMThXb2Q2UkVlcjl4QUxJb1BPd0lvZndEMWxmcU03VU5hS1BiRE9RUktqZGtRNFlzX1BzVGFxdFp5Y2FxME80Y2U5M3dlTlpxbFh1akhqby1wQUZZS2l3UWhWdU5USncxNUJqakRybjZ0WHJRYmNTWHgxYTcyNU9wZmhaZ2lucGI4WGQtbmk0eHBwRWZRd3pxTGhTWHJ4NkQ2NzJQYnR6MFNUQ3MtTzZB0gHPAUFVX3lxTE5XR0I3SGxpVGtfbVRUQ3BHamZnS1hwd2VXOWdoWG10bEU4ZGl0VEp3MHNjb1RpX2lEVjBSQXVidGVfeHlfV0wzWk5hcGU3TDFkMk1RSDRBWF85T29Cc0U1UHBCTDJ6NlJZZWF1YUNWcDJTSko2RkZRUUM3Sm8xOUUwTjBNQ0U0UUtqSV9XNk9FN3BlQzNUNmw1OGN1bFltTHoxZXFGVXE4UEwtVG9GM2lIX256NER6V2ZkZlB4U2hoMThWZTJRbm5HNG1qc3NuZw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-18T16:23:00Z",
+      "summary": "《韩国时报》盘点 2026 年人工智能领域的动荡发展：一方面，“失控智能体”行为引发的安全与可控性担忧上升；另一方面，中美在 AI 芯片、模型与人才上的技术竞争持续加剧；同时，英伟达陷入相关争议事件，动摇了市场对其供应链与合规透明度的信心。文章还指出，监管滞后与产业高速扩张之间的张力正成为全球 AI 治理的核心议题。"
+    },
     {
       "title": "OpenAI adds live video chat to ChatGPT",
       "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-18T16:00:00Z",
-      "summary": "OpenAI宣布为ChatGPT新增实时视频对话功能，该功能由名为GPT-Live-1.2的新模型驱动。这意味着ChatGPT从文本和语音交互进一步迈向实时多模态：用户可与模型进行带有视觉输入的即时对话。实时视频对模型在低延迟推理和流式多模态理解方面提出了更高要求，也体现出OpenAI正在持续推进多模态产品的落地，这或将使它与谷歌Gemini等竞争对手在实时交互场景中的竞争更加激烈。"
-    },
-    {
-      "title": "Artificial Intelligence Reaches 25% of Energy Work Tasks - Environment+Energy Leader",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVGd5NjhPRDZRdW9DdHhYanUycmNYOXczaFBKSUdhbHRwREtadVVTZTNwWG5BLUxFczA3NUVwek5YdXhDQzRaanJjZVhLWVF0eEIxNE1GMHluWmUxcm40ZU82bUxON2VJWGQ4U0xMS01xbGs5bzlNTGd2aWo1WUNvZENBY0dfVnRrZkpZTzVKMEYxS2lzRHpPd2otTmtjR3d2SXkzeQ?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-18T15:00:59Z",
-      "summary": "据Environment+Energy Leader报道，人工智能已应用于能源行业约25%的工作任务，涉及勘探、电网运维、设备预测性维护与交易调度等环节。这一比例说明AI在能源领域已从试点阶段走向规模化应用，但也带来数据质量、安全合规与人员技能转型方面的挑战。业内关注的重点正从能否使用AI转向如何量化AI投资的回报，并在提升效率与保障能源系统可靠性之间取得平衡。"
-    },
-    {
-      "title": "AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream - Boston Herald",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12c2NYM2drUGh1OUxfWmlydHRURXZWUHFTcmhnQy15dGNNLWtudWhfOFNGNHdOX1k1ZVdxdk15dmE3STV1cXNvOHVfa19kYmFkOXJaMVVwM2ZHOEppbnJrVkZnNTFrcFhSem04TDVCc1ZaSXYyMHFpUkhR?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-18T13:01:39Z",
-      "summary": "据波士顿先驱报（Boston Herald）报道，长期在硅谷内部流传的AI末日论在2026年进入主流公共讨论。此前，关于失控风险、就业冲击和生存性威胁的讨论多局限于研究人员与创业者圈子，如今已进入公众、政策制定者和媒体的日常议程。这一转变正在重塑AI企业的沟通策略与监管环境，并促使更多公司主动公开安全测试与风险治理措施，以回应外界对前沿模型能力快速提升的担忧。"
-    },
-    {
-      "title": "AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream - The Press Democrat",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBOR0ExNzZfYTlBQS1tUXZEQ1dkTmFuRzZxNzlZYkdGbldWc01ZbFpReHVMUHlUOWFYa3hicTZ4WU1LbFdleTRPOU1mcmpTN1JtYTFpLXNrU2VpMkxOaEtFVTdoR3JtNXo4R092czNWclBRUDFvMmpsM1lWbw?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-18T13:01:04Z",
-      "summary": "The Press Democrat（《新闻民主党报》）刊文指出，对AI末日的担忧在2026年已从硅谷的小众话题演变为主流社会议题。文章认为，随着前沿模型能力持续提升，公众对失控风险、深度伪造与大规模岗位替代的焦虑明显上升，相关讨论已开始影响立法和行业自律。这一趋势意味着AI企业在加快产品迭代的同时，需要更加重视可解释性、安全评估与透明沟通，才能维持公众信任。"
-    },
-    {
-      "title": "KENYA: Conference Warns Against Chasing Artificial Intelligence for Prestige - AMECEA",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWDlKZ3BNSHdEZmg3OWhuVXlsa2h3NFpUVXI0WmJsc3hrQ25sM0N4TkxraGdNREQyRHZYODNLa1JMTkJCal9kVkRSNWlZZXhuS1kybWo4Y2NlQlpqTVBoWjhmdUt0Yy11UTdLa2JfQnlPLVl1OE5GYkxCemtwcXlzTTVvemh2U0JHVHVXWFJpTkRkY3lPem5LUUZvZ3k5S0dGMXlDNmo5SDJZaDlaYkxKT294NXpDREVKRGpIMjdVSlZ1R0tnNnUwMktoZw?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-18T12:55:44Z",
-      "summary": "AMECEA（东非和马拉维天主教主教会议协会）报道，肯尼亚一场会议警告非洲国家不要在人工智能浪潮中为了追求声望而盲目跟风。与会者指出，如果仅因政绩或声望考虑而采购AI系统，却缺乏本地数据基础、人才储备和治理框架，就容易造成资源浪费与项目中止。会议呼吁各国把AI与农业、医疗、教育等实际民生需求结合起来，优先建设基础设施、技能培训与伦理规范，走务实、可持续的数字化路径。"
-    },
-    {
-      "title": "Can Democrats, Trump find common ground on artificial intelligence regulation? - Baltimore Sun",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV0otVEdYa2txYWs2UVZLT0NNcWJCMWY2anl5cTlpMFZCSmxPcnpDQWFDX05kTzRCcGhEVm1LRXFjWE5nZ0g2TXB6N1Jad0Fab1VuYWdHS0V1NmotM0NEbm1UcU1Gb3JoWG1LcEU5R3V0VUIwMVY2OEN4U2piR0ZfeHVSVXVTLXF3VFpQSjZQMl9qSkJOajlMNzVtcF9wOHg2YTkyM1hjcGZmeHpVRXI2Sml1NFgtNk1U?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-18T12:38:49Z",
-      "summary": "《巴尔的摩太阳报》（Baltimore Sun）探讨民主党与特朗普阵营能否在AI监管上找到共同点。文章认为，两党在安全审查、儿童保护与透明度等方面存在潜在交集，但在监管力度、联邦与州权划分以及产业扶持方式上分歧明显。随着AI快速嵌入经济与选举议题，监管走向将直接影响企业合规成本与创新节奏，能否形成跨党派的共识，是观察美国AI政策的关键变量。"
-    },
-    {
-      "title": "Researchers use AI to piece together a millennia-old Babylonian text — 120 recovered lines suggest the epic may be propaganda - Tom's Hardware",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOWndYOUJtTXp6eC1pNWdGQW9ObGtWaWVoSzNSM1VCZUZlSUFCaTRRTEYyNXR1b2dBUDg4OWVHVHJuVUJKVWZIdHVTeVJsLVpLQ0FqLXltckV3eC12MWlvT3VoLUk0WDZpNFg1bzF4VkV1VEVScW9ZeXMtbk1RU1FDZlRUZDA0ekFaNnAwTEIzTTZsenhUR1JTZzU3X2dGT1UyOXdFdUt6dHlLc1dQZVcweUFmbE9KNEJCcG9qOHNURk1xdzVyMzZSTlZxZ0t0ekJxaGxSRkx2SXFnbUxBQkh1UWc1RHp2YkdPMWowd0p0eEN6enJqY1VpVVNLTHVpZGtoVFNFek9jU1B3dzNvbjRkNDZFWHIwdFg3X3c?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-18T12:30:00Z",
-      "summary": "据Tom's Hardware报道，研究人员利用AI辅助拼接一段距今数千年的巴比伦文本，成功复原约120行内容。分析显示，这部史诗的叙述可能带有政治宣传色彩，这为理解古代美索不达米亚的意识形态与文学传播提供了新线索。该成果展示了机器学习在残片匹配、字符识别和文本复原方面的潜力，也说明AI正成为考古学与古典文献研究的重要工具。"
-    },
-    {
-      "title": "Artificial intelligence scaling competes with the clean energy transition for critical minerals - Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16WlNCUU1oY1lMODVJc1VkaU1vOGRPZHI3X2dOQnJmSktJZ3FJX3JTVkxFRUdqNlhjR25iRFVRRmltOVNSQlFnQ1Z0bGM1R05NbVVDbTA3VHMzMFBDeTdF?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-18T11:38:49Z",
-      "summary": "《自然》（Nature）刊文指出，人工智能规模扩张正与清洁能源转型争夺关键矿产。数据中心、算力基础设施和芯片制造需要消耗大量锂、铜、稀土等资源，而电动车、电网、风电和光伏同样需要这些资源，两者需求叠加竞争，可能推高价格并加剧供应链压力。文章提示，政策制定者需评估AI算力增长对矿产需求的长期影响，并通过回收利用、材料替代以及跨行业协调，避免AI扩张拖慢能源转型进程。"
+      "summary": "OpenAI 为 ChatGPT 增加实时视频通话功能，用户可通过手机摄像头向模型展示所处环境，ChatGPT 基于画面内容实时作答。这一升级让多模态交互从上传图片扩展为持续的视频流理解，适用于识别物体、读取画面信息、辅助操作等场景，也意味着 AI 助手正从文本问答向视觉实时陪伴式交互演进。"
     }
   ]
 }
