@@ -1,12 +1,84 @@
 {
   "articles": [
     {
+      "id": "8859",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-19T20:05:57Z",
+      "summary": "TechCrunch报道质疑Anthropic以安全为由限制AI研究，究竟是为防范风险，还是借机削弱竞争对手；Anthropic回应称，预计这一做法不会受欢迎。报道折射出前沿AI企业在安全治理、研究开放与商业竞争之间的紧张关系，也引发外界对安全政策是否被用于构筑竞争壁垒的讨论。",
+      "fetchDate": "2026-12-19"
+    },
+    {
+      "id": "8860",
+      "title": "Artificial Intelligence (AI) data centres are capturing much attention — here's why - Niagara-on-the-Lake Local",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVEh0SklfSUlDSnphZUw1ckUzMFpmWktBSEVMNEZoUzdILUJIbkxCY1Y5QUdVZUdCN1k4bXhab21qWEVzV0t6YU9ySkRYWEs0aWR4ejRvYkw0UmR6bS0xclVjRGdDQlRaZDl4LV9EMjV4cVEyS0pfZGNmQXJQM2FVUXR2NjRpdXJSdzRxSFpwNVVZT1FLT0h6SlNFZ011SVlzZ0FHT2JJM2dXVGV3dk1vYWotQWs5U3pDY09SaFNn?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-19T19:02:01Z",
+      "summary": "AI数据中心正受到广泛关注。随着大模型训练和推理需求激增，数据中心成为算力基础设施的核心，其能耗、用水、土地占用、电力供应及社区影响等问题也随之凸显。文章分析其受关注原因，涉及算力投资、能源约束、地方经济与监管审批等多重因素，反映AI扩张对基础设施和公共资源的深远影响。",
+      "fetchDate": "2026-12-19"
+    },
+    {
+      "id": "8861",
+      "title": "Speakers at TAF AI Centre commissioning warn against substituting critical thinking for Artificial Intelligence - Adomonline.com",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUHkyaVExazd1amxBTXhOUmJQMVA4a1pCSW8tUEVXOTFmVkpvZUhTc0xMLUZVVTU4RzE2R2liUHVlazZ5Z2swZW1faUpGQWlibnkzQnRQQ295Q2JURGlHaXMwUEhpTk9uSmxnSWpjRm01R0VVdVA1NXNsOG1JVVYzeTJ3bTAxSlNnaVpZR3Z0aVV1Zi1Wd2NTSlBZN0REMW1tTEVlX1lTSldGYXZJNEwzbFVhSTBTZlhCRXJ1UFN3SWJ0Z0NHdGsyMTJSQk9mcnhQYzFpUjln?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-19T17:00:52Z",
+      "summary": "在TAF AI中心启用仪式上，多位发言者警告，不应以人工智能替代批判性思维。他们强调，AI可提升效率，但教育、决策和社会治理仍需保留人类判断、质疑与审查能力，避免过度依赖算法导致独立思考弱化。相关表态凸显AI应用扩张背景下，能力建设与伦理治理需同步推进。",
+      "fetchDate": "2026-12-19"
+    },
+    {
+      "id": "8862",
+      "title": "FAA Officials Push for AI to Take Some Air Traffic Control Duties, NYT Reports - GV Wire",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNblI0WnAyZlVtNnN4YnRyVkVaNW1tNVBjaC1ad2xUSFNRR3JfTU9LSVE3ZW9VLVFNZDEwRXFNTDFZb1RUcFZVTE5jTGVFTEZnWlZnYmR1Zkd3Q0JnTEEwNlNUc3ZhandNVllBeVZWbmp1YlMwZ3lBSHhJM213eWFobzM3SjEwS3R2YVZRQVZHTXR3SXNaVy1ZS0hza3BmTGtLbGhmTXM4aE9TQ3JE?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-19T16:25:46Z",
+      "summary": "据《纽约时报》报道，美国联邦航空管理局官员推动让AI承担部分空中交通管制任务，以提升效率并缓解人员压力。此举涉及航班调度、监控和决策支持等环节，但空管安全要求极高，AI可靠性、责任归属及人机协同机制仍待明确。报道反映AI进入关键基础设施运营的机遇与监管挑战。",
+      "fetchDate": "2026-12-19"
+    },
+    {
+      "id": "8863",
+      "title": "NTU pushing AI research agenda - Taipei Times",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE02dnBZNDdTVW9yUmdiRUMwWUk1N25GNzNGQWE4Z0VzaUg5SHhXWi1zTnNtTnZPQjEyaXhUM2JIcEJ2ZzVWTTdieThjWEVxaFhKVmhucUh3SGFINEZ2aTRlbmpYdHYwZlIxbEtmTHZ1bTR6WHByVjl1eGZn?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-19T16:00:00Z",
+      "summary": "《台北时报》报道，台湾大学正推进AI研究议程，整合跨学科资源，布局基础研究、人才培养、产业合作与伦理治理，以提升AI研发能力和国际竞争力。文章显示高校在AI生态中扮演研究创新与人才供给角色，也反映地区层面争抢AI发展高地的趋势。",
+      "fetchDate": "2026-12-19"
+    },
+    {
+      "id": "8864",
+      "title": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs — move targets Chinese remote access, risks shipment delays - Tom's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQcEZLN2hYdFYwLXFpZkRwdGtoV3VhUVhrT2VaXzlvSXVySFNYV2dkZFVsRUI3SmR5ek5Kd0NnVzdzd1FyUUJWZndfYzEyV1djSU1NR296cjdYSWgwWS0wenZ2dUJyZkl4MU16Tk1uakhzc2RiVGJTWUllZTRZMktPUFNmR2I2dXJBd1l0UXYyRWthdXZiTkxBRlhOamJteHp5U1VGWmplQ2h1bm4yOWNLQy16eDgxT0ZlNVlhMWNTTC0tUUM4UkFUX2RfekxuX3BYRVMwbHZaLUFzU19USzhlaXh5WGxxSWRwYlQ3Z01YeDBKOE1BR2pVRnIwZ0k5OTVFOTRJdEx4ZHNkMExzcmFKNDR0ZGp4UTU2a0I1aERtX2hBTDA?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-19T15:50:00Z",
+      "summary": "英伟达出台新规，要求AI云服务商追踪AI GPU的实际租用者，重点防范中国用户通过远程方式获取算力，相关举措可能造成发货延迟。新规强化对GPU流向和云租赁的审查，反映美国出口管制压力下，算力供应链合规趋严，也给AI云厂商带来客户审核与交付不确定性。",
+      "fetchDate": "2026-12-19"
+    },
+    {
+      "id": "8865",
+      "title": "Three paths for Viet Nam in the global artificial intelligence race - Nhan Dan Online",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY1BxZzZYVU9TRFZyUFltY1VhejhQdkNPYm15T1Ftdk44N01iSnNpQ1ZBWUFJSUJybjZGakdDb1doelE3anJXZ3JzeXg0Z29tcXNxcVQtaEVVX25BTW9uLWU5UDVPQUV5Zi1wRFNoU1MwRVkwR3Fnak8wTEpRamV6QzdmMlo4c3hiYkJJZmNLckU5RUZQZXlHcVlEdmFUelJJWGxldzNybHg?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-19T15:18:42Z",
+      "summary": "越南媒体讨论该国在全球AI竞赛中的三条发展路径，涉及政策布局、人才培养、基础设施和产业应用等方向。文章关注越南如何在追赶先进技术的同时，结合自身条件选择自主发展、开放合作或应用驱动等策略，以在全球AI产业链中争取位置，并平衡发展速度、资源投入与治理能力。",
+      "fetchDate": "2026-12-19"
+    },
+    {
       "id": "8852",
       "title": "AI shopping agents: Will artificial intelligence take over holiday shopping? - Modern Ghana",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxWDNjQzA2VlNCYmc4SUlreUZMbjhZUXlVbnNrMEh2T2dmU29Rc3k5Um9EQkFVb1NfVDlTQjByTXVPUzlKcm43eFdjUzlMQnpvT2lCQlg5WTB6S3RCZ2hCNNIBXEFVX3lxTE0zVzFWZWYxTDFwZHB4MXNYRzZGMnhYQzFWOVdXamRGWVBtMWIwSEUzbWx0QW5lY2ktbmMwZ20zd0JhMHhNZkZsYXlLTTRoRmhsclpMcGotYzdtT19t?oc=5",
       "source": "Google News AI",
       "publishedAt": "2026-12-19T15:10:00Z",
       "summary": "随着假日购物季临近，AI购物代理成为电商领域关注焦点。报道探讨AI助手能否从比价、推荐进一步发展到自动下单，从而改变消费者决策方式。其核心在于个性化推荐、实时价格比较和任务自动化，但信任、隐私、商家适配及责任归属仍是落地障碍。文章认为，AI更可能先作为辅助工具融入购物流程，而非完全取代消费者判断，零售平台需在体验与可控性之间取得平衡。",
+      "fetchDate": "2026-12-19"
+    },
+    {
+      "id": "8866",
+      "title": "House Democrats Unveil ‘AI Bill Of Rights’ Ahead Of New Congress - NewsOne",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12VDE0QUJuQUhRQ0lBbmhvRnFvYkg3ckMxVEw1cVVBRmQ3eFNRbUZIT2FORXdveTQ2cDZMeVBlaVpzQU9ScjNDSEFLRVRVMl9rOFZld1paNzFITEhoWFhBWUxQT20tS0t4SXVVMExGNA?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-19T15:00:23Z",
+      "summary": "美国众议院民主党人在新一届国会开幕前公布“AI权利法案”，提出围绕透明、隐私、公平、问责和人类监督等原则构建AI治理框架。该提案意在为AI立法设定价值基线，回应算法歧视、深度伪造和数据滥用等风险，并可能影响新国会两党围绕AI监管的议程与博弈。",
       "fetchDate": "2026-12-19"
     },
     {
@@ -79714,5 +79786,5 @@
       "fetchDate": "2026-10-24"
     }
   ],
-  "total": 8857
+  "total": 8865
 }
