@@ -1,6 +1,33 @@
 {
   "articles": [
     {
+      "id": "8839",
+      "title": "Portland City Council halts AI implementation for 90 days - KATU",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU01xckI2WGw3ZFBxNzJURTYyZEhxR1RQQ2NoajJVN3ozaUh3T1FBem55c3JTWnFvTXp3NWJPSmVldjR2M1JEN0QyTXVwbm9TZktOTDY2NW1Yd2JiQUVORUdSMG8yamdrOVFiMUFzSVhWMThBZTVUb0FraGYwbExNcldtRnd4d0hLUU1LTHR4UXZVc01jYnBzc0pDeDAtcE9odlQ0VEc2OGk1MmdKbXdremllR1UzYmFkcV9CMzNqcw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-19T00:46:41Z",
+      "summary": "美国波特兰市议会决定暂停人工智能相关部署与实施90天。报道显示，该决定意味着市政部门短期内不得推进新的AI应用，需在此期间评估技术风险、合规要求与监管框架。此举反映地方政府在治理规则尚不明确时对AI应用持审慎态度，也凸显AI公共治理、透明度与问责机制正成为城市层面的政策议题。",
+      "fetchDate": "2026-12-19"
+    },
+    {
+      "id": "8840",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-18T23:43:27Z",
+      "summary": "知名风投a16z的AI投资人Martin Casado表示，尽管他对AI有不少担忧，但网络安全并不在其中，他不认为会出现所谓“AI安全末日”。作为活跃的AI投资者，他的观点代表部分业界人士对AI安全恐慌论的质疑，主张理性看待AI风险，避免过度渲染威胁而阻碍技术创新与落地。报道未展开其具体论证与风险清单细节。",
+      "fetchDate": "2026-12-19"
+    },
+    {
+      "id": "8841",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-18T22:19:44Z",
+      "summary": "数字权利组织EFF呼吁谷歌允许所有用户关闭搜索中的AI功能，并推出免费浏览器扩展，可移除谷歌和必应搜索结果中的AI生成摘要。EFF认为，AI摘要改变了用户获取信息的方式，可能影响内容创作者流量与信息准确性，用户应拥有选择权。该扩展为不愿使用AI摘要的用户提供了替代方案，也推动平台提升AI功能可关闭性与透明度。",
+      "fetchDate": "2026-12-19"
+    },
+    {
       "id": "8825",
       "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
       "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
@@ -79534,5 +79561,5 @@
       "fetchDate": "2026-10-24"
     }
   ],
-  "total": 8837
+  "total": 8840
 }
