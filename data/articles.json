@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "8894",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-20T17:26:34Z",
+      "summary": "TechCrunch报道，提莫西·查拉梅第四次主持《周六夜现场》时，以一句粗口和一段面向AI行业的呼吁结束节目。他在收官独白中请求业界为人工智能建立护栏，强调技术发展需保留人类的主导权。作为频繁被AI换脸、配音等技术波及的娱乐从业者，他的发言体现了演艺界对生成式AI风险的持续警惕，也呼应了行业工会此前在AI使用规范上的立场。",
+      "fetchDate": "2026-12-20"
+    },
+    {
+      "id": "8895",
+      "title": "'We must remain in control': Mohan Bhagwat flags AI risks, calls for responsible use - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSFNFZGVOeFpDUERsbU1DQTg0THNqZVJNZndZVFVMY3U4VHlSMFpPVlpqVWdKZFYyVTZHdFZib05IbldDaWxDUlpKUHRNckFOZm5IbHNmS3Z2bUJJRV9pNUVILVNrNmh1djc5SjEzZEJ4QnFzUjhzdGQwbkotby04enFCZFNzdVpsYmFyTnBQQ0NwbDR5TkdyUmdtTXR6YmVRdGE2VU1vMm5NeVhNcXU2Sks4NUpUMjdXQkVtVHFSQllGZDBuOGJ0QXVvUEFxOUlVMTk1ZDdIUGFhbWpJRnhMS1N30gHnAUFVX3lxTE8tcHRrYklDY2xUTk1lT3pqdzhVd0hOaVdYVHpiX1NYNFYtYlNZNnpkSHRWbmxzRWlUd2FmZ1RxLWl5ZWNQMUZMa0Q1OHVqeV9rS3dhNWdjbmhlby1RMERCYTVySDZfaVRqMWstWW1tYzJYNU5hdnJBZHpmSkVjY1ZOc1pXaC1tdVNCQVZSNnpYT0dJUEM5ZVBRdzZHaWxHWE9iYkduTXo5Z1lxRVRLbXVScXBpMkVEaXVJR1hDNzBpRW16N1Y5QnF2TXZvSzI3OGwxcXgta0RJZDl1bS14N2tHNXlzY3lMQQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-20T17:01:00Z",
+      "summary": "据《印度时报》报道，印度国民志愿服务团（RSS）负责人莫汉·巴格瓦特（Mohan Bhagwat）公开指出人工智能风险，强调“我们必须保持控制”，呼吁对AI实行负责任的使用。他表示技术应当服务于人类而非相反，社会需在伦理、监管与教育层面提前布局，避免AI在就业、信息传播和社会秩序等方面造成失控损害。该表态反映出印度公共舆论与宗教社会团体对AI治理议题的关注正在升温。",
+      "fetchDate": "2026-12-20"
+    },
+    {
+      "id": "8896",
+      "title": "‘Protect public privacy’: Portland City Council moves forward with AI moratorium - KOIN.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPXzl6SW1IVmJIRVZoNkdDc1ZraTVPZU5lTnhBX0MyUmdrVDViMVFXeEVJekJLdlF1bWF0cXM4Y2YzckV0M1RyWkpvMnhTN1ExbEVycDU4VEVROEw2VXcwQVozV1k0eURSWGtKWFBmZjBiMXFLaWk2MzEzOVd2cWNBR3hyQk5QanVBVjFWT3pCZHZIdjd5bWdwUnZCM3pldzJrV0NraFp1MjFxV2VHMThOQTc5NNIBuAFBVV95cUxOOTVfQUJKdTBUb0RTSzZXa3FoZ0tUTXcycTJCblNHaTljMnE4YW82MGxiNmc0TkNKNDlqWDRCZjNJa3g0NHl5TzdRMlMxNDc0YVNSX2NzaEVLSTVqQjRpWXZLQWVLU1RwRDdUWTJibzI4Zkk0QjNKNXdneTFfcENibktBR3JCWl83Tk5WUGY2cE85cFNYQnNlZlJJTGIxbTNJVDE3UEwtamRqbWVqTUNsMEp3OWNmMEZS?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-20T17:00:00Z",
+      "summary": "据KOIN.com报道，美国波特兰市议会推进一项人工智能禁令（moratorium），以“保护公众隐私”为目标。该提案旨在暂停市政及相关部门对AI系统的采购与部署，防范人脸识别、监控分析等技术可能带来的隐私侵犯、算法偏见和问责缺失问题。市议会的推进意味着该禁令进入更实质的立法阶段，反映美国地方政府在联邦层面规则缺位的情况下，主动探索针对公共部门AI使用的本地化监管。",
+      "fetchDate": "2026-12-20"
+    },
+    {
+      "id": "8897",
+      "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 13 - Security Affairs",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMjJSbWRnZk01VE9RX0hWZVNNS2diNkNQUm9DUlVKa2FKZEkwZFB1aEd2NXJTZmJMZzV2WHlPbTdaTEg0QTl4TXVoNFVCbXNETGU4eDJWaktmN3psMGN0M1U5akxHUVJnQnpoU3IxazJ0X1M2VWJ3NFJGbWVGWV8zdjFfOGo1b08xU04xNkt1eFd0ZTJ6d0tYNnJHT3PSAaIBQVVfeXFMTzk3akpPd2ludHZodEdDNFUtNWhKVVYwSFhEaUhHRk9rbG9DRV9kbW0tNFFGdjF0a3NtWGpxb2ZlX0FBMGRHQzNwY3pkV3hIOHg2cFNUbHg3OG9CSzNueExqRzNKZXNBV0VTcjBmbUxJRTdxTWtzeWVnQ3p1YzNkUTFkTHhBZGNjOWQxZFdESG1tRkEwREdRS2lKSEUxbE9mbXN3?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-20T16:37:02Z",
+      "summary": "Security Affairs发布第13期“AI与网络安全”通讯，汇总近期人工智能在安全领域的重要动态。内容通常涵盖AI驱动的攻击手法与防御工具、大模型相关漏洞与提示注入风险、企业AI安全治理实践，以及各国监管政策与行业事件的最新进展。该通讯面向安全从业者与决策者，意在梳理AI与网络安全交叉领域的关键威胁和防护思路。",
+      "fetchDate": "2026-12-20"
+    },
+    {
       "id": "8883",
       "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
       "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
@@ -80029,5 +80065,5 @@
       "fetchDate": "2026-10-24"
     }
   ],
-  "total": 8892
+  "total": 8896
 }
