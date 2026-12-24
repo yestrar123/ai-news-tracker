@@ -1,41 +1,76 @@
 {
-  "updatedAt": "2026-12-24 08:03:02 UTC",
-  "totalArticles": 5,
+  "updatedAt": "2026-12-24 12:55:45 UTC",
+  "totalArticles": 10,
   "articles": [
+    {
+      "title": "Win A.I. Artificial Intelligence on 4K Uhd - IMDb",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14bHpHNHQ4aEhiUHFhWk9TbnRPRFFzN1E2cnhwVVU5Vzdhcy13al9aeWttSVoxQWI5NUlEZnhTcFh5VUE5cG5sX1Foc1ktaU1SdUlENGZTd1NXM2FrZHA3NE9n?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-24T12:45:00Z",
+      "summary": "IMDb 发布消息，推出《人工智能》（A.I. Artificial Intelligence）4K UHD 蓝光碟抽奖活动。该片由斯皮尔伯格执导，讲述机器人男孩大卫追寻母爱、渴望成为真正人类的故事，是探讨人机关系与情感伦理的经典科幻作品。此次以4K超高清格式重制发行，在分辨率、动态范围和音轨上均有升级，面向影迷及家庭影院爱好者开放抽奖。该消息属影视发行与推广资讯，与当前AI技术进展无直接关联。"
+    },
+    {
+      "title": "How artificial intelligence evolved through 2026 - Mathrubhumi English",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd19zX0EyZkNiNjlDYzFwVWFENW5mWl9ibkUwQ3RHejh5RUx6THJicndlSV84SV85bU4xQ0tfdF9qQ2lZejFhRXZsaXhkUFRNUVh1QnkyOFFpTDI4d0o0SnA0TDB0Ty0xN1ZYM05lQzZIQjZ3Q1BneHNyNkNfX09semFRb0xyYW0xaXYzN0ROUWtGSzctWVNWbnptQ1RZRndUSGpvaDVpcmJkSGlQR3k40gG0AUFVX3lxTFBqQVg4cnE1NDc2UUdIV0JzdHQyUTUxakY5UkQxZEJ2QVNBMFctWjFYVHZSOFJXRm1rUjFYWWJKX3FXZzk2UEFBOElySEZvbk95UlNhN0lrUWVuQXVYdkxsbk96SEJDdUZIcFJzbGJ4b1JKQ2UxUEd5QXJWLUtWbG8tTEQ0cTZYdEttd21raV9mb25vd25VZVk1RWV4czNwVkx2OU5zdEZOb2xTYkJ6a3Y5NU9DYQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-24T11:57:09Z",
+      "summary": "Mathrubhumi English 刊文回顾人工智能在2026年的演进路径，梳理从生成式大模型到智能体系统、多模态交互与推理能力提升的关键节点。文章指出，模型能力提升的同时，成本下降与部署方式变化正在重塑产业格局，AI正从实验性工具转向嵌入企业流程的基础设施。文章亦提及算力投入、能源消耗、数据治理与监管合规等现实约束，强调技术红利与风险治理需同步推进。"
+    },
+    {
+      "title": "AI Q&A Part 1: Artificial intelligence history, definitions and uses - New Castle News",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbzF1VWFxTzhkWm8xS1lTRkpDVXJqVHhaMmM0dUJJNllpcmJnb2pCWTZ4dGw2YVdIT25rMTY2bURTZnNvLUFVd0RWRDFKbTNVbldfODk5bUNIUzB6YktKNDdmOFdPdzRsQmFHY0R1a01na1ZHamlZU000RF9tbjV5X3JpSldxdldKNVVsQ1NqS0c0UURHcEcxVVZ5RlZaWllMNXJmT3BhWU9FanpRZjM1cV9JcVhzNXUtQUswc1ZJWHUzc1hRanM5b2RkdkpUcURVUEdLRUNrUDFLZ2F4MVdYcUpVQ0tneFhqQ0ZTdEVHbw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-24T11:55:00Z",
+      "summary": "New Castle News 推出“AI问答”系列第一部分，系统介绍人工智能的历史脉络、基本定义与主要应用场景。文章从早期符号推理与专家系统讲起，延伸到机器学习、深度学习及当前的大语言模型与生成式AI，帮助读者建立概念框架。同时以通俗方式说明AI在医疗、教育、金融、制造与日常消费中的落地形态，并提示其局限性，包括幻觉、偏见与数据隐私风险，为后续专题讨论作铺垫。"
+    },
+    {
+      "title": "AI Artificial Intelligence Ventures Weakens as Early-Stage Portfolio Valuations Face Scrutiny - kalkine.ca",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaElrV0hrNDJMSTdmYmJWSUdseEgyOGxDam9mWWtMc2U4WXZaencxQzJQdFRacTdaU21KaXNEUVNZWFVBSVd3Mm5DcUo3bkJCbE1HLVVrMF90bjY3RlBYUjkyMVg0bldoVldHOGR3akQ3ZWN3MkYxMEU3LXhTSzBRY3lGMENrZlk3UlBOb3B1UExDaDNnaTd0SDRQdHhEbUZvSzZRZjk1TnFOZFZCTklJUkxSaVhyLTd0THc2RVBjQ2c5YUlUUS1tX3lodVQ4dHZZOWVKOE5LUFg?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-24T11:52:00Z",
+      "summary": "kalkine.ca 报道，AI Artificial Intelligence Ventures 股价走弱，主要原因是市场开始审视其早期阶段投资组合的估值合理性。报道指出，在AI概念热度带动下，多家早期AI标的估值快速抬升，但随着融资环境趋紧、盈利路径尚不明朗，投资者对估值假设与退出前景提出质疑。该股表现反映出当前AI投资主题从追捧概念转向关注现金流、商业化能力与资产质量的分化趋势。"
+    },
+    {
+      "title": "How AI Assistants Are Changing Smartphone User Experiences - TechBullion",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRTZRNWNBVnQxTlY1eG1VR3FxN0xmR3BieXZyaW40OUlJakFjRGstUkJsU3lBcExZN1hSUHQzUXgtLU9fZXB2c0V0MHFGNXZqRzFDNjVDbVRMLUFaTFd5MzQwWEhWZlN0MXJUT1kxb2plN3d5Qy1sUjZNTkFwRklCcHlQa1ZGak5xX2M4?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-24T10:30:04Z",
+      "summary": "TechBullion 分析AI助手如何改变智能手机用户体验。文章指出，语音与多模态交互使用户无需逐层操作应用即可完成任务，AI助手可跨应用调用信息，自动完成日程安排、消息摘要、图像编辑与实时翻译等操作。端侧模型的发展提升了响应速度与隐私保护水平，AI也正从单点功能升级为贯穿系统层的入口，推动手机厂商围绕助手能力构建差异化与生态壁垒。"
+    },
+    {
+      "title": "AI in 2026: The year artificial intelligence moved beyond the chatbot - Firstpost",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWTFOYVJWZnF5Q3l5eUVPZTJGSmVtdUI3d1oxN3IzWDVDX0l1NXdzZzdLM3dHOFI1MjIxcGJQN0RCeDRZMUZWUkdoczhlMmVzQTZjZVJhbS0yYzM1Mm5RcmlvQnBVTnNMRnFad3ZTWU5jaE00ODE5S3ZWaWs0UGhzdFJ6VG55ZmE5OFlRTVVEdWhjNzVSZGhlRDVodm1jZkRSMjdOQ0RBUlYteVgwVG5WV3hLRDFWQWpf0gG4AUFVX3lxTE1ZMU5hUlZmcXlDeXl5RU9lMkZKZW11Qjd3WjE3cjNYNUNfSXU1d3NnN0szd0c4UjUyMjFwYlA3REJ4NFkxRlZSR2hzOGUyZXNBNmNlUmFtLTJjMzUyblFyaW9CcFVOc0xGcVp3dlNZTmNoTTQ4MTlLdlZpazRQaHN0UnpUbnlmYTk4WVFNVUR1aGM3NVJkaGVENWh2bWNmRFIyN05DREFSVi15WDBUblZXeEtEMVZBal8?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-24T10:10:59Z",
+      "summary": "Firstpost 刊文称2026年是人工智能走出聊天机器人阶段的一年。文章认为，AI正由对话式问答转向可自主规划、调用工具并执行多步骤任务的智能体形态，深度嵌入软件开发、客服、科研与办公流程。同时，多模态模型与长上下文能力增强，模型开始直接操作软件界面与业务系统。文章也指出可靠性、权限控制、成本与责任归属等问题仍是规模化落地的关键挑战。"
+    },
+    {
+      "title": "Artificial Intelligence Use for Celiac Disease-Related Information: Patient Perspectives and Associated Factors - Cureus",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTFdaQm5pX3VGdWs3S0xfd2wzSE9rUFVabmhmNTNCSUJpZl9QenlMcEZ5UVJXYU1mZFN1UWtVZWpYZEhYUXI3dXAtUUhHRHV2ZlU2WDQ5Zm13SDItRnJGd3lkZXhySU5obUhNRDVidnEwaUtEMHZRbEtTckJwOHRRTkZlWU9pNEgweXl4c3BfZDhXV191OW9acUJUc0R5WmlGNjJNbFpaWUZLUWlwOUFpOFlscnRBR0FqVXN4MTlwQ2Nfc0FHN2VRaUxLSVAzNTduenV0ZTltY2pVRW9nYXRiQnNyZw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-24T10:01:55Z",
+      "summary": "学术期刊 Cureus 发表研究，考察乳糜泻患者使用人工智能获取疾病相关信息的情况、患者态度及相关影响因素。研究关注患者借助大语言模型等工具了解病因、饮食禁忌与无麸质饮食管理等信息的普遍程度，并分析年龄、教育背景、健康素养与信任度等因素对使用行为的影响。研究提示，AI在慢性病健康教育中具有潜力，但需防范信息不准确风险，并强调医患沟通不可替代。"
+    },
+    {
+      "title": "Serena Williams Enters the AI Race, Revealing She's Building Her Own Artificial Intelligence Agent - www.techtimes.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QZl9NMm01MlJCaTF4YjdlYnh3WDJ2RG1KcG5MVFdvNUM2d3FCWHNMUGVnUWVOTlAwZVl6Yzl4ZHRRT2ZMZklMV09vX0xMMGxQVUhrbXhPV3N0cEl6dGdEZFBXT3FyODhOeUluNjBpNW1VRHgtaGtTYg?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-24T09:01:23Z",
+      "summary": "TechTimes 报道，网球名将塞雷娜·威廉姆斯宣布进军AI领域，正在构建属于自己的AI智能体。报道称，该智能体将结合其个人品牌与业务需求，应用于内容创作、商业运营与用户互动等场景，体现名人借助生成式AI拓展商业版图的趋势。此类个人化AI代理强调个性化与品牌一致性，但也面临技术团队、数据安全与产品差异化等挑战，其实际能力尚待验证。"
+    },
+    {
+      "title": "Can artificial intelligence break the encryption protecting the digital economy? - The Arab Weekly",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaHI1cmdmTVItS2I2U2xMY28xZkFHb1RxWjE5NHhEYnpuRGYwY001bXMwLTM3RXBVa01fbE5CbFE4T1Y2elQtMElQT1NneWxzTmFuT2NiR2lRanowMnVzckpEdE1TemMwcFZCSDJXLU1vcUNrVVJUa3lUYnFlR0VXMlVVQ2N0Und3THhJY3VXbHRsR2RHc0dYUWRzYnVXQQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-24T08:34:15Z",
+      "summary": "The Arab Weekly 探讨人工智能是否可能攻破支撑数字经济的加密体系。文章分析，当前主流公钥加密依赖大整数分解与离散对数等数学难题，短期内AI本身难以直接破解；但量子计算与AI结合可能加速密码分析，并带来自动化漏洞挖掘与钓鱼攻击升级等风险。文章呼吁推进后量子密码迁移、加强密钥管理与安全审计，以应对中长期安全威胁。"
+    },
     {
       "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives - The Guardian",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaEtNdm9wSjlXRjFqQ296bjR6aDFkUERZdDJFVWI3bHJ0RFJfSVhxUzBZTElHaHYycnQ4Rm9xR1ptLWJlMWM4YUUycmlfTF9fVFIzLVhhcjhHdWNOcE9UNnBKSUhLei03anYxSUlrbnJEMzZJRGowc0xlLXBldkVyekZJT2IzNVhYcXZRMjBxSDN3RExW?oc=5",
       "source": "Google News AI",
       "publishedAt": "2026-12-24T07:00:00Z",
-      "summary": "英国《卫报》报道，AI驱动的“恶意机器人”正大量抓取英国文化档案网站内容，导致服务器负载、带宽成本上升，并可能迫使机构限制访问。此类自动化爬虫不仅加剧基础设施压力，也引发版权、数据治理和公共文化资源可持续开放等争议。相关机构需加强机器人识别与管理、访问限流及授权合作，以在AI时代保障公众对文化档案的正常访问。"
-    },
-    {
-      "title": "Why Sam Altman wants a US agency to cap AI intelligence - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSE5iNWd0LWZQbElfZGhBSG9NbUxoMUtTd052bnNEN0ZRY2hybTVtRjBUUkppcnozNmNkWl9rZTFWVWwzd29RaWhIQmo5TXlVY3dVYks4dmRjbTgyWHhOZU82VzEtOGJrZzVoRExLNllSbnNUVlI3RnVoOXROeFlsMS1sMW1kenFUQWF3ZUVTclVBOTdoaVlfQ3MwUnhGRHhvM1o3VHNWZE9RNVgtdFppazNlT0xBVk5CY0FBR195S2Z0NWhJVDRJUmpJeExjbldDbG0tNdIB2gFBVV95cUxQNU1hLVRUV3d2NW45aks2VGhVUE1WZWNEa2doUDk0QW82ZHh5YmlEQjVmcjVFSC1SazZBamRYeW5IaWxNMld5ek94TjM1MjJ0SmNJdVVmSmtoRnpqWC1RX0VkTHFOcWd5b05RYmM2WGtvbkFCNGhlMjZ2RU9GNERFUDhIYUlUbDJvUTBWUFEzb2NTRnpiNGI2N1ZHaFRLb3RZbEwydzZzaHQ1WXBRMWtpeXU4V3pCWUxhcHBodThYYnRvZUFfRUx2MS1ZMEY5ZThaUFZJeDVEcVQ4QQ?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-24T06:24:09Z",
-      "summary": "据《经济时报》报道，OpenAI首席执行官山姆·奥特曼呼吁美国设立专门机构，对AI能力实施上限或分级监管。他认为随着模型在部分任务上超越人类，能力快速提升带来安全与治理挑战，需要联邦层面的许可、测试和透明度要求。该主张反映业界对前沿AI风险监管的推动，也引发关于监管边界、创新与竞争格局的讨论。"
-    },
-    {
-      "title": "Why Canada is asking citizens to keep cash at home amid growing fears of AI-powered cyberattacks - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUXd5QlhWc2s5YVJkNE8xQlFIVnB1NjcycnJuTEFoVDBJT3h3WW5DN1N5Y05oLXZBZFJydXJBNGJodFZjRHAxQW9QNUl1enBGX25hNkEzU1RMa0FPa1d1QmF6MHlpUndlWUlfX0hybVV0bnFJYVlqSU14Q0tjVVRmNVNfY0NETGtGcVhhTWc3REU1eHpLcEpkcGVrWktOUW5qZDFlNXBQSndfM3RUVXJOZkpmYUNfa1l2OWRTYVBobzlBeDJGVGhRUmdxWGJ4SU9TRXB4cjhUX0V5QUNiMS01bGdYbER2N1JKSkhUZHNQOEd4QkNuUHlJRTNVR1LSAYICQVVfeXFMUGhlUGZ3dHhib0IzWkpSWkNHcDctbVNYTmwxZ2VGVmlUSVlTbHJ5Y25fYUFmaV9rdEs3WnpEcVpIUVV2N0llSm5jblQ4Nk4td19DNEtaTWlsYWZRVW83Z0k3TUxyRXFERnQ0emozOTNHWUtBQmJtZ0RzamJZSl8zNXNENmxjS3NhRFJ4TjVSc1lrZlliNFVlaG0zTGc2Vm1yS3dma0F4ODhvWjRpYWtaWVpUUWJvUlliNHBoOEtXWkhCRmNST0N2MkNwR3RMeHRqQWtpbkJPc3dmbURwOW9qWUt2WGhhRjJWdUY5NVVzVmljbEptMnN2MFlzdEgwbEtUcWZB?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-24T05:53:56Z",
-      "summary": "据Livemint报道，加拿大在AI驱动网络攻击担忧升温之际，建议民众在家中保留一定现金，以应对数字支付或金融系统可能遭受攻击、出现中断的风险。AI可降低网络攻击门槛，提升钓鱼、恶意软件和自动化入侵的规模与速度，关键金融基础设施面临更大压力。此举属于应急韧性准备，强调在数字化支付普及背景下保留线下支付备份。"
-    },
-    {
-      "title": "'Models surpass humans': Sam Altman seeks federal agency to regulate AI - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPTG9Lb1NIVGlPNVlQV1VFbExlUEZxUXQzVkFLbzlHcUk4cHJrQkR1bmlyQmhHbEVPd1dOUTVEQkN4VEtDUXp1NHZURnBfT1cwWjI3UkszamdtQ2t0VlhpeDRoeEtqNzFwdVg5bUlmZHJ3VmtmdmVLbkZCb19DVzhqc01xdENuSEY1TGxBMVJNZFRyejFYSFpQc3A0T0tvS2pNMHVxVUlHMjhOV0ZidjJNSUYyQ3k2WnNYekFFTlpReDQwOUlzS29xZS1QWV9MeTlBZWxsVnRRZnA2Y1h6c2JRekdjbF9kWTk5OHE5NmhZWHZaa0Fz0gH6AUFVX3lxTE8xM3MzVFpGNTVXNmdtU0JNNWtKY2x1VzRzNjhxVGZIczNHVWVwaVBsS250TEtZeUkzMU9YT2dhQ2NvSWd3RlFBdTd3ZWRvcVVrR3N3R1BPT0xFWjU3elZFdE5TNVhhMjVBU083TG5XVzZvWW9wRUFHSVFScXE0TTlYczhVeEZWemJXbDNvazNWbU9VYWhPQWVDXzFoUzREOFpTaFU2a0RyNGlCaWMtZXlXd0RXU1ZuOHg0WE5ZYXlmVThrRDBKREtENnpmSWRudVhiOVkwdUdPc1V0QkMzXzFqRy15bmlueHJoMmp0eUxyb1pTVGpHbTdwOEE?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-24T04:02:42Z",
-      "summary": "Business Standard报道，山姆·奥特曼以“模型超越人类”为由，呼吁美国设立联邦机构监管AI。他指出前沿模型能力快速跃升，需通过监管、评估与安全阈值管理潜在风险，避免能力失控。该表态将AI治理推向国家层面，涉及许可制度、能力测试与责任划分，也引发对监管是否抑制创新、如何保持美国竞争力的争论。"
-    },
-    {
-      "title": "DPR Members Push for AI Bill, Support Domestic Artificial Intelligence Development - Kompas.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaEZJaFBlaWRVR1VFemxRbzV3a2E4UUtRdGVyVVZrUEl3Y0c0djVOcjFSWUlOY2xoOVp5eG5oZnVUZTF2R1dlcmZFT1pqdUx5OFE0aW1CTXRZc0VYaG1vcGpPLUViY2hOcGZ2SkdlSW5uRUJNRHF6VDJYUzhQMUI3OE95SXRlSDBybTJaeUdKMmd0dnc0cFljcERpNkR0ZUI5c2RCMDRyX2V0WHBOZ2w5d0Q3RVlsRmlIaWhWODduSDd4bXAyZFNV?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-24T03:29:21Z",
-      "summary": "据Kompas.com报道，印尼国会（DPR）议员推动尽快出台人工智能法案，并支持本土AI产业发展。议员认为，立法应兼顾风险治理与产业扶持，在数据主权、伦理安全、人才培养和基础设施等方面建立规则，同时减少对外国技术依赖。相关讨论体现印尼希望在规范AI应用的同时，借政策引导形成自主可控的人工智能生态。"
+      "summary": "《卫报》报道指出，AI“坏机器人”正威胁英国文化档案的公共访问。大量自动化爬虫高频抓取博物馆、图书馆与档案馆的在线资源，导致服务器负载激增、访问变慢甚至服务中断，部分机构被迫限制访问或增设验证。报道强调，这些抓取行为多用于训练数据收集，与合理的研究访问不同；机构呼吁建立许可与流量管理机制，在数据开放与公共服务可持续性之间取得平衡。"
     }
   ]
 }
