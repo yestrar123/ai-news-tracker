@@ -1,6 +1,51 @@
 {
   "articles": [
     {
+      "id": "9055",
+      "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - WPBN",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNY2twTjFyOTI0WjNjMFdrU3l4blRoNk1Ed0stRDBVWVktQnVkOWVwcXlaS0RPdWhRTkRvY012RGE5VGt6TlU5Q1plaFh5Z3NWQmNYUjByN1VuV1B2Z3B5aDNYSGx0Qkl1dVJ0Q3RjSy1VUDBqVDRFcnZHaEluYXZuUHQ0UnBJVERFS1Jxd1V2a1FQSW5hMElDT01sVGxsaUtGX2JneDZYdnVKUkk2Slh4QmlhQko3WVA2NFVIVkphTTNfVTQ2TzdSY0RPUTNacllaZm5kZktyVHhMM2ZMN0p1ckFtVQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-24T19:44:19Z",
+      "summary": "OpenAI首席执行官山姆·奥特曼呼吁美国设立新的联邦人工智能监管机构，以专门负责AI治理。该表态反映出头部AI企业正主动寻求明确监管框架，而非完全反对约束。奥特曼此前多次主张对先进模型进行许可与安全测试，新机构设想或涉及跨部门协调、风险分级和问责机制，但具体职能与立法路径仍待明确。",
+      "fetchDate": "2026-12-24"
+    },
+    {
+      "id": "9056",
+      "title": "Authors say Meta uploaded 82.7TB of pirated books while building Llama - BetaNews",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qZUZwcy1KOGk5LVItTW5LNkNMZjFKWGFuU2syVFBNUmRfNEFHRF9uRmxLSGZkdENicnhfVXZ5YWpZZzJEUDBvb1RYN0R2MDlSVDBLc3QyZ2RsMzltQmsxMkVrMUY4SlUyUk44SHh6bw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-24T19:31:19Z",
+      "summary": "一群作者指控Meta在构建Llama模型过程中上传了82.7TB盗版图书数据，用于AI训练。该指控凸显大模型训练数据版权争议升级，涉及数据来源合法性、版权作品大规模使用及平台责任。若属实，Meta可能面临版权侵权诉讼和监管审查；案件也将影响AI训练数据合规边界与行业实践。",
+      "fetchDate": "2026-12-24"
+    },
+    {
+      "id": "9057",
+      "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNVzRseGJTLUlfME52YmRCN0RQamJQUndYcWZuemc4OHNXMjlNdWdaYkFicC01VFl3SzlRTUlEZ3E4SVd4cW5QeFp0SkJpYWVzZmNMbXhYNk5xT2JHTDZUanVaTEZ2eWNvNVBqY1FXcWZoLXlPZTh6TDl5bEQyN05MOEt4Zl9XS0pGamdfVy05UkZURzZCMW1Tdm40ZUVNeHZNMGd4RWkzeW1oSVlOUHVoUUNnbVhXRWQySFFKd2dCdWFDbWZ4bTJYN3RVa1hIUE95cGtOWm55cG5LdWxwTEFxZ1ZudEs2QjE0c1AyQ3FhemEwMElPdmpFd3ZmNEtSYlVTSEFUcUdUdVM0YmJMOE1oeUVoVTZYNXc?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-24T19:14:42Z",
+      "summary": "《环球邮报》文章认为，在英伟达和Alphabet之外，美光科技可能是当前估值最低的AI芯片股。逻辑在于AI服务器对高带宽内存HBM等存储芯片需求激增，美光作为存储芯片供应商受益于AI算力扩张，但估值相对算力龙头更低。文章或从盈利预期、周期位置和估值比较分析其性价比，同时提示存储行业周期波动和竞争风险。",
+      "fetchDate": "2026-12-24"
+    },
+    {
+      "id": "9058",
+      "title": "Stanley Druckenmiller Dumped Palantir Stock Earlier in the Artificial Intelligence (AI) Revolution. Here's Why He Just Bought It Back. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQenZyQnpDNUQ3Z01mOEZpV0JqSHREWXYzcEVZUllaaC1zYlhiTnoxX2lkelBZSlFmSjdQRUVHaGZjWTUzTlRBVVdJa0g4VUJnRHQxV1dZcDlPQXNfX3ItWmhPVlRraWdnWEd3Z0Q3TmxYLXF4UkxGcDVlYmphRnI2TVpDUnptSnRpbTJhZUlBRkRicEZSR1A5X1BmSkpVZUw5U1NTVXVBU2xoYXpzVk00QVQ4WWtHWDEtVWFMSWY0dEhvQUpWMTUwLURtWWhFQmhjdWtUR2FVZHJaLVNrTWpVRlJuX09vZFhIUkFpTHhQLWhwc1ZyS1VER0R0TnRJNGpEZWU4?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-24T18:00:02Z",
+      "summary": "知名投资者斯坦利·德鲁肯米勒此前在AI行情早期减持Palantir，近期又重新买入。文章分析其态度转变可能源于Palantir在AI软件、政府与商业客户订单、盈利增长等方面的表现超预期，以及估值回调后风险收益比改善。该案例反映机构投资者对AI应用层公司重新评估，但Palantir高估值和波动性仍是关注点。",
+      "fetchDate": "2026-12-24"
+    },
+    {
+      "id": "9059",
+      "title": "MeitY proposes AI framework to extend accountability across lifecycle - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcHdEdFdQZGlMX2Fad2VtbmN1RlhZNExVVWdUM1lSZ0dncVlWVTduN1BzSEpoS1ZaWTFhUEV2V1BRbDVvV3lSWENtRm9DSkpXd0VKblk1T1haUkppMmR0LXJDRVExN1E2eHZfUWpRVjFNTlhrbVVWZElORENBajZVNTBiSXFFaTlBcFc5Ni1QQWp6Vm5VVXlwQzBncVl1WTRUdDUyUXRmZEFKWXlVMk9pOXE5MWcwYklWTUpOVHppbmI0QWc0MzZXcDZiRkdzd1dSTUhZ0gHYAUFVX3lxTE9aZTVRYzdZRWVfQkRzd3R2Vk9wTDVnUmlOdGtoWnpoenZMNjRtcDl3cEpOa1RXVUR4dzEwQVFHWXgzUkZkWFBBX0FNbVN4YkNybEdLdXVJcmRJNmhTWG5FZXVrUWd0a0ZuUThTSzRmZkpfbGFZZktWY1k5a2dHeHh6SWFka2pnUFpIdklYWDdOdzVZV18zUjAwQmxZMmEwTGVkSGNRYUhXcnc4UzRURXFFbFRyX21vTV9aTEZqX3kteDFkZ3RidHk3Zk1fZmxsSXZXWnRWZkVOMg?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-24T16:35:38Z",
+      "summary": "印度电子和信息技术部（MeitY）提出AI治理框架，拟将问责要求覆盖AI系统全生命周期，从数据采集、模型开发到部署和运营。框架强调开发者、部署者等各方责任，或涉及风险评估、透明度、用户保护和事件报告等机制。此举旨在在促进AI创新与防范风险间取得平衡，具体规则和落地时间仍待明确。",
+      "fetchDate": "2026-12-24"
+    },
+    {
       "id": "9046",
       "title": "Win A.I. Artificial Intelligence on 4K Uhd - IMDb",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14bHpHNHQ4aEhiUHFhWk9TbnRPRFFzN1E2cnhwVVU5Vzdhcy13al9aeWttSVoxQWI5NUlEZnhTcFh5VUE5cG5sX1Foc1ktaU1SdUlENGZTd1NXM2FrZHA3NE9n?oc=5",
@@ -81478,5 +81523,5 @@
       "fetchDate": "2026-10-24"
     }
   ],
-  "total": 9053
+  "total": 9058
 }
