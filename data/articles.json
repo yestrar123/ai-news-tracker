@@ -1,12 +1,93 @@
 {
   "articles": [
     {
+      "id": "9107",
+      "title": "Domain expertise key to AI-led business transformation: Anand Mahindra - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMDVsdHpLWUl5WjlPTHd6cVhqSld2dkJvcFplMlliTTc2NzFUS0dPbXR3WEdJaGpRSDB2S3JTeFdnQl9wZjNrR0xLaF9tNU1JeDMyenRkYzFpbk5tZmhMTWs3MWhXMTloS2JJLVE2SHNwVExiVmJtMTJlYzlJcWNyenlHS0JEWS1GMXJWdUUyd2NDazllQWF4c3BLbzM1ZUh4RnFtSl9oM2ZpaWZLaWxiQUVFa2Z1ZVU3MHdvUXJpamhZeklSLWVSdUlyQmYxSkl5aFY5eWlySGJmMUV4N0JZa1VMX2Z0WlZJWTRJbDVpYw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-25T11:35:50Z",
+      "summary": "印度马恒达集团董事长阿南德·马恒达表示，AI驱动企业转型的关键在于深厚的行业领域知识，而非单纯技术堆砌。他强调，只有把人工智能能力与具体业务场景、产业经验深度结合，才能真正释放技术价值；企业应避免盲目追逐概念，转而以专业洞察牵引AI落地。",
+      "fetchDate": "2026-12-25"
+    },
+    {
+      "id": "9108",
+      "title": "Does 'The Big Short's' Michael Burry Know Something Wall Street Doesn't? The Esteemed Investor Sees Only 'a Fairly Small Place' for Frontier Artificial Intelligence (AI) Models in 5 Years - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxONHZqbEpZZkhwNWpzbDZzOG9RRE1Id1pwMTNFVGQwRlFydTMyTFlvZlBqbXhKZDBVczhWeGxfZWNrNHJKdnMxcEhHWVpTUEFTYU41RDB5NngwQ3BBbkRJSkNMUVIzbVJnUkJrUWUzTEQ4TTIzLWNLSU9IRGVOT182NkVYY1pjVGk3bldlbzd4c25Ubml3WjRqZks3NHlUVEwzRXFZWllVdzRjV3gtNGdQR0gwdEppWTY4dmFTdFBLVGFhem4yZkV0T2NrM1ZLakhYNmpDTkhiZ3RYbTRXVXVjLTdBMTM5dExZTjYxS0hIM2ZKX2haYkVMbjFhYXJUVGJIY1hzbmFFWEp0T0xjR0tZOG1FWTZGYm9lUVM4MEZCUFI3MjlnVndjd0QtZnFDd00zTmJPR3pVLVdOYUUyY3I5Z1FiOEZQUQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-25T11:22:01Z",
+      "summary": "《大空头》原型投资人迈克尔·伯里对前沿AI模型持谨慎看法。他认为五年后，前沿AI模型在整体经济格局中只能占据“相当小的一块位置”，暗示市场对AI商业化规模和速度存在高估。这一判断与华尔街的乐观预期形成对比，反映部分价值投资者对AI资本开支回报的质疑。",
+      "fetchDate": "2026-12-25"
+    },
+    {
+      "id": "9109",
+      "title": "'AI ushers in a new era that will bear its signature, but 2026 was marked by warnings' - Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSzU2QjZaSV9GM1Q0bVF6NEVEeWJfSUNXN0taMzdjNk5EaEVZSFA4TWc4OXBDX25qblNzVThKMURJTm9nZDJFdmYyeTRPVGd4QVNzcUxtbGJFWDQwOEdTLTVTRHNKQ3lpcDJ6dW1qN0NkR0Z5SGJpMG5CWjRKWl9GcTJMMkl0SWJVWDVNclNKa0V3cU9VeVJDSzZNZkdLT3QycnZUbUo1bVYxZlVURnA0YWdrbzRydXNDQ1lrVF9IZ0Y5T25VMlhzUVpkY0kwSEZ0LUN5MmpzempVQlFnNmFsTFZvOWplRkU?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-25T11:04:09Z",
+      "summary": "法国《世界报》回顾称，人工智能正开启一个将深刻打上其印记的新时代，但2026年同时也是充满警示信号的一年。报道指出，AI在快速渗透经济与社会的同时，围绕就业冲击、能源消耗、内容真实性与监管滞后的担忧不断累积，提醒各方在拥抱技术红利时须正视风险。",
+      "fetchDate": "2026-12-25"
+    },
+    {
+      "id": "9110",
+      "title": "Epi’AI highlights legal and ethical challenges of artificial intelligence at Benin Digital Law Forum - Tech Review Africa",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSDhra0hncVBVaXVuNFBSeXNkUXNHNUpZVWRaUlFTTC1ESU9UYlNaNEVpZ09DbjQxQktKdElaZ2VLTm5NektwTWltdnp5UllBN2VkUHFxalJzS0hQRXdEOFRjTW9ZZ0tITkU1R0FGakRQVDlvN1BxckdKczg1Yk1ndWlSN25wN2tvbjJXZUV5ZWFLcVRJVUxsd2x3NVllTmx3QXVLTDVneTNsWGNDaW1QaV84Z3Y5emRCWGJpN1BWZndmRnQ1UTdtTUxEOWlBLU54eXUtdw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-25T10:16:39Z",
+      "summary": "在贝宁数字法律论坛上，Epi’AI项目聚焦人工智能带来的法律与伦理挑战。讨论涉及算法透明度、数据隐私保护、责任认定与监管框架建设等议题，反映非洲国家在推进数字化转型过程中对AI治理规则和伦理底线的重视，也凸显发展中国家争取全球AI规则话语权的诉求。",
+      "fetchDate": "2026-12-25"
+    },
+    {
+      "id": "9111",
+      "title": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUWs3RDBiTmpCU09qSzM2UVhKcEtoeWRydWRpVlZYTkt3VzJIdHM3c3BjRGNpUXBiMFJwYWV6a3VFcDVDNXpXVVNwLV9BXzV4bV9vQVY2MGNKSXdWTmdBb1NKQkh3VjFzY0xlUVduaV9Rb0MxRW52RVpLQUJUR3dSSjJlOTF4TWc3TWhSdEtsd0pxbEFVTVE0dDF0OC02ZDNRR3VqTFNkOElwTGRZY3VSQ2hMY3RIZw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-25T10:09:02Z",
+      "summary": "财经媒体The Motley Fool援引华尔街分析师观点，指出两只人工智能相关股票仍有超过50%的上涨空间。分析师认为，在算力基础设施与AI应用需求持续扩张的背景下，部分标的的业绩增长尚未被股价充分反映，但同时提示高估值与预期兑现的不确定性。",
+      "fetchDate": "2026-12-25"
+    },
+    {
+      "id": "9112",
+      "title": "Where’s AI heading in 2027? The trends that may shape the year ahead - WMNF 88.5 FM",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB4WlJPQ08zSHNhYnhyX2ZHTnJmR1VuZUkzYk9ILVFJOGstTmMyWnh5bHNkdm9VVG9JUWxUN0dOSkM5aHZKSXJKdmRzVFUwOHZnZlVfLVB0NnZMZnY4cUxFMlF0RW9fM1ZkX0ZFNXV6V1hGal93b3QySFJGQ3k?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-25T10:05:52Z",
+      "summary": "美国公共广播电台WMNF的节目探讨人工智能在2027年的走向，梳理可能塑造新一年的关键趋势。内容涵盖AI智能体与自动化、企业与消费级应用落地、算力与能源约束、监管政策演进等议题，并对技术能力提升与社会风险并存的局面作出展望。",
+      "fetchDate": "2026-12-25"
+    },
+    {
+      "id": "9113",
+      "title": "Making AI intelligence a collective effort - CIO",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMHc5eFp0RGJvSTR2dUxjd2FIRVk5MmZEV2tNLS1jX2lCc0tDNHkwaHJvYnRYbFRGdmp1djA4S1EwODlaN1FBTUtFQk5Eb19mdU1mTTJQWmFuX2xjMzItS1dIR1l4bGRUY0l3YzFvbzJ4c0dlZktOR1o1cUl1S0pqcHN4TS1CcVZDZGY4?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-25T10:02:01Z",
+      "summary": "CIO网站刊文探讨如何让人工智能的“智能”成为集体协作的成果。文章主张企业不应把AI视为孤立工具，而应通过知识共享、跨部门协同与数据治理，将分散的组织经验汇聚为可复用的智能资产，从而提升AI在决策与运营中的可靠性和整体价值。",
+      "fetchDate": "2026-12-25"
+    },
+    {
+      "id": "9114",
+      "title": "Meet the Artificial Intelligence (AI) Stock That Could Double in 2027, According to Wall Street - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTWs4T1R0OElMNXBDVXhhRWlZand4b1hEVWFIWkxBSXBmbjNTZzR3V3h3SjJaRWh4aUdWWV8wT2R5anlkSExGTVFlOTdRbTVSRzh3R1g0aU1iU1NsU09iaFRtMW9GX0dqYUNjazJWVlhkNEdreXZLZzdKYUgxMkZWdGIxbUpuWXRLM3hFZm9KTml3WVBaMjVMVThyWllBV0V1RlVLYTRjNjVyWXlrOHpOUWhmMG1oa010NmUzaDJNUlZQU2lzb2JGMUY5NTNJLWJB?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-25T09:10:02Z",
+      "summary": "The Motley Fool报道称，华尔街分析师看好一只AI股票在2027年实现股价翻倍。文章分析了该公司在AI产业链中的定位、收入增长与盈利前景，认为其具备较强成长弹性，同时提醒翻倍预期建立在乐观假设之上，投资者需评估竞争格局与估值风险。",
+      "fetchDate": "2026-12-25"
+    },
+    {
       "id": "9102",
       "title": "AI boom could raise demand for skilled mathematicians, researchers say - Business Standard",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVHhqWUFHV0tlMGtDRXNfV1BIOUdqdGFXZnVWb2NsX0ZwcWI2OFJlY3BlLTJHOVRxTFBvMUx0dG9pcTVfeEx3a05BLWtjSVNzNm5Vc1d6d013N3FtamZ5QUpCcTBzYXVUTGotTjBsZXFEZk9jMnRLX1V2TlhhMjdqYzdZMTNLNFdZTmk1RXdKZkpVZ0d2eVBPODBTOXFaRDlJOUtJX0NFcm1UYUplUF90Q3VBaDBPVjI2eUo2cUVQYWFTTHZsOTVVQzRLUWNFT3ZoMGdZMER2X2FhS29hd2x4SDlQRm1oQkxIeVlKaDNQTdIB9AFBVV95cUxNWGQ0R0l1OFNKNkhwcGpMZGJBTVljOHVfLVR4QWtzdHVPLTZuSTR2Qi1fWDg1dV81ZzVnX28zUWlUbUNIbS03SG90RUhVenZiVElydU5iSWhHbEF6NmZEQ2FpMktHemx4aGFsX3djTEFWMFhRVUtGNTk3cHlFeGZCMFFBN1o2NE9oekpZdTJOYk9PbnhjSERjaXVqQnBCWUJ4T0FXWHRDbnItMkRzdm1jQkg4aHRUbnFiazlBdTlWQmxPeDJXc3RQUXR5MDd0eExPUjlzN3NWamxtR29RVkFPaHhKQ2VwYjJyRk5zR3gza0gzcVkx?oc=5",
       "source": "Google News AI",
       "publishedAt": "2026-12-25T08:07:41Z",
       "summary": "据《Business Standard》报道，研究人员指出，AI热潮可能推高对数学专业人才的需求。随着大模型训练、算法优化与理论分析日益复杂，企业对具备扎实数学功底的工程师和研究人员的需求正在上升。报道认为，数学能力在AI时代并非被边缘化，而是成为支撑模型可解释性、效率与安全性的关键基础，高校和求职者应重视这一趋势。",
+      "fetchDate": "2026-12-25"
+    },
+    {
+      "id": "9115",
+      "title": "'The New Normal': Cabinet Minister Warns Public To Prepare For More AI Cyber Attacks - HuffPost UK",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQTBpbGZEQmlFSDQ0WmUtZ09KS09EVDdFbEl4MmptZmlOc2o4bW5nWUo5N0NFN1JsZHQ3REUwTlljVW02dk02SnNqaDExdTNJVlhUbXFwMDdOa3lHeUo2UE1qaGZSc1NUYkF1RVNkTEJaWmYzcGI0YU8tbmI5UTE1UGxxLUtiMXF4dEhtWXphYURYQW5mWXJwR2RhOXI5NjAwV01QTkdVUV9RZnM?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-25T06:51:29Z",
+      "summary": "英国内阁大臣警告公众，应为更多由人工智能驱动的网络攻击做好准备，并将其称为“新常态”。官员指出，攻击者利用AI提升钓鱼邮件、恶意软件生成和漏洞利用的效率与规模，政府呼吁个人与企业加强基础防护、及时更新系统并提高安全警惕。",
       "fetchDate": "2026-12-25"
     },
     {
@@ -81946,5 +82027,5 @@
       "fetchDate": "2026-10-24"
     }
   ],
-  "total": 9105
+  "total": 9114
 }
