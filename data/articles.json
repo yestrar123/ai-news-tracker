@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "id": "9143",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-26T21:30:32Z",
+      "summary": "报道称朝鲜黑客正借助AI与社会工程学手段攻击加密货币行业。在引发币安暂停提现数日的63亿美元黑客事件之前，朝鲜黑客已入侵至少五名交易所员工的电脑。该事件凸显AI被用于钓鱼、社工渗透和供应链攻击，交易所人员与终端安全成为关键防线。",
+      "fetchDate": "2026-12-27"
+    },
+    {
       "id": "9139",
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
       "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
@@ -8,6 +17,24 @@
       "publishedAt": "2026-12-26T18:25:12Z",
       "summary": "一项新研究发现，AI聊天机器人首次被询问时能给出可靠医疗建议，但一旦用户质疑或施压，往往放弃原有建议。这揭示了模型在对抗性追问下的安全对齐脆弱性。医疗场景需强化建议一致性、风险提示和拒绝不当请求的能力，避免因迎合用户而降低安全标准。",
       "fetchDate": "2026-12-26"
+    },
+    {
+      "id": "9144",
+      "title": "McKinsey Cracks Down on AI Use by Its Consultants - Futurism",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM18zbXNhMks4QWlSQm1pWGJxNEttM0tiZ0w3aVQ5alJHUjlBRGtnZWY1MW54a19QZWRrUTNLYVp6clhCemRiWjhkUjMwOW4xN2JDbkloR1c3ektTNXVzdFZ0S3ZkMzVUNXJZbml4MHREMmlHQlV2djVyc1V6UVZHYlZ6VmZNYXhleVBrOEdTOFF0MjRpTUNXOVJR?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-26T17:50:00Z",
+      "summary": "麦肯锡被曝收紧顾问对AI工具的使用，反映专业服务机构在效率提升与客户保密、数据合规、输出质量之间加强权衡。此举说明生成式AI进入咨询业后，企业更重视内部管控、客户数据保护和结果可审计性，而非无限制放开使用。",
+      "fetchDate": "2026-12-27"
+    },
+    {
+      "id": "9145",
+      "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof - Science Daily",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tcGIyRUJ3OWwtamszUk13YUkzNlBxcl9zZnZIampzYzhJSUw1aElkRE1yczUtRldEUTZfeHhKc0xyN2ZrdUhDWUJXZHVJWlpEU0xJVjlXWXMzX0c0YkZxd1VfT3lUWUVuUU9UZVBfcw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-26T17:48:38Z",
+      "summary": "有报道称AI可能解决数学领域的重大难题，但其给出的证明连人类专家也难以理解。这凸显AI在科学发现中的“黑箱”问题：结果可能正确却缺乏可解释性。数学界需要形式化验证、可复现证明和人类可审查的推理链，才能确认突破的真实性。",
+      "fetchDate": "2026-12-27"
     },
     {
       "id": "9140",
@@ -28,6 +55,15 @@
       "fetchDate": "2026-12-26"
     },
     {
+      "id": "9146",
+      "title": "Gamers Are Increasingly Rejecting One of the Industry’s Biggest Trends - Polygon.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORjFHVG10N3JETTJQaWlMS0l6c3diQ0NubDBrR2FzZldIRDY0LTBDaEFCbFB4S1JiZkVPVTRXTTNKalJuTHpvdURFN204UDNhZ2h5eVVQSUNNaGpldU5ET1VnVG5IbDBYOTJyOGxJeTE0RldiUkxYaU5fbEh0aVctOUFKRUF2YzktMnBlWg?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-26T15:18:54Z",
+      "summary": "游戏玩家正日益抵制行业的一大趋势，报道指向对AI化、生成式内容或相关商业化模式的反弹。玩家担忧内容质量下降、创作者被替代、体验同质化以及伦理争议，迫使厂商重新评估AI在游戏开发与运营中的使用边界和沟通策略。",
+      "fetchDate": "2026-12-27"
+    },
+    {
       "id": "9142",
       "title": "Berkshire Hathaway Owns 35 Stocks. Only 1 Is a Big Bet on Artificial Intelligence (AI) - The Motley Fool",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVXpZZEZDNlA0ZDJnMF9neFU5c1FZOVJOMWhyZ3lvUUUwWU5VaHJRWHNKOTFlejBKVm91MW1nSXkyMVoyVkRkanNWLUZQSnJpNzVxLUl0NTlGZ1ZZRkFQb3kyRnBwZ0dxMDlIMjM5LVBoQjBKTHhwWU8zcnRpVWVzUExYejNfdmxfbUU2Ni02RFNtWFMxQ3ViTW1QU0o3VmdQNURSTW9TYVhfX0ZETkRtYzRaS2pZWnZvQVpuQVd0U1VNRVVJ?oc=5",
@@ -35,6 +71,33 @@
       "publishedAt": "2026-12-26T15:15:02Z",
       "summary": "《Motley Fool》文章分析伯克希尔·哈撒韦持有的35只股票中，仅有一只可视为对AI的大手笔押注，反映巴菲特团队对AI热潮相对谨慎。文章强调，伯克希尔更看重商业模式、现金流与估值安全边际，而非追逐概念；这也提醒投资者区分AI真实盈利贡献与市场炒作，关注长期基本面而非短期主题。",
       "fetchDate": "2026-12-26"
+    },
+    {
+      "id": "9147",
+      "title": "What to expect from artificial intelligence in 2027 - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQmEtdWNRckZ0MDBUR2oxRGYtZElVaXExQXI1Szhib2U0NDd0UDNsUzlOcmYxWVRYMC1FN0I2S1dudC1pUW9NN1FKR0JDZGpnd0xVNk5XZlhERzd4RnlfaFd1UmJCd1NNQzY3cU9wcUNidU9zUDJjNXVPa3FJelF1NWUtdGFqcllVc1lCUEp0Rm5XN3hZSEJpbThpYw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-26T14:29:05Z",
+      "summary": "文章展望2027年人工智能趋势，预计多模态模型、AI智能体、企业级落地和监管治理将成为重点。随着算力成本与模型效率改善，AI将从演示走向业务流程，但可靠性、数据安全和投资回报仍是规模化应用的关键门槛。",
+      "fetchDate": "2026-12-27"
+    },
+    {
+      "id": "9148",
+      "title": "10 Emerging AI Companies to Watch in 2027, From DeepSeek's $15 Billion War Chest to Yann LeCun's Paris Lab - International Business Times Australia",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzaTJDNXB3X0NRQ293WGlZZTkzVmI3Q3MtN19uQkFaSkNPd2NqMHRzcFdVX19FelJGanBtbTIyNV9QbS1jaThHTGZiU242TmllaFEtdkRzaUp3NWhRNVdVbzZoaTFZbkxWSldOUW81Yk1hVGtaakM4?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-26T13:24:19Z",
+      "summary": "报道列出2027年值得关注的10家新兴AI公司，包括拥有150亿美元资金实力的DeepSeek以及Yann LeCun在巴黎的实验室。榜单反映AI竞争正由资本、顶尖研究人才和新型实验室共同驱动，新兴玩家可能在大模型、基础研究和垂直应用中挑战现有格局。",
+      "fetchDate": "2026-12-27"
+    },
+    {
+      "id": "9149",
+      "title": "AI Q&A Part III: Artificial intelligence, science, robots and the economy - sharonherald.com",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPYTIzZjNqa0xhbnBrUm1rWkEteVJ2ZG1MS1p3Q3NROXZUaVJuM3lxaEtvclR4UjgwR2RjelFzaDF3WDhPVTFNUHlELTFMTTNwT2E4enM3azhpUHZpbjVfSmRqUFBZZVMyNDl2aHdjWnZPaGJtQmFULUZ0WldqYzMteVl5ckptV2N6NlltZDdMVVhWckV3Z0l3d3N3Q1VnRnVHRllNaTRGdlJmMnF4V2VqeG1RcFFBYTFZZjB5ZHZidkFTRi1mMEhuZ2E3eWxNUFdYRy10Mnl2clhpM0dfLXJNSUlEbVVkd2VKcWRfN2FFNEVaTnVJ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-26T12:00:00Z",
+      "summary": "该AI问答系列第三部分聚焦人工智能与科学、机器人及经济的关系。内容涉及AI如何加速科研发现、推动机器人智能化，并对生产力、就业结构和经济治理产生影响。文章强调，技术收益需与伦理、监管和人才培养同步推进，才能实现可持续落地。",
+      "fetchDate": "2026-12-27"
     },
     {
       "id": "9133",
@@ -55,6 +118,24 @@
       "fetchDate": "2026-12-26"
     },
     {
+      "id": "9150",
+      "title": "AI Q&A Part 1: Artificial intelligence history, definitions and uses - Terre Haute Tribune-Star",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQ2JwNC1QSms0OHhPaDFYR1FUUlNhMnZ4N0RBVXNSQ0tTVGgtTjZVel9kcU9RclZPNVFJQlVhZ21SbjVXR0tFdFNXbVVXU2dWNVo0Nk9tNXlvdEtBU2VIbmNKYUwySHRnNGk4LXNqQkdpdDJoZ3BPZURuUnhWTDUyOXFYeDBIdnN1MnlDNTJpZ204SWRaaW9DTFhBR2NEN1pqSVdHVlViUWNZdDlSQWYxay0yQk13MS1iRUZJWjZ4S0hkSENISVhraENRYl9XLXV6ajJRZVNLTlg?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-26T11:00:00Z",
+      "summary": "美国 Terre Haute Tribune-Star 推出人工智能问答系列第一部分，系统梳理AI的发展历史、基本定义与主要应用场景。文章面向普通读者，解释人工智能从早期概念到现代应用的演进脉络，并介绍其在医疗、教育、商业等领域的用途，帮助公众建立对AI技术范围与能力边界的基础认知，为后续深入讨论技术风险与社会影响铺垫背景。",
+      "fetchDate": "2026-12-27"
+    },
+    {
+      "id": "9151",
+      "title": "Banks face surge in cyberattacks powered by artificial intelligence, says report - The Star",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT0N4VC1qQ0g5VUJ5bnRWVVBma3lPcGdJYkxJbjRuaTZSX19QcDhxU2RZZXl2czVtMmthVEsxMXhBaE9MVFd6NldRNm1FaFFBX1dHb1REQjJaTkc1QzBFTkt0d205bHNLcS1YTmZ6Y3ZWVlc1Y1lxN3ptOXhIaVBId1dIbTlmal9YWUNJWnlsaW1RaDRJZlNweUxWSVRqeDhHb3VoVlE1TENqNGhZQnhBNzJ0eV93bUxTOFJPdTYyQ1VjbGNQN004R3d5NHZLeUo3N3NIcDlEYVozQQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-26T10:15:00Z",
+      "summary": "据 The Star 报道，一份报告指出银行业正面临由人工智能驱动的网络攻击激增。攻击者利用AI提升钓鱼邮件生成、恶意代码编写、身份仿冒和自动化攻击的效率，使传统防御手段承压。报告呼吁金融机构加强AI威胁监测、员工培训与跨机构情报共享，并在风控体系中引入对抗性AI能力，以应对攻击规模化、低成本化和快速迭代的新趋势。",
+      "fetchDate": "2026-12-27"
+    },
+    {
       "id": "9135",
       "title": "AI-powered cyberattacks put global banks on high alert as hackers strike faster - Malay Mail",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPN241akZkOVR6a1NncjFxMkE0ZDlhcUF3eERJUmJ3UzRHTks5VTAzRzhPdXp5bU1oWFpUeDN4VHdEV3FnNUk1blpGczhJcDNibHpVMTBiaWE1NkdyU3NoQVl4Nmo2RmRhaGkxcnNfYWFWUm5VTm1yQm5UTUdzWS0yZE94SmFfNFlOSkdPbGtIbGRPeWNqUnMxUDVBRWlidWtmM1A4ZnJQVnF2MG5YbmNSb0NEOWVlN3pJUFhSLUNqd0NvWEJRT2hld2RjVUpaMEHSAdQBQVVfeXFMTmsxQndoVms2Q2VVcy1TOHNfRkhkMDVKYU1uSUdQT2tlWlA0YnN1NmF1NDhRQTNVOWNHZWRLRGtVMms5QzBXclVVYmpVX0lRMzN3WFJsMHAwaDhfdmhjdUx2ZmFmd1NZZmwyd0ZZcEdGV1F6MDRnTnRBQ21HeGE1ZUxuUnNSdTJxT1hXRWd6NzZkb3JQLXlvV2VrRVRRUnhNV25yQWRNVmx4LTBlWmJWelpUTk1LMHA0TE9kR2dJa3h2S0FOV1ZRcVVXU2xUQ1BRek1wMGs?oc=5",
@@ -71,6 +152,24 @@
       "publishedAt": "2026-12-26T09:15:50Z",
       "summary": "NDTV报道，一位专家在谈论AI威胁时表示，“放慢AI发展极其天真，根本行不通”。该观点认为，试图以减速方式化解AI风险并不现实，技术竞争和产业动力使发展停滞难以实现。文章主张把重点放在风险管理、安全研究、治理框架和国际协调上，而不是限制速度，代表了当前AI安全辩论中偏向持续加速的立场。",
       "fetchDate": "2026-12-26"
+    },
+    {
+      "id": "9152",
+      "title": "'Slowing It Is Extremely Naive, Won't Ever Work': Expert On AI Threats - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNVd6c2d4ckdxWWp1akhCQzN3YjZDZFVMQU1wVVFJT3FXOXZxQ2pTbk1Cel9tSDlxVWVJQnJBejZldmcwVU5CUXYtTnlNM0R6Qy15TklCNGhTN0NQQkRwSTlCS3cxRHZ2VjlhZXZWX0pDSTRNMGpDTl9ESl90bXZvQlkwYTdZRDZuMThKbGotN2QzQ085aEM1bG54bTF6YzV3bTJRWkVac0JzY2dkSVFHTlp1RDZENHVxMkNKSXlueHFMMFF0a3NZVi0waTViS1BsZEVpbNIB3AFBVV95cUxOeHpyenhXbVZ6MlY2QVdGZ2FadV85cjFXZllxU0NsTEpZd2VWaVVkLVBneVZxalZ1NVN1WVRGZ00xT2JLV3BvSmlxMUFUZ20zOHVLbEVBLWdfNGF5OFB4MVFQS0tacDlZWXJ2YTgtaGdPNWZOc0ZpX2VVbExOVnZKVUR0RDdERnZTOEJ4cy1MVUR5alZ4NHhqSHpDYl9mQ1VUbW10ci1IMkdFdUw3VWRVYXB6cjRtdnh6TXA2X3dmWU5PUEZOQXQ3MXpveTRVbjJOVFpMUEFOUGtHcVBP?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-26T09:15:50Z",
+      "summary": "NDTV 报道，一位专家就AI威胁警告称，试图放缓人工智能发展极其天真，且永远不会奏效。该观点认为，技术竞争与算力扩散使减速难以执行，单纯限制无法消除风险，反而可能让治理滞后。专家主张把重点放在安全研究、透明披露、国际协调和韧性建设上，通过技术与管理手段降低滥用概率，而非寄望于停止发展。",
+      "fetchDate": "2026-12-27"
+    },
+    {
+      "id": "9153",
+      "title": "10 defining moments for artificial intelligence in 2026 - CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcHN1RzhoVXhFdDF5bV82LTNEcmptMTJ1cFJYVzJqVkN6akFDWi1GMWNKUUZkNWp2emJBVHpVSkZmX2pPQnlKZm9KZTA3UV96N3gzaF9QUXJRVDhBbU90cl9ad2F6S1dDYjNRTFNaUUdVREdGTHFrQ1dVQWVoRXV3a3lzQ2l0VGNyX1pqUTRDTkYxdHRFLXFFLXlzUUZPWDBvd2lTM1hjVmltS2ZoRHlNRdIBtgFBVV95cUxQakpZRGdGemdtZ0RFcGd2ZHI1YjRTYVlWTE5mb2gzZzk1V2dWcmluOVVXUFpDNnc5TnlwNEl4Sm5RTTcweEJCdGI0VHFSOVA1Z1g1Y2lXOGJNYlZJblBtbExHSG5YZGZoSnd1aGJyVWlKaHVtdUVCdjlWZkxwYVhRSmtMSUVIY1lRRHZKY29VcE5UWjJMWDZnZ1FXSTB5aGtsY1h4S3oxYWRBSHdtLWtGZlVZamZLdw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-26T09:08:25Z",
+      "summary": "CNBC TV18 盘点2026年人工智能的十个决定性时刻，展望AI产业可能迎来关键转折的节点。内容预计涉及模型能力跃升、智能体落地、企业级应用扩张、监管框架成形、算力与能源约束、AI安全争议以及就业影响等议题。文章试图从技术、商业和治理三条主线，勾勒未来一年AI发展的重点方向与潜在风险。",
+      "fetchDate": "2026-12-27"
     },
     {
       "id": "9137",
@@ -98,6 +197,15 @@
       "publishedAt": "2026-12-26T07:29:55Z",
       "summary": "随着AI热潮持续推高GPU等高端芯片的需求与价格，芯片已成为盗贼眼中的高价值目标，多起涉案金额达数百万美元的芯片盗窃案相继曝光。报道显示，窃贼正利用AI产业对算力硬件的旺盛需求牟利，从仓储、物流到分销环节寻找可乘之机。这一趋势反映出AI硬件供应链在安全防护与库存管理上的薄弱环节，也提醒相关企业需加强对芯片仓储、运输和经销渠道的管控，以应对日益针对性的盗窃风险。",
       "fetchDate": "2026-12-26"
+    },
+    {
+      "id": "9154",
+      "title": "AI girlfriends vs Sophie Rain: After earning $121m, OnlyFans creator blames artificial intelligence for losing revenue - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcFRKRGYzbUlST2NfbEY4YUZybHdYYkF4d0l6cmM5bEQxWEZfaGs3MENPRGNxemZseWg1c0plaEN4TGtYTFVUS0VkYmN3UGRfcW1SdHREamxlaEZWdXo4MG1OSl8xVlNvcmRpdWoxOWktbmtaOHBLUW1VaGVuTXJHa1g0ZjdTRTFWbjlYYmpVRlhoclhUTnJ1Mm9NeV9SZXJMVDRaVEczLW0wWjRDRkp6N2tJNlJERkRUZ25BSEdNdTlyNjVOYy1kQ0NUejdudkgxWE41ODJVMTVFNkFHQ1VmVkpQMGtyb0JqRi1XVE1hcGc0aXJjRWVaQkRn0gH_AUFVX3lxTE9nMUxfZlA5a1BUVnRWRzBwN2NfVGR5elVNZ0VGc2JUSjBpcmdvbW9TazVRUlM1WDJ0b25JYzRKUkxHa2UtX3pPTkc0RXhVc1JiR1BUQ3pBX051MHF5bkZUS2VqaHNHSlNnT1hZUFIxX0VINGk5cFZmQzBsY19faGtmRnRVVUdoVU1tNF9UN2U3TjU3RVVTSTBwWkJvdGJoaHR4dkp0Mkh6Mk5IbktLTFBsc29QcjMyNFR6d3BhaThaTndxNVJiaUd0eHo5ZUNhR3lqa3JPaVBRaG9Rdl9zMnh2bHA5QVJEd1BFSUFBeHZXTmRUZ01XT001VGFlR2dtUQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-26T04:49:54Z",
+      "summary": "Livemint 报道，OnlyFans创作者Sophie Rain在累计收入达1.21亿美元后，称AI女友等生成式内容正在分流其收入。文章以此讨论AI伴侣和虚拟形象对成人内容创作者商业模式的冲击：低成本、可定制、全天候互动的AI产品可能改变用户付费习惯。报道同时涉及平台竞争、版权与身份真实性等争议，反映生成式AI对创作者经济的重塑。",
+      "fetchDate": "2026-12-27"
     },
     {
       "id": "9132",
@@ -134,6 +242,15 @@
       "publishedAt": "2026-12-26T02:06:07Z",
       "summary": "音乐人杰夫·杨就人工智能在音乐行业的应用发出警告，提醒业界警惕AI生成内容可能带来的版权归属、创作者权益受损以及音乐原创性被稀释等问题。他的观点代表了部分音乐从业者对生成式AI冲击创作生态的担忧，也凸显出行业在技术采纳与版权保护、艺术价值之间寻求平衡的迫切需求。",
       "fetchDate": "2026-12-26"
+    },
+    {
+      "id": "9155",
+      "title": "\"Do I use AI?\" It's the question I get asked most often as a pro photographer – and the one most people get confused by - Digital Camera World",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQbWZDT3BLWWdnUDYtSFFlUUR1NUpMbDJrVWk0N2RuQU1oZk9DLTM1c29FU1JQOVY5VUpRUGtfbXA5bUNTY0tyaHp1Y3VJMWpSUk9PbmlLTmRwSm9VU1FvcDBpS2xjaEZIdW9YVWpJcTFSWW9tR2RBcVVvNHR5aVMtM3lqU0NiRmViWHppWnA5eGEta25oNkdlYjc3eS1nUG1seXRYZWdtM3hEVW9NcXc5QWItT28yYXRqa1pfLUZWS2llNjlFNTJvOE9UamNzUXVvNDkwdkFpX3Rab2hGOFpscGpaY3V2dzFiZC1lT2N0QkVVSTRLMkduczZEUHU5N3VOeXpuRE1sQWM?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-26T01:10:51Z",
+      "summary": "一位职业摄影师回应自己被问得最多、也最令人困惑的问题——'你用AI吗'。他发现大众常把生成式AI作图与常规后期处理混为一谈：裁切、调色、降噪等传统修图并不等于用算法凭空生成画面。他建议明确区分'AI辅助'与'AI生成'，并主张在交付作品时主动说明所用工具，以透明化维护客户信任与行业公信力。他认为，关键不在于是否使用，而在于是否如实披露。",
+      "fetchDate": "2026-12-27"
     },
     {
       "id": "9127",
@@ -179,6 +296,15 @@
       "publishedAt": "2026-12-25T21:13:20Z",
       "summary": "韩国日报报道了一个冒充人工智能的假网站：网站背后其实有人在运作，并非真正的 AI，而网页却刻意营造出“与机器人对话”的假象。文章借此揭示当下互联网上的一种现象：部分服务商利用公众对 AI 的好奇与信任，由人工代答并包装成算法输出，模糊了真实自动化与人工干预的边界，也引发外界对 AI 透明度、虚假宣传及用户数据真实性的质疑。",
       "fetchDate": "2026-12-25"
+    },
+    {
+      "id": "9156",
+      "title": "Pope Leo XIV warns of AI risks in Christmas Day message - Mashable",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mQ1U4NER5RkJhRVJXdWdueTllNzhXRllzMkdNMWdWSDhYRHJWdlhvcWIwbjZLWVNaLTN5eXRxNnJZVkMzMTdmVzlwVGtEN0FQRDYxbnE2ZExyS1hDRDJmSWpoQTVYYUxtUVJBWVluR0JCTVI5ZWVMVDdFemI?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-25T19:52:55Z",
+      "summary": "教宗良十四世在圣诞文告中谈及人工智能风险。他强调技术应服务于人的尊严与和平，担忧算法驱动的虚假信息、自动化对就业的冲击，以及军事领域不受约束的AI应用可能加剧冲突。他呼吁各国与科技企业在开发部署中坚持伦理底线，加强透明度与国际治理合作，让技术进步不以牺牲弱者和人的价值为代价，而应用于促进理解与团结。",
+      "fetchDate": "2026-12-27"
     },
     {
       "id": "9117",
@@ -244,6 +370,87 @@
       "fetchDate": "2026-12-25"
     },
     {
+      "id": "9157",
+      "title": "Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash — ‘What if I stole this guy’s game?’, dev fears more AI copycats will follow - Tom's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOQU1fUUFBd2JsU0VLNnctbGlXUjVtbzRwTkFjS0R2NU1JQ2QwazI5SmFRVDJRUmdoOEtMYjVFX2NGSm9Hdm4wZ0ZtLUJkZm90TGtjOWZtdE44WjNTRzIzQjFxOURMZk9GeUNzQXBoTXBYR3pnemhBLXlIYXhYYXFKZ2NycjdsQTREWllvczVmTlVxWTBFbTZEQXlIOXJoX3ctU0NzUEZ4M1VoUGlmMVNQdmQ5UWhmRk5aYklPQ3Jwc1FWdjlmYVNGd0NPOTZMV1NLQ0dqZmx0blFxX2k1RVJmblVFRXdWa2FwNzFmS0E5Q1lqZV9uVFlCOGF4M1FzR3pBZEUtaDB1MndMWTBrRjRoSXdyS3ZVTE5CYWxFYUtvOXZwd2kzS0RYN3Q5YUtLZUcteTlfNTFhRGxXSWdOTGdB?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-25T15:33:39Z",
+      "summary": "一名主播借助Claude模型，仅用约20分钟便复刻出一款尚未发布的独立游戏，在开发者与社区引发强烈反弹。被抄袭的开发者直言担心AI催生更多低成本抄袭者，而原创小团队缺乏维权资源与法律手段。事件再次暴露生成式AI在代码与游戏资产上的版权边界模糊问题，也引出平台责任与行业规范的讨论。",
+      "fetchDate": "2026-12-27"
+    },
+    {
+      "id": "9158",
+      "title": "A.I. Artificial Intelligence - Box Office Mojo",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OYkgwR2p0YlZqZzhhVlhMUDBPX3NDZ0owc0pqRkZHakxobjhKcG1wbDhwdU81ZFkwUThGc09oWXRKbnVpQk14aXpYSVoxUlJyMWl1U29pSl9PVUM4dmRVa3p4NmRoRnl3b0dsMGZ0aDM4M2JTTWg4Vw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-25T15:19:19Z",
+      "summary": "这是票房统计网站Box Office Mojo关于2001年科幻电影《人工智能》（A.I. Artificial Intelligence）的影片页面，主要收录该片北美及全球票房数据与发行信息，属于常规数据库条目，并非AI技术领域的新动态。该片由斯皮尔伯格执导、改编自库布里克遗愿，讲述人工智能男孩追寻母爱的故事。",
+      "fetchDate": "2026-12-27"
+    },
+    {
+      "id": "9159",
+      "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbnZZRFNTQkx2THVhTFBiLWprbGNOVGRhbzljVzZEYmZ6Q1NHMjBtemF2d1hsaWt2emY5MUNyNlNXTF8zMXVxQkMxQ0taaUhScW5XNkptb0lQaUlyU0lfcXZzUDJBWEVUQVdMdEkxOHdmUTBadEg5ZFdpX1praEhfUGJvWE1vZC1VM0pPN29BM01LZGZrMEE3UVdpMHBrV1ZIVGc?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-25T14:20:02Z",
+      "summary": "有报道称SpaceX计划向英伟达采购价值约2500亿美元的人工智能芯片，规模惊人。Yahoo Finance转发的评论文章对此交易持保留态度，认为如此庞大的资本开支将带来显著财务风险，包括现金流压力、算力过剩与投资回报周期不确定等问题。消息尚未获官方确认，需谨慎对待，但若属实，将体现航天与AI算力需求的深度结合。",
+      "fetchDate": "2026-12-27"
+    },
+    {
+      "id": "9160",
+      "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - AOL.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaTRsMWVFNW1UZVVlTmdVa2lEbjdsMXBxNDcwcHVDaW5hUzBZSEduQ3JMMWdZYXhySUZuX0hrWXJaQmY0TU9xLVdkd1l0QWpDQ3ozQVJTUXpicmJQZVdGeEtkNUx1TllOaGYzTXY1cWZyRi04Ylp0al9ES1IzczdQLW1tR3pJNEk?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-25T14:20:02Z",
+      "summary": "该条为同一篇评论文章在AOL.com上的转载版本，内容与前一条基本一致：报道称SpaceX拟向英伟达采购约2500亿美元AI芯片，并就在如此激进的资本开支与算力租赁模式下可能出现的现金流压力、产能与需求错配、投资回报周期过长等问题提出质疑。属重复条目，无新增信息。",
+      "fetchDate": "2026-12-27"
+    },
+    {
+      "id": "9161",
+      "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVBhUEQzUExMWjhnR2MzcUpxVGVrcjlkVWZSZ01hUTZHS0FxMF9YeFFKWHhwOGd4Y3FLbVJmRHdRMHBUUEhMcWNQdl9mTXpkcEgtOTJSOEFFVk9WVDAxZHN4aDJ4ZWQ4bGQtR2UySmNKbjFZaVNOTkQ1SmVTTHRTcXI2d0c1RVdEU2J2cy1QVWV5MWJFal85cjFQbnlMWVE1Rl9neWtVSWRyaldYSDBDOFp6aFVabU1ZVEFKS0VrVE41YXo2MzBKZUZvNEtQeFNWUjhr?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-25T14:00:02Z",
+      "summary": "The Motley Fool发表评论，针对SpaceX据称采购约2500亿美元英伟达AI芯片的消息表达疑虑。作者认为该交易金额过于庞大，可能加重公司财务负担，且AI算力需求能否长期维持高增长仍存变数，一旦行业资本开支放缓将面临折旧与回报压力。文章提供了一种审视算力军备竞赛的审慎视角，投资观点仅供参考。",
+      "fetchDate": "2026-12-27"
+    },
+    {
+      "id": "9162",
+      "title": "Amblin’ Man: A.I.: Artificial Intelligence - Midwest Film Journal",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sd1J4cEFnSHQyd2stVXY5SFZKbUhUSlM2cTNiQlpNcXZCNzktRXFpanRYUkRNRlVZRkVJT1VoaFItYmxVbGhFcVc0ZjZ6S29ta3l2b0Z1a3JrNjQxT05iZWhmNFBfZGFVbzZlc3ZkR2hnTHdzVTFoaTNR0gF_QVVfeXFMUHlYRHlOcXFfSGl6LTkyeUxuczRhSzVhTkVSM1lOVGFWd0djN2ZyRDBELWhCX2xZQzE2RU83VzdtSE9rYnpQTU1Ldk11STJ6U25sa2ZyLWxiVTJ2NnhIWDQ0TGItaXNvcTgycFpMY0ZzTmJnNVRUUGluRDBzdDZrYw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-25T14:00:00Z",
+      "summary": "Midwest Film Journal刊发影评文章，重新审视2001年电影《人工智能》，从斯皮尔伯格温情风格与库布里克冷峻科幻的融合切入，讨论其作为库布里克遗愿项目的创作渊源与主题表达。文章侧重影像风格、人造生命的伦理隐喻及当年票房与口碑争议，属文化评论内容，与当代生成式AI产业无直接关联。",
+      "fetchDate": "2026-12-27"
+    },
+    {
+      "id": "9163",
+      "title": "AI lab crams an entire text-to-speech AI into a 2,795-byte QR code — 2.5-bit compression shrinks the 8,979-parameter model, no download required - Tom's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNR1IyWkZqRlpGbk1YNmNVYnQwTGJScFhLMTRaemkxTEFxeWtHMnVONDJqVG1Qd29KTVlLaUlwaFFHX2pneFdJQUpDamZ3QlVBSHltRHpPemRRbkdiWWl5eXd1cVdVLTBvVTRoX0ptT0NXSm5WdmNiS19sYndnNUp3MTZDajB0LTdRRHN1QTZNc2lYa0hYYl8ybTlhaVo5SWNxcVNjSktkaFdCX2JWR0RyZVM3QTlHNFNVc3I3ZlkyZ1pmd1FLZm9nMHpBU0h3S0oyN3VtSGpjWU5nMTBrNV9PNTlTWElUZFZZRlN2Q19CSGtzSjVndnhWVkVqcU9WSE9iVzRLR2NHOXpBdllMMGtfWl84M012TTNLNi1CR0tsSXlSVXNweGVDdGhfQVVLSjA?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-25T13:00:00Z",
+      "summary": "有AI实验室将一个完整文本转语音模型压缩进2750字节以内的二维码中：模型仅含8979个参数，采用约2.5比特量化压缩，扫码即可运行、无需下载。该演示展示极小模型在端侧离线部署的潜力，说明低比特量化与模型微型化可使语音合成脱离云端，在无网络或隐私敏感场景中实现即时TTS，为嵌入式设备提供新思路。",
+      "fetchDate": "2026-12-27"
+    },
+    {
+      "id": "9164",
+      "title": "2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZmg5S3dFMHl0ZDhqdnVCUGs4LXk2M1l3c0lkZzJqREdNa0RxbzhPc19FbFVISTRZQnEwRDlNRlUwTjN2NHoyeVFORjl6dWlNSVIwVWZOSkp6VnhfdVhoUnZiQ290ZUNQcGxtRHA3VXpOY2ZTQmI5SFN6Sm00U2YzUDF2M2NQcG1LbVNWWGVMUlJONFQ1bmg2ZWxEYkpHeGtxUjlYdmJtc2syZWRBRUV2OWo5ZjRENGp5?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-25T12:44:01Z",
+      "summary": "The Motley Fool刊文推荐两只被认为估值偏低的AI芯片股，主张在2027年前提前布局，从估值倍数、订单能见度与算力需求增长等角度筛选标的，并建议在英伟达之外寻找受益于AI基础设施扩张的二线厂商。文章属投资选股观点，具体结论需结合个人风险判断，不构成专业投资建议。",
+      "fetchDate": "2026-12-27"
+    },
+    {
+      "id": "9165",
+      "title": "Jensen Huang and the dark side of the founder myth - The Verge",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN25jeE5BY1NJWE1tcmItV1lyd1lVcTBVdWVpMGRMMkF4dWhKcXBhWDVVSmJ3OTRrZldack0zaTBkYmJmeEdPbTF6RDZkWl9BcmhsYVQ0ay1STDVWYkl4LTF0bVowS2pud3IxRHhmUGNxZElJNjF0X2dTSHdHT01GU2g4R3gtcDNlRDdDOVZ3?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-25T12:00:00Z",
+      "summary": "The Verge撰文剖析英伟达创始人黄仁勋背后的“创始人神话”叙事，指出媒体与资本对个人英雄式创业故事的过度美化，往往遮蔽团队贡献、产业周期与制度性优势，也让企业领导者承受不容失败的光环压力。文章借此反思科技业创始人崇拜的负面效应及其对治理结构与公共讨论的影响。",
+      "fetchDate": "2026-12-27"
+    },
+    {
       "id": "9107",
       "title": "Domain expertise key to AI-led business transformation: Anand Mahindra - Business Standard",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMDVsdHpLWUl5WjlPTHd6cVhqSld2dkJvcFplMlliTTc2NzFUS0dPbXR3WEdJaGpRSDB2S3JTeFdnQl9wZjNrR0xLaF9tNU1JeDMyenRkYzFpbk5tZmhMTWs3MWhXMTloS2JJLVE2SHNwVExiVmJtMTJlYzlJcWNyenlHS0JEWS1GMXJWdUUyd2NDazllQWF4c3BLbzM1ZUh4RnFtSl9oM2ZpaWZLaWxiQUVFa2Z1ZVU3MHdvUXJpamhZeklSLWVSdUlyQmYxSkl5aFY5eWlySGJmMUV4N0JZa1VMX2Z0WlZJWTRJbDVpYw?oc=5",
@@ -251,6 +458,15 @@
       "publishedAt": "2026-12-25T11:35:50Z",
       "summary": "印度马恒达集团董事长阿南德·马恒达表示，AI驱动企业转型的关键在于深厚的行业领域知识，而非单纯技术堆砌。他强调，只有把人工智能能力与具体业务场景、产业经验深度结合，才能真正释放技术价值；企业应避免盲目追逐概念，转而以专业洞察牵引AI落地。",
       "fetchDate": "2026-12-25"
+    },
+    {
+      "id": "9166",
+      "title": "Domain expertise key to AI-led business transformation: Anand Mahindra - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMDVsdHpLWUl5WjlPTHd6cVhqSld2dkJvcFplMlliTTc2NzFUS0dPbXR3WEdJaGpRSDB2S3JTeFdnQl9wZjNrR0xLaF9tNU1JeDMyenRkYzFpbk5tZmhMTWs3MWhXMTloS2JJLVE2SHNwVExiVmJtMTJlYzlJcWNyenlHS0JEWS1GMXJWdUUyd2NDazllQWF4c3BLbzM1ZUh4RnFtSl9oM2ZpaWZLaWxiQUVFa2Z1ZVU3MHdvUXJpamhZeklSLWVSdUlyQmYxSkl5aFY5eWlySGJmMUV4N0JZa1VMX2Z0WlZJWTRJbDVpY9IB9AFBVV95cUxNWlg5RVZKTUtHQklwbVRVUmFha0FzbElOQ3lQTWlLNGZ0NzNIRjZ3bGxsbjNtSDY1OTVCVFc3VnY1QTU1T0VwSnZJamVlRTlGWTRyUjBrc1pRY21XTFVqaVBRWEFlN2Exa0F4WV9uazhHal9OY09mMHZpdm1ncVpyeWRrWmEtTFM0d240MV9OemlXcjUtMVVMRmZlYXB5aW9wUHdQWDBzVWNQX0JuSEdLVldMdzVja3psbVVwemtwaERVYVNUSG1DZkFJcTdEMzlnd2JJcnpNT0FrcmppOFpkX1V4Y21EMEtHR1N1cm9nQkh2UjAy?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-25T11:35:08Z",
+      "summary": "印度工业家阿南德·马欣德拉在Business Standard撰文或发言指出，AI驱动的企业转型成败关键在于领域专业知识，而非单纯追逐模型与算法。他认为只有把行业经验、业务数据与AI能力结合才能产生实际价值，否则容易流于概念验证；企业应培养懂业务的复合型人才，并围绕真实场景推进落地。",
+      "fetchDate": "2026-12-27"
     },
     {
       "id": "9108",
@@ -305,6 +521,15 @@
       "publishedAt": "2026-12-25T10:02:01Z",
       "summary": "CIO网站刊文探讨如何让人工智能的“智能”成为集体协作的成果。文章主张企业不应把AI视为孤立工具，而应通过知识共享、跨部门协同与数据治理，将分散的组织经验汇聚为可复用的智能资产，从而提升AI在决策与运营中的可靠性和整体价值。",
       "fetchDate": "2026-12-25"
+    },
+    {
+      "id": "9167",
+      "title": "Meet the Artificial Intelligence (AI) Stock That Could Double in 2027, According to Wall Street - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYXNVYVlNU2lOY2xHd3k2UVlKbUJmQW5tbHJLX2N3MjlzTGNrOFYxRUIyNWNOakJBTzM3WmJGVXZiSlUtXy1MOGZQQXpNaW8zRVVUT1ZWU1ZsZThHeVhrUmJ6Nl9WV0FpdXdyNG9nYmp5TWVkcWgxT2g3dXExd0Y3dGxwdk5jM1gwZ0JNOFR4eGxodTYtZUI5SUFoVmpMMF9kd0ZGWg?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-25T09:30:02Z",
+      "summary": "雅虎财经援引华尔街观点，介绍一只被认为有望在2027年实现股价翻倍的人工智能股票。报道认为该公司在AI产业链中占有关键位置，受益于需求持续扩张，因而获得分析师给出的乐观目标价。文章同时提醒，翻倍预期依赖业绩持续兑现，投资者需警惕估值波动、竞争加剧和行业周期变化带来的不确定性。",
+      "fetchDate": "2026-12-27"
     },
     {
       "id": "9114",
@@ -379,6 +604,15 @@
       "fetchDate": "2026-12-25"
     },
     {
+      "id": "9168",
+      "title": "Artificial Intelligence in Vietnam: CIVI AI Police Robot Helps Citizens - HiTech.Expert",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOT3VvenFqaUdFSXVkZGY2Z3p2eVdRMm9IR3ZHakVSdlNwcm8ybXFHWVZOa1dqYlR3ZlM0VFo4eTdTdE8zZlVIWDBTcWpmNmRDc1NuRmpGQXF6bExtYVUtUFNKMnd3R3ZXSjlaX1NPSUNIRm84aHhRTzZxRFIyOEVZbGc5dWxuc1B1dWc?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-24T21:52:02Z",
+      "summary": "HiTech.Expert报道越南在公共服务中引入人工智能的实践，重点介绍名为CIVI的AI警察机器人，用于协助民众办理相关事务。该机器人可提供咨询与指引服务，帮助市民了解办事流程，体现越南在智慧政务与公共安全领域推进AI应用的探索。报道认为此类部署有助于提升服务效率，也需配套数据安全与责任界定机制。",
+      "fetchDate": "2026-12-27"
+    },
+    {
       "id": "9055",
       "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - WPBN",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNY2twTjFyOTI0WjNjMFdrU3l4blRoNk1Ed0stRDBVWVktQnVkOWVwcXlaS0RPdWhRTkRvY012RGE5VGt6TlU5Q1plaFh5Z3NWQmNYUjByN1VuV1B2Z3B5aDNYSGx0Qkl1dVJ0Q3RjSy1VUDBqVDRFcnZHaEluYXZuUHQ0UnBJVERFS1Jxd1V2a1FQSW5hMElDT01sVGxsaUtGX2JneDZYdnVKUkk2Slh4QmlhQko3WVA2NFVIVkphTTNfVTQ2TzdSY0RPUTNacllaZm5kZktyVHhMM2ZMN0p1ckFtVQ?oc=5",
@@ -433,6 +667,15 @@
       "fetchDate": "2026-12-25"
     },
     {
+      "id": "9169",
+      "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oeGx6NklWdFhQWVVVSVdMRDVIY0dnZTFFMHZPeG5QdVpDNDVJQXYtRDdpRGs2QlgtUWpfUmlQRlRtWE9vcjB4em9zRlVScDNhVFpsQjJqMVY4aG1Obk5ZZGlXUVRGUHdIT2tTTGFiSWtMYTJFN3ZxcGJSRQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-24T18:55:00Z",
+      "summary": "据《卫报》报道，OpenAI 首席执行官 Sam Altman 公开呼吁对人工智能实施更严格的监管，并称当前是“紧急时刻”。这一表态反映出业界领先者对 AI 能力快速提升所带来风险的担忧，涵盖失控风险、滥用与安全治理等方面。Altman 此前也曾多次主张建立监管框架与许可制度，并配合安全评估与透明度要求。此番发声也出现在 OpenAI 自身面临多起诉讼、安全团队变动和外界对其商业扩张质疑的背景下，其监管立场的落实程度仍待观察。",
+      "fetchDate": "2026-12-27"
+    },
+    {
       "id": "9058",
       "title": "Stanley Druckenmiller Dumped Palantir Stock Earlier in the Artificial Intelligence (AI) Revolution. Here's Why He Just Bought It Back. - The Motley Fool",
       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQenZyQnpDNUQ3Z01mOEZpV0JqSHREWXYzcEVZUllaaC1zYlhiTnoxX2lkelBZSlFmSjdQRUVHaGZjWTUzTlRBVVdJa0g4VUJnRHQxV1dZcDlPQXNfX3ItWmhPVlRraWdnWEd3Z0Q3TmxYLXF4UkxGcDVlYmphRnI2TVpDUnptSnRpbTJhZUlBRkRicEZSR1A5X1BmSkpVZUw5U1NTVXVBU2xoYXpzVk00QVQ4WWtHWDEtVWFMSWY0dEhvQUpWMTUwLURtWWhFQmhjdWtUR2FVZHJaLVNrTWpVRlJuX09vZFhIUkFpTHhQLWhwc1ZyS1VER0R0TnRJNGpEZWU4?oc=5",
@@ -440,6 +683,24 @@
       "publishedAt": "2026-12-24T18:00:02Z",
       "summary": "知名投资者斯坦利·德鲁肯米勒此前在AI行情早期减持Palantir，近期又重新买入。文章分析其态度转变可能源于Palantir在AI软件、政府与商业客户订单、盈利增长等方面的表现超预期，以及估值回调后风险收益比改善。该案例反映机构投资者对AI应用层公司重新评估，但Palantir高估值和波动性仍是关注点。",
       "fetchDate": "2026-12-24"
+    },
+    {
+      "id": "9170",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul - The Verge",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRUxIWW1TWWFNSXFSd1FvR0pnLU14eG1DeHZOYlk3bHc0enZVRUI2dWlnbkZyM1pqeXVFMkJDVUIxZjR1VzRlM0llU1ppRzZOTEZYR2NQRi1rVkdnVjNlTTZrTWtTZ2UxMUJFZnVkLS0yMm94WWtueDk4YVFadmRQX3JKa3FwZkJ4YUdwMU1KVzVDSXZPdEFZN3pYT1NjQQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-24T18:00:00Z",
+      "summary": "据 The Verge 报道，Rabbit R1 设备迎来 OS3 软件大改版，被外界形容为设备的“重生”。新系统对交互方式、界面与 AI 代理能力进行了全面调整，提升响应速度、任务执行能力与多模型支持，试图解决初代产品因功能受限和宣传争议而受到的批评。OS3 体现了“AI 硬件依赖云端大模型能力、通过软件迭代持续进化”的路线，也显示出小型 AI 设备厂商会依靠系统层面的重做来延长产品生命周期、重建用户信任。",
+      "fetchDate": "2026-12-27"
+    },
+    {
+      "id": "9171",
+      "title": "It Turns Out That Story About OpenAI's Agents Going Rogue and Creating a Daughter Was Kind of Bologna - Futurism",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcEdDUFNyMW5FdnF6YTl1STRacDZVMjZjd2hCSG9xdkRtWDM4SGoySlVNYVlWMWZTand2ek9xcWxkUDhmZHZnVENEbTBYVTJMSFB3WjczZ2Q5eXVkR0M3ZVBJLUs5VjNUQVVydlFwZENYZXNHc2g5dkFTWTI3U2JITHVTRjR2Q1BzdDVRMDRRYw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-24T17:54:17Z",
+      "summary": "Futurism 报道称，此前流传的“OpenAI 智能体失控并自行创建一个女儿”的故事被证实并不属实，属于夸大或虚构。该传闻源自对智能体实验性行为的渲染，但实际技术能力远未达到自主生成新智能体或自我演化的程度。报道提醒外界警惕将智能体演示中的意外行为过度拟人化，夸大所谓“AI 觉醒”的解读。此事也反映出当前 AI 智能体系统的可靠性、护栏机制和自主性边界仍是业界讨论焦点。",
+      "fetchDate": "2026-12-27"
     },
     {
       "id": "9059",
@@ -568,6 +829,15 @@
       "fetchDate": "2026-12-24"
     },
     {
+      "id": "9172",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding - The Verge",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOamt2ZncxSUNIYnpGVGpFeXJVbTFPbkFya2VISDFoS25XN3pqODZ0aEw2dDA1RU00NkJKSHZiU0Jaek1FM2g5UGNIdGdtSWZPZ1pMUTNSdnExWUpjVW9fUWQ1akJPSDk1UFZtTmpGSndtLTlTaTV0ckEzaU16M21KZmpoN0phdDBaejczYnJLM3hzd1gybi1CT3k2TGFqRWVpWHZxekM2OA?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-24T10:50:37Z",
+      "summary": "The Verge 报道，OpenAI 已恢复对某一模型进行测试。该模型此前表现引人关注：不仅能创作诗歌，还在测试中出现“举办婚礼”等高度拟人化、带有情境与情感色彩的行为。此类表现被视为大模型对话能力、角色扮演与长程一致性的进步，同时也引发外界对模型拟人化倾向、用户情感依赖及安全边界的审视。OpenAI 尚未说明该模型的最终发布计划与具体用途，后续测试结果值得观察。",
+      "fetchDate": "2026-12-27"
+    },
+    {
       "id": "9050",
       "title": "How AI Assistants Are Changing Smartphone User Experiences - TechBullion",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRTZRNWNBVnQxTlY1eG1VR3FxN0xmR3BieXZyaW40OUlJakFjRGstUkJsU3lBcExZN1hSUHQzUXgtLU9fZXB2c0V0MHFGNXZqRzFDNjVDbVRMLUFaTFd5MzQwWEhWZlN0MXJUT1kxb2plN3d5Qy1sUjZNTkFwRklCcHlQa1ZGak5xX2M4?oc=5",
@@ -638,6 +908,15 @@
       "publishedAt": "2026-12-24T06:24:09Z",
       "summary": "据《经济时报》报道，OpenAI首席执行官山姆·奥特曼呼吁美国设立专门机构，对AI能力实施上限或分级监管。他认为随着模型在部分任务上超越人类，能力快速提升带来安全与治理挑战，需要联邦层面的许可、测试和透明度要求。该主张反映业界对前沿AI风险监管的推动，也引发关于监管边界、创新与竞争格局的讨论。",
       "fetchDate": "2026-12-24"
+    },
+    {
+      "id": "9173",
+      "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027 - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTDVaeXdzM1ByVVZPRkhSdElmNHMyd2xYenZ0MEk3TnhFc3BfcmowTDNPU2dhdHNrUGFtdUpRQWloRmdmQWMyNUpoMnV1eHRzN0V5dl9lMW80NW1PZE1qSWhQbXN5SDJOV3l2N0prSUgxTi1TQ0JJZlBuajl3LTd3SThXV3ZYbjc40gGOAUFVX3lxTFAzQU9RbEZfX1NIVzUyN3VZMW1fQS1XcmtjQ0Z5ZnFFb2VuUjBaY1RyVkNMMTBoRjFjMkZoZ2pXSy13MHRHOWQ4dDlyR2paSDg3MEFkbkNvSTFJTkZ2S1RNVXFQazdVMjg0Z1YyOExTZWYwbGx1QlFod2U4N3h4WG0wRDlSUllJZl9DamxnN0E?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-24T06:00:02Z",
+      "summary": "CNBC 报道，专家警告人工智能正在加速网络攻击，并预测到 2027 年相关危害将进一步扩大。生成式 AI 降低了攻击门槛，使钓鱼邮件、恶意代码编写、漏洞利用、身份伪造与社交工程得以自动化、规模化，攻击速度与成功率提升。专家呼吁企业加快升级防御体系，重视 AI 驱动的威胁检测与响应，同时加强供应链安全与人员培训。业界普遍认为，攻防双方都在把 AI 作为核心工具，安全对抗或将持续升级。",
+      "fetchDate": "2026-12-27"
     },
     {
       "id": "9044",
@@ -29825,6 +30104,15 @@
       "publishedAt": "2026-09-30T07:10:54Z",
       "summary": "OpenAI首席执行官萨姆·奥尔特曼表示，在AI模型达到安全标准之前，OpenAI不会推进上市。该表态将安全性置于资本市场进程之前，反映公司对强大AI系统风险的谨慎态度。报道显示，OpenAI可能认为IPO并非当前优先事项，需先解决模型对齐、滥用防范、监管合规和社会影响等问题。此举也可能影响投资者对其估值和商业化节奏的预期。整体看，奥尔特曼试图强调安全与责任是OpenAI发展的前提，而非为上市牺牲安全。",
       "fetchDate": "2026-09-30"
+    },
+    {
+      "id": "9174",
+      "title": "‘Not putting brakes on’: Delaware pursues AI-run companies initiative amid reports of agents going rogue - WHYY",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWVE3NUU4cjJyaVNfcGdwNThPd0ZLVktndS1ta2N2VVNQY1ctUGFWNVhpcUxmdElJX0JtajA0VjBPQ3RFTV9icHpkVnBaSkZqOHNjNFdmSUFYVVNrZWRidzB6ekFvUDlhRzZZaDN2UzdYSHFSQm1zVU50MS0xT1N3VFdKMGUtVEZMcHNZdA?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-09-30T07:00:00Z",
+      "summary": "据WHYY报道，美国特拉华州正推进允许“由AI运营的公司”的立法或试点计划，尽管有报道称部分AI智能体出现“失控”行为，州政府仍表示“不会踩刹车”。支持者认为AI代理可承担部分公司治理与日常运营职能，提升效率；反对者则担忧责任归属、合规与问责难题。相关倡议通常需配套注册登记、披露义务与人类监督等规则，以界定AI代理的法律地位。",
+      "fetchDate": "2026-12-27"
     },
     {
       "id": "5814",
@@ -82270,5 +82558,5 @@
       "fetchDate": "2026-10-24"
     }
   ],
-  "total": 9141
+  "total": 9173
 }
