@@ -1,6 +1,123 @@
 {
   "articles": [
     {
+      "id": "9211",
+      "title": "AI in 2026: Promise meets peril amid market, safety and security risks - Technology News - Financial Express",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZVM4Q0JiZXY5NXJtd3M4SDJPNHNsUXRUZFdJWG9rNXVpb3cwa1BUUEtscklTTlhSLTBydFg4Szg2RVMtM0JyVHY1aThqLU4yODAzb3dwZHA5My1qOWRCdkI2YzFyN2J6LVpRdk9ZMXJ3MUFnV1JTdjNaZXFaRlNlMVNabmx1RGZSV3hFOFloeVVZdnVqV2ZZVU1YcG1TNXlTQUJIWHczVkozM1JNbExfUENwODFrN29iREdhWTdUbkpSem10?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-29T00:49:04Z",
+      "summary": "《Financial Express》刊文展望2026年人工智能发展，指出行业将在市场、安全与安保三重风险中前行：一方面大模型能力与企业应用持续扩张，资本投入与商业化前景依然可观；另一方面估值过高、盈利模式未明带来的市场回调压力，以及模型滥用、数据泄露和系统性安全漏洞等隐患同步上升。文章认为，监管框架、企业治理与安全投入能否跟上技术迭代速度，将决定这一轮AI热潮是兑现承诺还是暴露风险。",
+      "fetchDate": "2026-12-29"
+    },
+    {
+      "id": "9212",
+      "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips - 1News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTWJRUGhQRXNSRE1paHVudmZXWTB2X0xRdXZ0VHlwc0doREc1eVVNclZVVzU1ZFk3QkkxaDlhRDJvelhmZkpfNVV6RlBQYlZoUWtXYkNxckk4M3BaakJfeXVUWVRjVzMzeHhDOTQ0NjJqc2lRb0ZtNmxCWjdJc1lzSlZieXhqTEZTQ0lFY0RKSm1wQllNQWozVnRuU0JyQnlpSTB4VzRTcDQ3YW9DeUpGSkR2dw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-28T23:13:58Z",
+      "summary": "据1News报道，新加坡对Megaspeed公司提起指控，指其涉嫌非法转移英伟达AI芯片。该案被视为全球AI算力供应链合规监管收紧的一个信号：在高性能GPU成为战略资源的背景下，芯片流向、转口贸易与最终用途审查正受到各国执法机构更严格审视。若指控成立，相关企业可能面临刑事责任与出口管制处罚，也为通过第三地转运高端AI硬件的商业模式敲响警钟。",
+      "fetchDate": "2026-12-29"
+    },
+    {
+      "id": "9213",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-28T22:30:28Z",
+      "summary": "TechCrunch撰文指出，AI尚未带来就业“末日”，但正在重塑岗位结构：初级程序员的常规编码工作被大量压缩，入门级岗位减少；与此同时，数据中心建设、系统集成等“施工型”工作增加，且AI生成代码与自动化系统本身会引入更多漏洞，反而推高了对安全修复和网络防御人员的需求。文章预计到2027年，AI给劳动者带来的“礼物”可能是更多需要打补丁的安全缺口。",
+      "fetchDate": "2026-12-29"
+    },
+    {
+      "id": "9214",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-28T21:27:00Z",
+      "summary": "TechCrunch报道，Perplexity提出用一款“猜词游戏”式的方法来精确衡量前沿AI模型的能力边界——通过精心设计的互动任务探测模型的推理、知识边界与真实能力，而非依赖容易被污染的公开基准测试。文章强调，这一思路听起来简单，实际落地并不容易：如何设计难以被记忆或投机通过的题目、如何保证评测可复现与可比较，仍是AI评估领域的核心难题。",
+      "fetchDate": "2026-12-29"
+    },
+    {
+      "id": "9215",
+      "title": "Congressional Research Service Examines Current Issues in Artificial Intelligence and AI Regulation, Including Implications for Financial Services - Consumer Finance Monitor",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOSjlFQXA0c0xMZk9zOUZ1Q0RMS2tCV2JpWEYtTUV4R1RZWVJVU01wOVNEVVRhQnlpNHY1ZmVxMklCaDk1dlhhT1Z5d2R3SjdOUjlJNlRFejBnVnJKaUFubDhKc0N6LXNFYllsMW9IU1ozdV9ROC1RS3I4UW1CYXdKNldrdzNITzVKNUF2cXVqVXBEUnl6amRLdHVBdWRDbTRKU1lnbUU0UVVQSmpjbkdvTEs1TUs5a0JlN1VaODJhWnREbVZXdk9zYkR1SnhIdkZBWURveUJFWUlqblBCSWhMMlUzY2FFamNjSkczV1NwRUg3S0hsaVlfS1pJN1h5c0hhT2lsZGc2ampwbldqcHdPRFduMHZSVWxkazBCNXJTWHA1UQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-28T21:25:45Z",
+      "summary": "美国国会研究服务处（CRS）发布报告，梳理人工智能当前关键议题与监管路径，并专门分析其对金融服务业的影響，包括模型在信贷、风控、投顾等场景的应用潜力，以及算法偏见、数据隐私、可解释性、第三方模型依赖和消费者保护等风险。报告为立法者提供政策选项参考，涉及现有监管机构分工、透明度与审计要求等，预示着金融领域AI合规要求可能进一步细化。",
+      "fetchDate": "2026-12-29"
+    },
+    {
+      "id": "9216",
+      "title": "17 Artificial Intelligence Companies in Paris to Know - Built In",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SMlN5RjBmZHplUjl0bHduZHRwdFN1SVhtTmJGSnRNLXI2SUwyYTA2NU9rdURQRnMxbW5SM0RhWW5IRGxyX1E2cnlqbTRiT1JDQjRFYy02YU9GYlQ4Y1k2NHhhOFdxWlVFd2c?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-28T20:48:10Z",
+      "summary": "Built In盘点了巴黎17家值得关注的AI公司，反映出法国首都正成为欧洲AI创业的重要聚集地。名单覆盖大模型与基础研究、企业级AI应用、计算机视觉、医疗与工业智能化等方向，既有背靠法国AI学术与人才生态的初创企业，也有面向B端提供解决方案的厂商。在欧盟《人工智能法案》落地与本土算力、融资政策支持下，巴黎AI生态正吸引更多资本与国际客户关注。",
+      "fetchDate": "2026-12-29"
+    },
+    {
+      "id": "9217",
+      "title": "How One Firm Is Using AI to Help Retailers Source Shoe Inventory - WWD",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRTlOc0VTREpaMWZGUlhpR01RWmVzZnFhUUQ1QjZVdDJhdllGOXkxcjl4ck9hemwwaHV2Z050RHZRUkhjZUhOQ2xDTzFVYy03c0UzdE94aVlaYklIVFRzYnB2U0NIZzZDSXF3SFJuUUZjQVIxOERpVzUzYzNBbVdmTGhDUUNEcHFqRWR3WTZHQ3VrdlJkem9WblV4cTVZNk1ONHZWc2RGMDNmYVJ4S200LXlZeEFzQQ?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-28T20:35:04Z",
+      "summary": "WWD报道，一家公司正利用人工智能帮助零售商优化鞋类库存采购。其思路是通过AI分析销售数据、款式趋势、尺码与区域偏好等信息，对商品需求做出更精细的预测，从而指导买手选款、定量和补货，减少库存积压与缺货并提升周转效率。这体现AI在时尚零售供应链中的落地路径：从经验驱动的采购决策转向数据驱动的需求预测与动态库存管理。",
+      "fetchDate": "2026-12-29"
+    },
+    {
+      "id": "9218",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-28T20:33:01Z",
+      "summary": "TechCrunch报道，当OpenAI、Anthropic等巨头不断扩展到新市场并推出平台化产品时，创业公司原本的产品路线图可能被“一夜覆盖”。文章邀请一位风险投资人和两位科技高管，为AI创业者总结2027年保持竞争力的五条经验，核心包括避免与基础模型厂商正面竞争、深耕垂直场景与专有数据、构建工作流与分发壁垒、控制成本并保持战略灵活等。",
+      "fetchDate": "2026-12-29"
+    },
+    {
+      "id": "9219",
+      "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules - Decrypt",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwazgwUFl2N0dPY0N5UTFDemhwRGp5N1RVbG5qY1dTLWhuQXNRdl9HM2o3RkxzQWxVcE9HR25VTld0Uk5RendieEZUUlpfU2pFUmYyQWRCOWFQMGpmRkNsc3d5RlpkT1B5b0JaTU5B?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-28T20:29:52Z",
+      "summary": "据Decrypt报道，中国在推进综合性人工智能立法方面迈出第一步，出台了聚焦安全与责任的新规则。这些规则围绕模型安全评估、内容与数据合规、风险分级分类以及开发者与部署者的责任划分作出安排，被视为未来更系统、覆盖面更广的AI法律的前置探索。此举延续了此前生成式AI管理办法的思路，表明监管在鼓励产业创新的同时，正加快构建可追责、可审计的治理框架。",
+      "fetchDate": "2026-12-29"
+    },
+    {
+      "id": "9220",
+      "title": "Micron Is Falling Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWjdoMXJwelQ4MDhCdUFQcmgyeTJIbDVLbURaLXoxSFhTVlBrT19pYWZsZUJ6R0RPS3JpRlJDamlUakU5MHdwQlk4VWlKeWgtaEl0NDFnMVlPdWFod1o1Y3VBdGVvM2lxdVU0MlRrSW9ERG1HRU1DT2JUVUpLakh3dFR6eHd5MWxCNGdBTzFJX2R0TU5WdTdqa19EZ0dKVFhLVW1Ecl8xVmVLWWRyRm1kMU9zT1FSUnozLVZfRWQ0c2JoYmtaY3hIekxVQ2Q4UjNuakZCalhuSnlHM01LVEhJMlNOdzYwUHVrRUxIcWRR?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-28T20:18:11Z",
+      "summary": "《The Globe and Mail》报道，美光科技股价当日走低，市场关注其作为AI相关存储芯片标的在2027年的投资价值。讨论焦点在于：AI服务器对高带宽内存（HBM）和数据中心存储的强劲需求能否持续，公司资本开支与产能爬坡能否转化为盈利，以及存储行业固有的周期性价格波动风险。文章提示投资者在AI叙事热度与估值、供需周期之间做出权衡。",
+      "fetchDate": "2026-12-29"
+    },
+    {
+      "id": "9221",
+      "title": "Micron Is Falling Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUdZVllRNk5jY1dqclRwU1R2bkx2V3MxWkZHRFlEbFRBMlNEdmloVzZjblpRa1BaVUpzb2FsQndLTGhYUlR3LW9sVWp2UEo4WGdxNFBqU0xMbEZXMmgtYmZ4UHR2SDJ4MUtYeFNqblNGcExyWC1XbTZEY0dQM2o1Y2N5aXhBVHZGTTdCTVlpZ2UtVFBCcDdZYUNobkQ1RXNid3gzVWlKM040WklPUWc?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-28T20:05:02Z",
+      "summary": "雅虎财经转载《The Motley Fool》的评论文章，聚焦美光科技（Micron）的AI投资价值。文章指出美光股价当日下跌，但从AI产业链来看，其高带宽内存（HBM）与AI服务器存储需求仍是中长期增长驱动力，因此该股是否具备到2027年的买入价值值得关注。文章围绕存储周期波动、HBM产能与定价、以及市场对AI相关需求的预期展开分析，提醒投资者权衡周期性与长期机会。",
+      "fetchDate": "2026-12-29"
+    },
+    {
+      "id": "9222",
+      "title": "Micron Is Falling Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY0xmMzdsbnJSc1U1UWJyc2NsOG1Xa0lMZ1NERlhaTW0xbVBoVHc1LXFZMURrR2xzRWFsNHR2bE5lUTFJUGwxVngtWklPd25MY2ZnMVRmOUY5WFpaN3JkNE9weWU3QVF0OTBudFZnVjhfUDd5QWlkbExhcVA3czRSWU0zN3p1OTNDZTU3amszcHFlb0RWbkI2UV8tbUhURWQycTJqdTlWSzNaYWdOaU42b0FCMkpqcDRBSmtRSldR?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-28T19:45:02Z",
+      "summary": "《The Motley Fool》就美光科技当日股价下跌发表分析文章，讨论该AI概念股是否值得持有至2027年。核心观点围绕美光在AI存储领域的位置：HBM需求随AI加速器和数据中心扩张而提升，有望改善产品结构与盈利能力，但存储行业固有的价格周期和资本开支压力也带来波动风险。文章建议从长期需求趋势与估值角度评估买入时机，而非只看短期股价表现。",
+      "fetchDate": "2026-12-29"
+    },
+    {
+      "id": "9223",
+      "title": "AI Q&A Part III: Artificial intelligence, science, robots and the economy - The Joplin Globe",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVjFRc1phQ3pHQ1ZDS0RSdzVCWkVjZTBOOU5fOS1MRkFEMGxwUkJyUUJpbExBTWxUWkFWSE90R2cwRVUyZGhrek9nWldjd0hVNWtpRXVVSnE3NVUwcm1Kd1RoUnpDYXRPZzVubHJnRjhDNVlwWnF1dDE1N2Q0dTV3TEVXZHU1SnEtLWctWUxmOHktQmNYWk5ENk9rRmlOX2RYWUlHR2t1TWFCNjdDUnZhWmh4My1lUmRJMGRPZ3NiekdyUi05WlFBR2FGSExSTGUyNndHcGQ2d0J3UWh3QzhyOWRQcDBxNl9n?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-28T19:30:00Z",
+      "summary": "美国《Joplin Globe》刊发“AI问答”系列第三部分，标题为“人工智能、科学、机器人与经济”。文章以问答形式探讨AI在科学研究中的辅助与加速作用、机器人在实际场景中的落地进展，以及AI对就业、生产率和整体经济结构的影响，并对技术机遇与风险作辩证分析。该系列前两部分应已讨论过AI基础概念与社会议题，本部分进一步把视角延伸到产业应用和宏观经济层面。",
+      "fetchDate": "2026-12-29"
+    },
+    {
       "id": "9198",
       "title": "Review: Steven Spielberg’s ‘A.I. Artificial Intelligence’ on Paramount 4K Uhd Blu-ray - IMDb",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96eDlQbGkwY3FkUXJGR2lTQ0dCUy1pbFVBaERxbG1YNVZtbGpxV3FVa0h4ZlRTWW9RZ09EQ1pWUDlfRmRLd2RQOXJWRXp2U3RMY0Z1Ql9lRmloYTBGVXZNZ0t3?oc=5",
@@ -82882,5 +82999,5 @@
       "fetchDate": "2026-10-24"
     }
   ],
-  "total": 9209
+  "total": 9222
 }
