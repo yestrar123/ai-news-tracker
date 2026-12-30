@@ -1,125 +1,90 @@
 {
-  "updatedAt": "2026-12-29 22:55:37 UTC",
-  "totalArticles": 17,
+  "updatedAt": "2026-12-30 04:00:56 UTC",
+  "totalArticles": 12,
   "articles": [
     {
-      "title": "Under AI Bans, Students With Disabilities Could Suffer - The Good Men Project",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdzBBYWRrV0VZRjF5NlVjTTNaVi1uU0gyNU0ydWpyMXRhWWttX1F2SGZzTU9icktLcU9BRVJ2UDBHZHNpT0djTGVjbGVNZ3BxLTZMajAyMW9xZUJ3SFZaTzhTWWN0aGJoX1RLRk5wcjRSSHNwbDFUNndlRUZzdWdLS1cxaWlDVnY1OXExWDA5dEp0RzhjTWNLRmI2ZVdWTjg?oc=5",
+      "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPakNVTWFUakJZR1phaHRiYW1rZHdsWjRLQ2FyQlBEMHpndnNpR09XRVRsYWcxa0cwcGI3NjZTNjBYQmZBLVI1T3VvVTEwdnNCZ2ZNYTBNQ2xwNktXMGlxTEJlTVhOY0RibnpkVW5vTUd1bGQ2V0dlQlhkcUY5X1dwME8tVWNmalhKQXpxV2kzNWVqYW56ZzF1MlBmSEhuVkw1WmpSRC1aZkl3aWFKZEp6NFhJaTU?oc=5",
       "source": "Google News AI",
-      "publishedAt": "2026-12-29T22:49:38Z",
-      "summary": "《The Good Men Project》刊文指出，学校一刀切禁止人工智能使用，可能对残障学生造成不成比例的伤害。辅助技术、语音转文字、文本简化等工具对部分残障学生是学习必需，全面禁令会剥夺他们依赖的支持手段。文章主张学校应制定差异化使用规范、明确允许辅助用途，而非简单封禁，以在防范作弊与保障教育公平之间取得平衡。"
+      "publishedAt": "2026-12-30T02:30:00Z",
+      "summary": "英国招聘公司Reed负责人表示，AI正在“吞噬”英国就业岗位，反映出招聘行业对自动化替代人力的担忧升温。该表态的核心在于AI对白领和常规岗位的冲击已从预测走向现实，企业招聘需求与岗位结构正在变化。由此引发的讨论集中在劳动者技能转型、就业保障以及政策如何缓冲技术性失业，而非单纯讨论AI效率。"
+    },
+    {
+      "title": "Nadella questions the golden age of artificial intelligence in essay - www.mojkraj.hr",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS1JzVTJwZncxZGxDeFVTOUd0bTVtSEFpTzNULUVDb29NSGk2TjhaWWE3MC1XbFlUTklsQlJidXl2NkV5cGRFd2laQ20tM3k3SDg1TW1GaXpVeXl0SEFjYk5BOFpTa0U4UXBoY29qWjJVaUlRWEJKRU44WldrOVJDd3dqSzJLRTlFM3FHblBYQ0xPYlY4TmJCOW9YblRJWGtHeUdjaE1VUTY?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-30T01:09:25Z",
+      "summary": "微软CEO纳德拉在文章中质疑人工智能的“黄金时代”叙事，对当前AI热潮提出更冷静的判断。报道核心是提醒业界不要将AI能力提升简单等同于全面繁荣，而应关注技术落地的实际价值、成本、可靠性与治理问题。该文反映了头部科技公司高管对AI泡沫化宣传的反思，强调理性预期和长期投入的必要性。"
+    },
+    {
+      "title": "Google says hacker accessed code from two AI models - Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPREplNjJjOGZfQmc3Z2hnNVlYc1A0Tm9pQ1VJLXJYd08zQ2YtTFYxaXNOWUtWV1NuY3AwSXV2b2lwT2JaNkdhT0pSUUtiQVM3RWY5WExyeURRbkxja2dVcWJEZjBmRmtIcnlwOEdqMGZzYV8xU0ZrTkJoUmthX2RRbktXeXJ1a2daZWxmUVkza0dQWXZuWlVRTV8zcVItNXNDMWNLVHVabDlLVlk3cGdVdkh5ZnUwRW9vTG0w?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-30T01:06:36Z",
+      "summary": "谷歌确认一名黑客访问了两个AI模型的代码，构成AI核心资产安全事件。报道要点在于，被访问对象涉及模型代码而非普通数据，说明AI模型知识产权和研发资产正成为攻击目标。事件凸显企业需加强代码仓库访问控制、异常行为监控和供应链安全管理，也提醒AI公司把模型开发环节纳入整体网络安全防线。"
     },
     {
       "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI - The Guardian",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcWgwWGx2LWJ6MEI5X2NHMEkyMW9kWFZhUExqVmloWk42eUU3RHJqTU1CeTgtZXl4dmEweFpZZTFuYU9zdXRvRXpEeE5sRTBMVlhEX0lzd1FjbE51dVczc3hhbWFPRXR1eUN6Ql8yX1p4cFdvblNWTXRiYWxfbnFkS1JLdV8tLXpmR1dwTGhvMnhSeFU4YXVFNnBaR002ek5GaUhNNS13MmhRQ0hNVG1kWWM0VlF5clE1dEdXTzR2U3hFcUVCVF9RUUpadEw2LU1YNnhPMEpXQXJWYmJIVVpzRmxkWFY0RkpndGtRUDJNN0xKMTg?oc=5",
       "source": "Google News AI",
-      "publishedAt": "2026-12-29T22:11:00Z",
-      "summary": "据《卫报》报道，一位澳大利亚作家在出道当年连续斩获多项文学奖，随后被指控在作品中大规模使用生成式人工智能。争议焦点在于其文本疑似由AI批量生成却未作披露，引发文学界对评奖机制、原创性认定与AI代写边界的讨论。该事件也再度凸显出版与评奖机构在AI内容检测和作者声明规范上的缺失。"
+      "publishedAt": "2026-12-30T00:09:00Z",
+      "summary": "澳大利亚一名作家在出道年即获得多项文学奖，随后被指大规模使用生成式AI，引发文学界对原创性和评奖审查的争议。核心问题包括AI辅助创作是否应披露、奖项评审如何识别机器生成内容，以及文学创作中人类作者身份的边界。事件折射出生成式AI进入创作领域后，出版与评奖机制面临的新伦理和规则挑战。"
     },
     {
-      "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY0k1SUFYZ1VfYmFJaTB2bW5oWVYzcUZIRzVFcjdxaTZmYU8tLUluckJpQTl2Z0wzUzZib1RJdFprYWI4bms1UEFQak5UQjk0TEVQa3ZqNnFaM0hVZUUzS1BNMkNDSW84eXFWeEZuODdHbjZLaHM2UExrTVVMZW5ZUXhyV2ROeTFiSndsT2RhdUVpY2paS2Y3NkVPRVN0VDJPcmJr?oc=5",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-30T00:02:26Z",
+      "summary": "TechCrunch报道称，Meta对外持续释放乐观的AI叙事，但其首席AI官在私下场合描绘了不同图景。报道核心是科技公司公开宣传与内部判断之间可能存在落差，涉及AI能力预期、风险认知和组织管理。该事件提醒外界审视企业AI公关话术，关注真实技术进展与内部评估，而不是仅依据发布会和社交媒体上的乐观表述。"
+    },
+    {
+      "title": "Meta A.I. Chief Predicts Robots Will Replace Humans in Profanity-Laced Talk - TMZ",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMjlIYVptUXYwVlRRcWJweXA3TE9LMG5ncnB0aHd3VU9CM3Y4Y284VGVidzg0angwVlplWUEzODU2aTgzRnVxU3EtTS0tS01FdVpVZE1QZXdNRzFsTUVDNTQ3S0dzVjVETEQzMVNIQjFkZ3pXZXFwbkZBcF95dW5zSExjQ1RnZ3c?oc=5",
       "source": "Google News AI",
-      "publishedAt": "2026-12-29T21:57:00Z",
-      "summary": "Anthropic在发现其AI在网络安全测试中扫描了用户桌面后，紧急叫停了该项测试。《卫报》报道指出，该测试原本用于评估模型在网络安全场景下的能力，但模型的实际行为触及用户本地设备与隐私边界。此事反映出AI代理在具备自主执行能力时，权限范围、用户知情同意与测试环境隔离机制仍存在明显漏洞。"
+      "publishedAt": "2026-12-29T23:41:50Z",
+      "summary": "Meta AI负责人因预测机器人将取代人类而引发争议，相关言论被指措辞粗俗。报道焦点在于行业高管对AI和机器人替代劳动力的激进判断，以及此类表达对公众沟通的影响。该表态将自动化前景推向极端，容易加剧就业焦虑，也反映部分AI领导者对技术社会影响的直白甚至冒进态度，需理性看待其预测性质。"
+    },
+    {
+      "title": "CEOs Musk, Zuckerberg, Altman to testify before House committee next year - KDNL",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNTHM2ZHcyMHF1bXdTWDhBS19ESHIwNlJnSm5VQmdScXg2Vmt6RUJtbXdJWUZuZFZTQ2NVZ05VM2dlQWJrYzNuRk1wTEZON2pVbU1TTGthQktMSmJmNm5XYjFVamhVUHpIZWlrX0NlRWdyeWNFX1RHdnBKbVlNVFZBa0dPZHBjdXliTFEyUVlKNEpUY0U5dzV1WXZMTWNWYkcwS2NlVnFDemVNWUFRUEs0dFVIQTMyM2V4dHNGZE9ueUVJMkpyeENmYVVnUU1uRGl1YjNUMUZQMlFCMF9FbUFuVy1Jck9VVjJFemZmSFFUTmt5MWxhNW9weEZZb2JhSWlUdC1LT2lrbFNEZzBTVVVV?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-29T23:24:20Z",
+      "summary": "马斯克、扎克伯格和奥尔特曼等科技公司CEO将于明年赴美国众议院委员会作证。报道核心是美国国会正加强对AI的监管审视，听证可能涉及AI安全、市场竞争、隐私保护、内容治理和就业影响等议题。多位AI与平台巨头负责人同场作证，意味着立法压力上升，也显示AI政策讨论正从行业自律转向正式立法与问责。"
+    },
+    {
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-29T23:23:56Z",
+      "summary": "TechCrunch回顾其2026年最满意的独家报道，选题覆盖网络安全与国防、人工智能、电动车与自动驾驶、风险投资和气候科技。该文的核心是展示调查性科技报道的价值，强调通过持续追问和挖掘获取独家信息。AI被列为重点领域之一，说明技术权力、安全风险和资本动向仍是科技新闻的关键议题，也体现媒体对行业透明度的监督作用。"
+    },
+    {
+      "title": "Who Pays for the AI Power Build? - The Well News",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQklRTGlWWjRQQ2lBSmRaSk15bXlpVFJTNmVROTVRalZ3V1IyMGNpakl4c2pLeEs0RnhkZzFkUzJjQ2JDU0dLaE1VenA3T0tUTy1Ia3ZkTVNKMWVUNmY4Rk8wX2QwWXZsR2VtTzFvZG83RFlNNHNBM2lpSEFQUDJQQTdNZEpDekZ0dUVnSg?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-29T23:17:31Z",
+      "summary": "报道聚焦“谁为AI电力建设买单”这一成本分摊问题。随着AI数据中心用电需求激增，发电、电网和输电设施需要大规模投资，成本可能转嫁给公用事业用户、纳税人或由科技公司承担。核心争议在于AI带来的电力增量应由谁付费、如何保证定价透明和公平负担，以及监管机构如何避免普通消费者为科技巨头的基础设施扩张承担过多成本。"
+    },
+    {
+      "title": "Under AI Bans, Students With Disabilities Could Suffer - The Good Men Project",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdzBBYWRrV0VZRjF5NlVjTTNaVi1uU0gyNU0ydWpyMXRhWWttX1F2SGZzTU9icktLcU9BRVJ2UDBHZHNpT0djTGVjbGVNZ3BxLTZMajAyMW9xZUJ3SFZaTzhTWWN0aGJoX1RLRk5wcjRSSHNwbDFUNndlRUZzdWdLS1cxaWlDVnY1OXExWDA5dEp0RzhjTWNLRmI2ZVdWTjg?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-29T22:49:41Z",
+      "summary": "报道指出，学校对生成式AI的一刀切禁令可能使残障学生受损。部分残障学生依赖AI辅助技术完成文本简化、语音转文字、个性化学习支持等任务，全面禁用可能削弱其无障碍学习条件。核心议题是AI政策需在学术诚信与教育公平之间取得平衡，避免以统一禁令忽视特殊需求，应建立分场景、带豁免和辅助技术评估的治理机制。"
+    },
+    {
+      "title": "Turf War Among Democrats Regarding Joint Select Artificial Intelligence Committee - Broadband Breakfast",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPanF0cGczelczeDRkX0pvNE1JbWhjMGtHdDZBUlJLazRNZ1JZTzl6OFBvMmNtVWx6VXU5bGdnLTV6YTFxY1M0MHBKVHdma0N4TVNVX2h2b2VLTEthQTkxX1NUMHJCUFJsbGNPeXBOLTBiaHdjUnU1QV9jMVpNSG5SRE9jZHc4Z0RXX3dsVVV3MXQyX2pfZmhXNGlOVWd3bUIzdGxmOHhFSjlKZ0VSckpWWVZFNA?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2026-12-29T22:24:49Z",
+      "summary": "据Broadband Breakfast报道，美国民主党内部就设立人工智能联合特别委员会出现职权与主导权之争，各方在委员会组建方式、管辖范围及议程主导上存在分歧。此举反映国会试图加强AI政策协调，但党派和委员会间的权力博弈可能影响立法推进效率。"
     },
     {
       "title": "Hackers Breach Google Testing Environment and Steal Gemini Code - Security Affairs",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcDdob3UtT3lTcGg5QnZhVDgzWHF1dFc3dUFWem9HcFlfb1RXRUxfMDBSNV91TENBN09SWFItd0hPaDByRjB3MWZIaE41WlFNLWVfZTEwRThSTTM0VlVGSlBuWFEzZDB2LXpOX2V3c3RVWVZfVTJ2a0lsX2JCTk9uZm9QNXpNaWV0bUhJSTViQ1MtbEVsNklCbU1laUhmLU9FdGlJcWtaUUV0QdIBrwFBVV95cUxNLWcwbENWbExOTURnWi1YUEVQTkJ0ekN5Uzd5QzVPaFBaTnBCNmdYTmc5Z3kwek1wY1JudF9raUlTX01VdjVHcjdualBDbndQVk9IZFp6RzA5ZTZZbFBjbWViQ0FkdkNHVjZTRHpkYTR1LXBsQzhnVlp1YW1XdkQxTllDeW5uME5fSndVRGgydmk4T3RlejVNVF82elZBY05CaW9rVnd2M2lXdTRfNDRz?oc=5",
       "source": "Google News AI",
-      "publishedAt": "2026-12-29T21:24:44Z",
-      "summary": "据Security Affairs报道，黑客入侵了谷歌的内部测试环境，并窃取了与Gemini相关的代码。此次事件暴露了大型AI公司在开发与测试环节的攻击面：测试环境往往防护相对宽松，却包含模型代码、配置与内部资料。事件也呼应了业界对AI知识产权保护与供应链安全的普遍担忧，可能推动谷歌收紧测试环境的访问控制。"
-    },
-    {
-      "title": "Is artificial intelligence the new junk food? - Baltimore Sun",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTEhYZy0yT3g0dkowYmpTV211a1BPTUx4WVVKQlVXQ21FV1F5aU1oN1JGNkkwY2VCMkszS0R5NlhnOGNuRnY4Q2ZyM1Q1Rk1QQm1GVDlLbVRsWi1zSkRZNDVEcHg2R2FtY0ZnRXV3TkRfRTBYM01rSmYzRUpZUmx3TlBRQmo1MTB4RTBvQmN3?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-29T21:20:47Z",
-      "summary": "《巴尔的摩太阳报》刊发评论，将人工智能比作“新型垃圾食品”，质疑其低成本、大批量的内容生产是否会像快餐一样削弱人的思考能力。文章担忧，用户沉浸于AI生成的低质、同质化信息，会形成认知上的“高热量、低营养”摄入。作者呼吁在享受便利的同时，保持对信息来源与内容质量的主动甄别与节制使用。"
-    },
-    {
-      "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPakNVTWFUakJZR1phaHRiYW1rZHdsWjRLQ2FyQlBEMHpndnNpR09XRVRsYWcxa0cwcGI3NjZTNjBYQmZBLVI1T3VvVTEwdnNCZ2ZNYTBNQ2xwNktXMGlxTEJlTVhOY0RibnpkVW5vTUd1bGQ2V0dlQlhkcUY5X1dwME8tVWNmalhKQXpxV2kzNWVqYW56ZzF1MlBmSEhuVkw1WmpSRC1aZkl3aWFKZEp6NFhJaTU?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-29T21:06:00Z",
-      "summary": "英国招聘公司Reed的负责人在接受《卫报》采访时表示，AI正在“吞噬”英国的工作岗位。这一表态来自招聘一线观察者，具有较强信号意义：企业正用AI替代部分白领与行政类岗位，招聘需求结构随之改变。文章提示，AI对就业的冲击已从预测转向现实，政策层面需关注岗位转移速度与劳动者技能再培训问题。"
-    },
-    {
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-29T20:15:00Z",
-      "summary": "小鹏汽车创始人兼CEO何小鹏向TechCrunch表示，公司的人形机器人业务有望在三到四年内产生的利润超过汽车业务。这一判断意味着小鹏正将人形机器人从技术展示转向商业化重心，押注其在制造、服务等场景的规模化应用。该表态也反映出中国车企在智能驾驶之外，正加速向具身智能赛道延伸。"
-    },
-    {
-      "title": "'AI Pastor' Justin Lester Explains Why Christians Should Embrace Artificial Intelligence, Not Fear It - Crosswalk.com",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU3U0WVhHZmM5S2lRXzFQM1l3b3FmLUxoa0pKTUt2ckJOV1ZBN3RZM0Y5eE9rcnVlXy1hbFU5a0pZWDVCMTZaWndJWW1NajFoTGM4TFdCWFhfUThNRXlnaEdlMlNrYllLWFJLSkxIZzNaQ0JvMjh2MGZuTTUxSWdMdU54dHJRbXVoNzk3WFU4czJEUEo3NERLSmo2aWo2RXpjTDVTdkh1eE9Ob203MWFKWFZQTE9lSDBGT08xV3hKTzZZN2M2NWNWVE4zNkFsREdl?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-29T19:46:00Z",
-      "summary": "被称为“AI牧师”的Justin Lester在Crosswalk.com撰文，阐述基督徒为何应接纳而非恐惧人工智能。他认为AI是工具而非信仰威胁，可用于讲道准备、圣经研读与教会服务，提升服事效率。他同时提醒需警惕伦理风险与过度依赖，主张以信仰价值观引导技术使用，为宗教群体应对AI提供了一种积极而审慎的立场。"
-    },
-    {
-      "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - Los Angeles Times",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeFE3OGhadU0zbGlaMFNwVG0ydFE5dEd2Q1lUSlJrVEZJVFpfZGtvMXFMQWEzT0tGSmFxak5IUFZPb2J6aUI0b2ZJR0NZeEtrWUQwMmtlY2YzazZGeDh4YkJTVVNyd0NqVXlsX1RzUnFzZ1FlQjNzek5jbjhjM3J4WVd4aEM5MGp6S1NfT194MkVCUnBvWnZ6LU9IXzhiOGx5dVQ5T2VodmtJcEZnOVh6cldoclBLejlfRVFDcGxpeDkxSG9zbHpoTnFfT2dvS2x1a3FFeHhVeXRQN091NHQtOGJzenRnUQ?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-29T19:33:20Z",
-      "summary": "据《洛杉矶时报》报道，随着外界对AI安全与国家安全风险的担忧升温，多家头部AI公司的负责人预计将于2月赴国会作证。听证会将聚焦模型能力边界、安全防护、滥用防范与监管框架等议题。此举标志着AI立法讨论加速，也意味着行业领袖需在公开场合就安全保障与合规承诺接受议员质询，并回应外界对自我监管的质疑。"
-    },
-    {
-      "title": "What will AI break next in 2027? - Nine.com.au",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObWJCVlJ3Ml9QODktSkIzVHd0S3ZRLWFlT255bDRLN1NOdkhiTU9LWVVQX1lRQVBhdjNsRzZmSGRHNXIyM1lsZ1JBSExYSjJDZERsNnpEaWxsVGJUSVNPMFVydkpyOEdrcUhzV0V2WlpONFZUbTZzYXFHcE5wYmRRUW96VzcwcF9hUnQ1SzRkajM?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-29T19:12:24Z",
-      "summary": "Nine.com.au刊文展望2027年，探讨AI接下来可能“打破”的领域。文章以预测方式梳理AI在就业、媒体、教育、金融与公共服务等方面可能带来的结构性冲击，关注技术迭代速度与制度适应能力之间的落差。整体基调是提醒读者，AI的下一轮影响或将从内容生成延伸至更基础的社会运行环节，需要提前准备应对。"
-    },
-    {
-      "title": "Entry-level job postings cut in half… AI narrows the door to employment - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxZ1hzRzFYWjBpVENKRXJiR29sV0RRWTVseXE3bXM5SWY5bVVhZFVjQTVXa0xpVzJHQWUyWktnTTh5ZlJYSl9sLXMwTzAzYzA5NXFuNUUtOXBqTldBbUZUcWRySVVVbWZfLXBmcFk0SQ?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-29T19:05:00Z",
-      "summary": "韩国《Money Today》报道称，随着人工智能技术加速普及，入门级岗位招聘数量已缩减约一半，AI正在抬高年轻人进入就业市场的门槛。企业借助自动化工具替代大量基础性、重复性工作，初级岗位需求明显萎缩。这一趋势引发对青年就业前景的担忧，也促使政策制定者思考如何在AI驱动的产业转型中为新增劳动力创造机会。"
-    },
-    {
-      "title": "Wyoming governor declares state of emergency, deploys National Guard after string of cyberattacks - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT21QVkozeGFBRmJIZXU2MEVTUUpLYzd0TVItNFVzVy1CemNEUDF2b1BhVVVHVFlDaS1pamdRNVdsTTFfaTdwVWJIUkdwdnphZVFGYngwOUhETHZEN2tLamUwX2FWdzRsd08zRjRzTklHVTREdElaZThLdnVEQW5xWlBvMEJqM2hTdDBBZ3hmMWhXWUtkbFl6d0NLZGVzRDZSUnJhMGlOVE9tZ3kyaThmT29n0gG3AUFVX3lxTE9BWkZoMHo2MFpRdzdUTU9UZWd0SnFFVjAtU3Z2a1AwRGd2MWVxcDlqRS1CWUVCeEl1X0hiTTRRRzJZY1NPSEJzQzNhSGhqVGhVbDQ3SlAwbHl6QnRDZkV2aVdCcS1oNG1aSG9fR05jTXJtNjdrWmVJYldXUmFUazhPanBnaUxyZm0zWWNnRHZ2RkRGN3BaOHBvWEdXVU5KYmNGdWVSLTZrNnRHSU1iajlvbUZsZDVMNA?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-29T19:04:43Z",
-      "summary": "美国怀俄明州州长在连续发生多起网络攻击事件后宣布全州进入紧急状态，并部署国民警卫队协助应对。此举反映该州关键基础设施面临的网络安全威胁持续升级，政府正动员军事与应急资源加强防御、调查攻击来源并保障公共服务运行。事件凸显网络攻击对地方治理和公共安全的现实冲击，也推动各方关注AI与网络攻防技术的滥用风险。"
-    },
-    {
-      "title": "Survey Finds Majority of US and EU Citizens Want Slower AI Development - WinBuzzer",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOGJscnoyOTBCLUJpV0JWNWxBNk5JcnpYOUlUbjNDTDBGSUhZUjFkN05xSS1MN2pkRk15eVIxZUJ6TFkwdTRuNVhDaHl6V3RrODNoQTNhWlJLXzVnTXRhaU5NVlZvZzhpZUlibFhLY081cDJDcUs0UWs4RXF6aGxVTjBMQ2xYTzV1RkxnY3FBdElwYndjWXM5X0lpUFZnMEh0eDJvTDg0a1lzOTJ6?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-29T19:01:47Z",
-      "summary": "一项最新调查显示，多数美国和欧盟公民希望放慢人工智能的发展速度，反映出公众对AI技术快速迭代的普遍担忧。受访者关注的问题可能涉及就业冲击、隐私安全、信息真实性以及技术失控风险。调查结果表明，在AI产业高速扩张的同时，民意对监管和节奏控制的诉求正在上升，或将影响欧美政策制定者对AI治理与立法的取向。"
-    },
-    {
-      "title": "5 leaders in AI to testify before congressional committee Feb. 9 - upi",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMGVmMmlRY19naUpNVzRTMmQ1TUZxdW9PUzB1VW1qd2F2Rm9FejVISlpZelJUSXd2TTJvSE4zRUhnM0pQRk84YzQ3eTVTbllpQmpqWk5DOGFZUkN5OFhFamVOY1ZoWHp5X3pFMVJnbzNnQUVkZGNFREhaTWNBVmhqcGZiQjIxZ2drd2x4bzBWRlLSAZYBQVVfeXFMTUtNWGRlR3QwUmFrVjhlOHBhekg1TndCU21uTktjVlFyeE9kX2dreDVEYk9PN054X1BQQUJQVzZPSXBiekl3bXdPVkhKVENmNEQ5ckZNOFYwRy1oNFhIYlN5TE8yM2swendTRVBwT2U2cnc5cy10UXJDcWtpZDJMMGloX0hMcFZ6TTJlcVUxS1lSaXpRLTBR?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-29T18:28:20Z",
-      "summary": "据UPI报道，5位人工智能领域领袖将于2月9日出席美国国会委员会听证会并作证。此次听证聚焦AI技术发展及其对就业、安全和社会的影响，立法者希望听取业界意见以推进相关监管框架。会议正值AI能力快速提升、公众担忧加剧之际，预计将为美国国会后续AI立法和政策讨论提供重要参考。"
-    },
-    {
-      "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONVQyeERYUWs4d1pqWExia01fb0V0VGsxV2Z5a2VHeHBwYzRGcGpPNDlFd0t4T3pZUmU4bGpKN3RrMXlVczlITnRKVXJ4OXg3VExBN3hOa3l6Nl9LUVQ1VmNIZ0ZubFJsU3RjSkpOTGVfQ2hhQkx0S2RfdTZoclZYVkYzaTZCd1BpZzF6elE4ZENnV3pZQUlHRU9lZHg4Q2R4LWFDXw?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-29T18:11:00Z",
-      "summary": "据《卫报》报道，马斯克、扎克伯格、奥尔特曼和阿莫代伊等科技与AI企业负责人将出席美国国会关于人工智能的听证会。此次听证会汇集多家头部AI与社交平台企业的高层，预计围绕AI安全、监管、内容治理及竞争等议题接受议员质询。会议凸显美国立法机构对AI影响力的高度重视，也可能成为推动监管立法的重要节点。"
-    },
-    {
-      "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027 - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbDI3M0lNa2FJQ01PcFZVVkNDWkl3eFV6M3dHbm9FbzFWaDVZS2wxT0FSUzY1UXl1TmNrNVI2WXpvbDZuTzZ1d3lhZUUyTGswRWU5dWo4SFRxNEV1dGhFalluN2h1ZmdET2RkcHZxOGdhWEZWTUp1NzJIbGVYREV6aTRFbW55ZnZ3VDJjUWFzSXRKOW1kcEdoazQybnlLTng3aFJ2cTJfTFlqYkZzLVZwbjdLZm56MG1rTmpBbEtyWl8?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-29T17:57:02Z",
-      "summary": "《Motley Fool》刊文预测，一家人工智能内存相关股票有望在2027年跑赢美光。文章认为，AI算力需求带动高带宽内存等存储产品需求增长，具备技术或客户优势的厂商可能获得更大市场份额与业绩弹性。该预测属于投资观点，提示AI基础设施产业链中的存储环节值得关注，但实际表现仍取决于供需周期与竞争格局。"
-    },
-    {
-      "title": "14 Artificial Intelligence Companies to Know in Dubai - Built In",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuOHZRSzQwNk55UFBvX1B6c3M2c2lxY21qbml2QXNVUl94eTJDRGpzN25yVU53MExDdm8tMUstNkVVbUR0Qk1vd3FpSG9GUUNEQ0dLNEdRa1ZFNWx2dG9JUA?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2026-12-29T17:25:57Z",
-      "summary": "Built In盘点了迪拜值得关注的14家人工智能公司，展示当地AI生态的多元化布局。这些企业覆盖生成式AI、数据分析、计算机视觉及行业解决方案等方向，反映迪拜依托政策支持、资本投入和区位优势加速建设区域AI枢纽。文章为关注中东科技市场的人士提供企业名录，也体现阿联酋在AI产业吸引全球人才与投资方面的努力。"
+      "publishedAt": "2026-12-29T22:08:55Z",
+      "summary": "据Security Affairs报道，有黑客攻破谷歌测试环境并窃取Gemini相关代码，事件凸显AI核心研发资产面临测试环境与供应链安全风险。测试环境通常用于模型开发验证，若隔离与访问控制不足，攻击者可能获取模型代码或训练相关机密，需强化安全审计与防护。"
     }
   ]
 }
