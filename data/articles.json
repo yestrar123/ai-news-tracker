@@ -1,6 +1,51 @@
 {
   "articles": [
     {
+      "id": "9338",
+      "title": "Physical AI: Artificial Intelligence Meets the Real World - RT Insights",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUtGN2FzN1J6OTZMMWxVXzBLRDJMaVAtVXFxaDNjbHBXT0lReWsyVmxwdkI2dHRJcHN1emU5VVJwdmExZElJLWtDZjlUNC1HU2RMLVRaWHB2UzNwN3lDNkxua2R2MHA3aG1NRHBEMmRhdEdSNTJJU045czlBOFotTVJVWlY2N3NyaXRiVTQ1enhhbnNsNlBicUI4TDFaakNQbzBHWWpLVm4xeFpkT0pwdU1ZQ2Z0cG1Va0FRM3lTcl9fdw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2027-01-01T21:22:31Z",
+      "summary": "RT Insights 刊文探讨“物理 AI”（Physical AI）——即人工智能与真实物理世界结合的技术路径。文章指出，当前以大语言模型为代表的数字 AI 主要处理文本与图像，而物理 AI 需要通过传感器、执行器与机器人本体感知并作用于现实环境，涉及具身智能、实时控制、仿真训练与安全可靠性等关键挑战。该方向被视为 AI 从屏幕走向制造、物流、医疗与日常生活的关键一步，但也对算力、数据采集和工程落地提出更高要求。",
+      "fetchDate": "2027-01-01"
+    },
+    {
+      "id": "9339",
+      "title": "FAA finalises deal for potential stake in AI startup Air Space Intelligence - The Express Tribune",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQzBjS05HR1RXc3c1UTRscHNVeXBpclJSWXBkd0VGbURPRzNhaHVoOUtDaVpOUXB1c2RaaGZ4TzRMMVJQazVtRU1MTFFCQmtxbFZ2dmxnR0RYRkM4QzdaanlrSGRDNmF6d1RKNnU0TnpheDVXMjR5RFJ5aVVFUVg2clNjRHpTRERUbGotaDRVbXZuWnFWX3MzdWRkTmxzWTRoNEh6SE1vNWY5RXZoUVVGTHFn?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2027-01-01T19:10:47Z",
+      "summary": "据报道，美国联邦航空管理局（FAA）已敲定一项协议，可能获得 AI 初创公司 Air Space Intelligence 的股权。该公司主要面向航空领域提供基于人工智能的空域态势感知、航班流量预测与运行决策支持工具。FAA 以潜在持股方式与 AI 企业绑定，反映监管机构在空管现代化中加快引入智能算法的同时，也试图通过资本与治理关系掌握技术主导权，此举在监管独立性与公私合作边界上可能引发讨论。",
+      "fetchDate": "2027-01-01"
+    },
+    {
+      "id": "9340",
+      "title": "China proposes law to curb runaway AI models, raising hope of US safety pact - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVHM4dlp5QUFIVHRXU0V3QlY5TmJGZW9rWWVaS0thYzkybTlhelVMMmd1TUFlY1cxOFMyNzFVcVpmbXZaRENSLVVaWFJtZXNZVTJwMzd0dXNDTGpIX1RuTlV4MzBvSkxjR1MydGpEZG92MTVYVUE3MzlBMW1IY3c1eE9FRDhxNTkwbl9MeGg3ckkyeFJUZmNSSlpBcFVCdw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2027-01-01T18:33:00Z",
+      "summary": "《卫报》报道称，中国提出新的立法建议，拟对能力强大、可能“失控”的 AI 模型施加约束，涵盖模型能力评估、安全测试与风险管理等方向。报道认为，这一动向提升了外界对中美在人工智能安全领域达成某种协议或共识的期待——在先进模型能力快速提升的背景下，两国在防止模型失控、降低系统性风险方面存在共同利益，护栏建设或成为双方对话的潜在切入点。",
+      "fetchDate": "2027-01-01"
+    },
+    {
+      "id": "9341",
+      "title": "Two essential books about AI to read in 2027 - The National",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaWYtak12SmpFWUpKLWFJVXUyMERlWXk3NUVrUFp6Z1J1bmxhLXJjNVpFVFF0WnpyTDJoZ1FGY0g2Y2VxM0ltRzBfaEZWOWZkNWxnRGs1eXZJdktwNG54S2JNOFhzREltOTlxUGtCMmJkZzRHOW9oT0lWU0NSR0tnUnFzUGRIbVZjMzJRQ1Mwd0NkcTVZRkptQkU3VG1LTF9LR0hwMWNNMGxJMGs?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2027-01-01T18:11:18Z",
+      "summary": "《The National》推荐了两本值得在 2027 年阅读的 AI 主题书籍。文章从当下 AI 热潮出发，挑选兼顾技术脉络与人文反思的读物，帮助读者理解模型能力演进、产业格局变化及其对社会与就业的深层影响。推荐意在跳出新闻热点与营销话术，通过系统性的长篇阅读建立对 AI 的完整认知框架，适合希望理性看待技术红利与风险的普通读者。",
+      "fetchDate": "2027-01-01"
+    },
+    {
+      "id": "9342",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2027-01-01T18:00:00Z",
+      "summary": "TechCrunch 刊文介绍，如果暂时不打算彻底退出社交媒体，如何重新掌控自己的信息流。文章指出，戒断社交平台说起来容易做起来难，但用户可以通过主动整理关注列表、取关或静音低质账号、调整推荐偏好、按时间顺序查看内容以及设定使用边界等方式，让算法推荐重新为自己服务，减少被动刷屏与情绪消耗，把信息流从干扰源变回可控的信息工具。",
+      "fetchDate": "2027-01-01"
+    },
+    {
       "id": "9328",
       "title": "Analysis | The most useful things to do with AI without giving in to the slop and doom - The Washington Post",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMjJqTk1IdnVyVEZHeE1GbEN1NFA5cVhVaFg3OHdaT0U3WU5YanhnaHBMU1VaQTlMSnhKUW5iczZ2VGtYTVVhM3lWeXNnRmhiel9lNVBOVW5ta1Z2SDdFVjFXd0xNWnV1blY5cEo4NUxoeVFrUHhXVWduSl9fMWQzU3VESFBIU1cxbmgzRmEya0VyTE9SdTk5VnVPekcxaVRncmVSWDN3SnB0Zw?oc=5",
@@ -84025,5 +84070,5 @@
       "fetchDate": "2026-10-24"
     }
   ],
-  "total": 9336
+  "total": 9341
 }

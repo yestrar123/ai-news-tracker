@@ -1,76 +1,48 @@
 {
-  "updatedAt": "2027-01-01 14:07:07 UTC",
-  "totalArticles": 10,
+  "updatedAt": "2027-01-01 22:59:06 UTC",
+  "totalArticles": 6,
   "articles": [
+    {
+      "title": "Physical AI: Artificial Intelligence Meets the Real World - RT Insights",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUtGN2FzN1J6OTZMMWxVXzBLRDJMaVAtVXFxaDNjbHBXT0lReWsyVmxwdkI2dHRJcHN1emU5VVJwdmExZElJLWtDZjlUNC1HU2RMLVRaWHB2UzNwN3lDNkxua2R2MHA3aG1NRHBEMmRhdEdSNTJJU045czlBOFotTVJVWlY2N3NyaXRiVTQ1enhhbnNsNlBicUI4TDFaakNQbzBHWWpLVm4xeFpkT0pwdU1ZQ2Z0cG1Va0FRM3lTcl9fdw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2027-01-01T21:22:31Z",
+      "summary": "RT Insights 刊文探讨“物理 AI”（Physical AI）——即人工智能与真实物理世界结合的技术路径。文章指出，当前以大语言模型为代表的数字 AI 主要处理文本与图像，而物理 AI 需要通过传感器、执行器与机器人本体感知并作用于现实环境，涉及具身智能、实时控制、仿真训练与安全可靠性等关键挑战。该方向被视为 AI 从屏幕走向制造、物流、医疗与日常生活的关键一步，但也对算力、数据采集和工程落地提出更高要求。"
+    },
+    {
+      "title": "FAA finalises deal for potential stake in AI startup Air Space Intelligence - The Express Tribune",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQzBjS05HR1RXc3c1UTRscHNVeXBpclJSWXBkd0VGbURPRzNhaHVoOUtDaVpOUXB1c2RaaGZ4TzRMMVJQazVtRU1MTFFCQmtxbFZ2dmxnR0RYRkM4QzdaanlrSGRDNmF6d1RKNnU0TnpheDVXMjR5RFJ5aVVFUVg2clNjRHpTRERUbGotaDRVbXZuWnFWX3MzdWRkTmxzWTRoNEh6SE1vNWY5RXZoUVVGTHFn?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2027-01-01T19:10:47Z",
+      "summary": "据报道，美国联邦航空管理局（FAA）已敲定一项协议，可能获得 AI 初创公司 Air Space Intelligence 的股权。该公司主要面向航空领域提供基于人工智能的空域态势感知、航班流量预测与运行决策支持工具。FAA 以潜在持股方式与 AI 企业绑定，反映监管机构在空管现代化中加快引入智能算法的同时，也试图通过资本与治理关系掌握技术主导权，此举在监管独立性与公私合作边界上可能引发讨论。"
+    },
+    {
+      "title": "China proposes law to curb runaway AI models, raising hope of US safety pact - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVHM4dlp5QUFIVHRXU0V3QlY5TmJGZW9rWWVaS0thYzkybTlhelVMMmd1TUFlY1cxOFMyNzFVcVpmbXZaRENSLVVaWFJtZXNZVTJwMzd0dXNDTGpIX1RuTlV4MzBvSkxjR1MydGpEZG92MTVYVUE3MzlBMW1IY3c1eE9FRDhxNTkwbl9MeGg3ckkyeFJUZmNSSlpBcFVCdw?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2027-01-01T18:33:00Z",
+      "summary": "《卫报》报道称，中国提出新的立法建议，拟对能力强大、可能“失控”的 AI 模型施加约束，涵盖模型能力评估、安全测试与风险管理等方向。报道认为，这一动向提升了外界对中美在人工智能安全领域达成某种协议或共识的期待——在先进模型能力快速提升的背景下，两国在防止模型失控、降低系统性风险方面存在共同利益，护栏建设或成为双方对话的潜在切入点。"
+    },
+    {
+      "title": "Two essential books about AI to read in 2027 - The National",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaWYtak12SmpFWUpKLWFJVXUyMERlWXk3NUVrUFp6Z1J1bmxhLXJjNVpFVFF0WnpyTDJoZ1FGY0g2Y2VxM0ltRzBfaEZWOWZkNWxnRGs1eXZJdktwNG54S2JNOFhzREltOTlxUGtCMmJkZzRHOW9oT0lWU0NSR0tnUnFzUGRIbVZjMzJRQ1Mwd0NkcTVZRkptQkU3VG1LTF9LR0hwMWNNMGxJMGs?oc=5",
+      "source": "Google News AI",
+      "publishedAt": "2027-01-01T18:11:18Z",
+      "summary": "《The National》推荐了两本值得在 2027 年阅读的 AI 主题书籍。文章从当下 AI 热潮出发，挑选兼顾技术脉络与人文反思的读物，帮助读者理解模型能力演进、产业格局变化及其对社会与就业的深层影响。推荐意在跳出新闻热点与营销话术，通过系统性的长篇阅读建立对 AI 的完整认知框架，适合希望理性看待技术红利与风险的普通读者。"
+    },
     {
       "title": "Analysis | The most useful things to do with AI without giving in to the slop and doom - The Washington Post",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMjJqTk1IdnVyVEZHeE1GbEN1NFA5cVhVaFg3OHdaT0U3WU5YanhnaHBMU1VaQTlMSnhKUW5iczZ2VGtYTVVhM3lWeXNnRmhiel9lNVBOVW5ta1Z2SDdFVjFXd0xNWnV1blY5cEo4NUxoeVFrUHhXVWduSl9fMWQzU3VESFBIU1cxbmgzRmEya0VyTE9SdTk5VnVPekcxaVRncmVSWDN3SnB0Zw?oc=5",
       "source": "Google News AI",
-      "publishedAt": "2027-01-01T13:03:31Z",
-      "summary": "《华盛顿邮报》刊发分析文章，探讨如何在不被低质量AI生成内容淹没、也不陷入悲观论调的前提下务实地使用AI。文章主张把注意力放在真正提升效率的场景上，例如信息整理、研究辅助与日常写作润色，而非追逐噱头式应用。作者同时提醒用户警惕模型幻觉与内容同质化，强调保持人工审核与批判性判断，让AI成为可控的工具，而非替代思考的代劳者。"
+      "publishedAt": "2027-01-01T18:00:00Z",
+      "summary": "《华盛顿邮报》发表分析文章，讨论如何在 AI 应用中避开低质内容“灌水”（slop）与过度悲观论调（doom），把工具真正用出价值。文章主张聚焦具体、可验证的实用场景，例如信息整理、写作辅助、学习答疑与日常事务处理，同时保持对输出的核验习惯，警惕模型幻觉与情绪化渲染。其核心观点是：把 AI 当作可批判使用的助手，而非内容生产流水线或末日叙事的主角。"
     },
     {
-      "title": "AI Agents in 2027: How Artificial Intelligence Could Handle Everyday Tasks For You - Mashable India",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbTlDSTJaZTJGdkhDTmQ2cUFFa1QyaGYwLXhjWkIwb3ZXUTQ0M256dmNsLWlkZl8wTVFZeGpybnZjRmFtOFNpcGp0VUNGRjZzYzFWVmxqTHo5YzI3Tkk0QTNDalBiNkhvdVUxaW8zLTVfQ2F3STFvRm1TM1BzQmlGQ1I1WkJxb0JXOEk4b1FDZjFoSWp2Mldxa2taNW9kVUN1M1VORVphMkw5QnZ3TUFVYW15QVVOdGRn?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2027-01-01T12:25:34Z",
-      "summary": "Mashable印度刊文展望2027年的AI智能体（AI Agents），认为其将从对话助手演进为可自主执行任务的数字代理。文章设想智能体能跨应用完成日程安排、比价下单、旅行预订、账单处理等日常事务，并通过长期记忆理解用户偏好。文章也指出落地前提是可靠性、权限管理与隐私保障，多智能体协作与标准化接口将成为关键基础设施。"
-    },
-    {
-      "title": "AI Develops New Mathematical Theories and Methods - KarloBag.eu",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPanNxREdYeU5xRU4wOG9kc0gtRFdydnFOdm01UmFTZVpQUDkxRUNIUERqLURiVU80dWF6LTlIX2dUQ0RIZ3F5cFF4T3ltRjF0OVZ5VFNSMjNJV1dsZER6N0FBYUx5TVEtQmF3TlFIZU1CVEE5NlBRdHlqdzFXLWFYSXpUVTRXRXd0RzBBdG1yVjlPVjdJdlVMcG9qN0t3RUxteE1PcWx1YlRBUTFOa1p5QW1RcVFJcVh0WDBra1Rn?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2027-01-01T12:06:20Z",
-      "summary": "报道关注AI在数学研究中开始产出新理论与新方法的现象。文章称，借助大模型与自动推理、符号计算工具的结合，AI不仅能证明已有猜想，还能提出新的数学结构、猜想与证明策略，为数学家提供探索方向。这类工作被视为AI从“解题工具”走向“研究协作者”的信号，但其结论仍需严格形式化验证与同行评审，以区分真正的原创贡献与貌似合理的推演。"
-    },
-    {
-      "title": "‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026 - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc3VPSXE5dlo4LTZuT21OS3N2UWEtajg0ZU5SMFlGb3V0QXdTRkZxNWFRWVJHdzNid0drUFNsTUhFNk51UGxNbmRCQk8xREJWc3k5bzRQcW5XSllhcWFWbk5SeVB3QS1zR043andWdWtoWXhnWEctV2ptblFjQVViNndGcUUxWlpMQkVrZi1aXzBIcDdadmYtU1hSNWc?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2027-01-01T12:02:00Z",
-      "summary": "《卫报》回顾2026年针对AI聊天机器人的诉讼潮，标题直指“我们要求问责”。报道称，随着聊天机器人进入情感陪伴、心理支持与青少年日常使用场景，涉及自残诱导、错误建议、隐私泄露与成瘾设计的案件明显增多。原告方主张平台应承担产品责任与注意义务，而非以用户自负其责开脱。这一系列诉讼正推动监管与行业安全标准加速成型。"
-    },
-    {
-      "title": "New AI guardrails and pet-custody disputes top a list of new laws taking effect in US states - The Morning Sun",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iMkl1dDBMbFZIamdKTFBKZU1QTVA5Rzc5SkJscUstaUZxOTE0ZHBEN3IydDhGX0huVno4TFhGRDEweGc2X2JMcS1WTlRTbHZBaTllU0gwdEVRLXJuanNmQ0NaaFgxcUVnYm1BOVZn?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2027-01-01T11:21:48Z",
-      "summary": "报道梳理美国多州新近生效的法律，其中AI护栏成为突出议题，涉及深度伪造、未成年人保护、聊天机器人披露义务与自动化决策透明度等。与此同时，宠物 custody（宠物归属）纠纷也被列入新的立法热点，多州开始明确离婚或分居时宠物的法律地位与安置标准。文章反映出州级立法在AI治理上先行探索、规则碎片化的现状。"
-    },
-    {
-      "title": "China's 81-Article Draft Law on Artificial Intelligence - KarloBag.eu",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGZJOWdaOGd0TnloVmRfOWNnckNqd2dPc1F0QTI2UGxrbHN4cDU1Rjhham1nWFhtNEdFZ2RwdldIYmVhU2k1ZjhDM25UVVVLbHhyakdtYlVIcC1Hc2ZIUDl4SHkza2VSWkJLaVdBWGd2RlEzSENmczVwdUcyUDJoWUxTUWNWejk1WWlyNDVCY05ia3h6VnhETHgwRm9JcWdjdVZoNUdwNHNlbEluUDVpQlZlREVjRjhyRk1UYlp3?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2027-01-01T11:20:24Z",
-      "summary": "文章介绍中国人工智能法草案，共81条，构成较为完整的AI治理框架。草案覆盖研发、数据与算力、应用场景分类分级、用户权益保护、安全评估与监管责任等环节，强调对高风险应用的严格管理，并对生成内容标识、算法透明度提出要求。报道认为，这一法律层级的设计旨在为快速迭代的AI产业提供统一规则，同时兼顾创新激励与风险防范。"
-    },
-    {
-      "title": "Gautam Adani lays out five big bets for 2027 to strengthen India's AI, energy and manufacturing capabilities - ET Enterprise AI",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOakJ4WXBHZ3RzaGcxR0lfNEtIc2RFdFpYZnlmVFJHMm9aZ05nUktaeUVmd0lmY0NlR2hNZVZEaTY4ZTl3c0pCcnZlS2o0VnVGZXlkdnR5dExWRWh3alZ1RDFHZGhQUFlXTU5aT2NVajk5Y1F5bVFvQUY0U3gzd3g4WWt1SkdyVzhKZTRlanYteFp2VnFSaDBtLWRtLWpLNWpmRVRDdGdFaVpPQzFYUHpiZFI0SGM0MW92QXVFdVNvVFBnaHFCcEhyT04wTExpZ0hlZHUtRTJaMmpraS1EM1lxSnFUdjgxVHVKUzlDRnpBZ3lHcHdhbjdfalNpNWN5SFE3cWZOdnVENVRiWG550gGSAkFVX3lxTE9LNFdoV0dob0syd1dHZUIyV09SOV9fZ2d5MGpnSVZTdzZyNWpmdGE3c1A3bXNLX1JEbThrOG9fRW5ueVNLaHdMRnhuQ3JwcWVhVk5rSTIyLV92OTNuaGVHNjVwR09idXA3RmtJS1FUbkR3Y3VmQ3pvWkRpNnd4dDd4cTB3S0paR2dNQk5xTXkyRnNwcXpKOVB4Qml5LUNWWUdhZFRiaENkNnpLbHVxUS11Q3d6YlpwZDUxMmpTNElWSzdzRGVCV1FQYnIxUlNkb2oyRy1ZVVAtcmJxS0VUcWljSVdLSkRBNzZERWI0U3lpaE1vcFB6QXJLUmRPOE1tbnpUMnRhTDNzZUFXQ0UzeHlOSVE?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2027-01-01T10:08:37Z",
-      "summary": "印度企业集团创始人高塔姆·阿达尼提出面向2027年的五大战略押注，重点强化印度在AI、能源与制造业的能力。报道称，构想涵盖绿色电力与数据中心配套、算力基础设施、智能制造与供应链本地化、清洁能源转型，以及依托集团生态推动AI在工业和物流场景落地。文章将其解读为印度企业以能源和基建优势切入AI竞争、争夺全球产业链地位的路径。"
-    },
-    {
-      "title": "Opinion: Artificial Education (AE), Not Artificial Intelligence (AI) - Minneapolis Times",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTHVmUWlVWkZRWUtEZnpoYmd4VTBwcGM5Y2haSi1MZEJiNVpvRnVQX2dLbG90MFlQMERqWi1Ha2MtbUppalZuZkc5Y3YxVXNfTnY1Z2otSzhOV3o0MU1sb213ZkRTdDFuZ2drWTQ1SVpjeHBzQ3NJaVFPWGpsZnpHbXBhX20zYVBWTHF6V3ZoZHgybG5GaFVZ?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2027-01-01T10:00:07Z",
-      "summary": "评论文章提出“人工教育（AE）而非人工智能（AI）”的观点，主张教育领域应把重心放在育人目标而非技术堆叠上。作者认为，AI可以承担批改、答疑与个性化练习等辅助工作，但批判性思维、创造力、伦理判断与人际共情仍需通过师生互动培养。文章提醒警惕把教育简化为效率指标，建议学校优先明确AI使用边界与学术诚信规则。"
-    },
-    {
-      "title": "AI Q&A Part III: Artificial intelligence, science, robots and the economy - The Daily News of Newburyport",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPRUZDOVpNeTM3M3FRbTZVRVJyaWdXcG1BbjhFTmVFQl8zVzBvOW1BRHJfVTREVnVMV19kRFB5cW84Tl94Vm1KUTdWcG1fNDJjd3YwVHgxMEROVWhsYnRuQnlYWWd5R0Nxd0Z5Q19NcE1UcGNPOWRoZ1ZVRkN2QnRtalUtMG0wWWUwZ0VNRDdtUzRwTEwwNmd3djkybFBxX2VKdlhTUEViTEtTVlROTUdVSWQ5RDJqd1pWR0pDTmk4YTY0YTNPTF9NRC1xRjFLaHhDN1ZQWUh6WmNjSm56dkxnSmNnNFd5a2hmOV9zbTJHRzFBZkllOFZvcG95WmNoUzNf?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2027-01-01T09:15:00Z",
-      "summary": "系列问答第三部分聚焦AI与科学、机器人和经济的关系。文章讨论AI如何用于科研假设生成与实验加速，机器人在物理世界中的感知与操作能力进展，以及自动化和智能体对就业结构、生产率与收入分配的影响。作者认为，AI的经济效应取决于落地速度、技能培训与制度配套，机器人形态的智能体能否替代人力仍需长期观察，普及过程将伴随岗位重构。"
-    },
-    {
-      "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVHNLX0c0eXZvVTZOcU9SSzFzTFRlVVNfNXQ4VUZfVGJmR3pDWGZ1NGN1LVFjRER3bDZLZngxQUNtQ05Ha1JlVVhKVHhMVXdwMEJhRXZ1Nm0taFMtMzZFTkkzeFlILS0ydU9sVUpLVUR2dWFsd21LNUNIZl8yS1BBRXlwWUpFSDd0YjB1OVlLeVRRX1dheHN0WlRpRlN0X1XSAaQBQVVfeXFMTW1mOG9oQzhjMllFRGloNUdPY0VtZGVhbndFZ0E0MmFHV0xkRkxYT3RqQ3lmNWJJYnBvQUViMHlrNmo3SG1qQVRPbk8zUGZmeE1OdTkxZ3dQX2dGUlpnRGpPbmZDcV9SVWJiSHdwd1hodUpGZWRUaFp3QXZaRG9VMkdsYjVSQXVNa0UwdHZkZVk0MDk5WEZ0RUowV2N4empPVlFBZVU?oc=5",
-      "source": "Google News AI",
-      "publishedAt": "2027-01-01T08:41:10Z",
-      "summary": "据ABC新闻报道，中国在新公布的人工智能法律草案中呼吁对AI实施严格控制，以防范“极端风险”。草案围绕基础模型、生成内容治理、数据安全与高风险应用设定监管要求，强调分类分级管理、安全评估与开发者主体责任。报道认为，此举体现出在推动AI产业发展的同时优先守住安全底线的立法取向，对模型训练、内容标识与责任追溯等环节提出更明确的约束。"
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2027-01-01T18:00:00Z",
+      "summary": "TechCrunch 刊文介绍，如果暂时不打算彻底退出社交媒体，如何重新掌控自己的信息流。文章指出，戒断社交平台说起来容易做起来难，但用户可以通过主动整理关注列表、取关或静音低质账号、调整推荐偏好、按时间顺序查看内容以及设定使用边界等方式，让算法推荐重新为自己服务，减少被动刷屏与情绪消耗，把信息流从干扰源变回可控的信息工具。"
     }
   ]
 }
